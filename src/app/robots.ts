@@ -16,7 +16,7 @@ const AI_BOTS = [
 ];
 
 // No exponer a crawlers areas privadas / de fondo de embudo.
-const DISALLOW = ["/admin", "/api/", "/cotizacion/", "/oauth2callback", "/bot"];
+const DISALLOW = ["/admin", "/api/", "/cotizacion/", "/oauth2callback", "/bot", "/estudio-arrendamiento"];
 
 export default function robots(): MetadataRoute.Robots {
   return {
