@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import ContactForm from "@/components/ui/ContactForm";
-import { getPage, getSiteSettings } from "@/lib/strapi";
+import { getPage, getSiteSettings } from "@/lib/catalogo";
 
 export const revalidate = 3600;
 

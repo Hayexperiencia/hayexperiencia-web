@@ -4,7 +4,7 @@ import Link from "next/link";
 import Image from "next/image";
 import { useState, useRef } from "react";
 import BookingModal from "@/components/ui/BookingModal";
-import type { NavItem } from "@/lib/strapi";
+import type { NavItem } from "@/lib/catalogo";
 
 const FALLBACK_PROJECTS: { href: string; label: string }[] = [
   { href: "/proyectos/aluna", label: "ALUNA Campestre" },

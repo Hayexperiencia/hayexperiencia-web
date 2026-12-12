@@ -1,5 +1,5 @@
 import type { WasiProperty } from "./types";
-import type { StrapiPropertyEnriched } from "./strapi";
+import type { StrapiPropertyEnriched } from "./catalogo";
 import { marketPublishable } from "./market";
 
 const SITE = process.env.NEXT_PUBLIC_SITE_URL ?? "https://hayexperiencia.com";

@@ -1,6 +1,6 @@
 import Link from "next/link";
 import Image from "next/image";
-import type { FooterGroup, SiteSettings } from "@/lib/strapi";
+import type { FooterGroup, SiteSettings } from "@/lib/catalogo";
 
 const FALLBACK_GROUPS: FooterGroup[] = [
   {

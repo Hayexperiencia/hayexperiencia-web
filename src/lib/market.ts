@@ -1,4 +1,4 @@
-import type { StrapiPropertyEnriched } from "./strapi";
+import type { StrapiPropertyEnriched } from "./catalogo";
 
 // Política HE de publicación de datos de mercado (decidida 2026-06-25, corte vertical).
 // La posición de mercado se publica al comprador SOLO cuando:

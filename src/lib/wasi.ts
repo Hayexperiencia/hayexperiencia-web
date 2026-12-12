@@ -13,7 +13,7 @@ import {
   getStrapiProperties,
   type StrapiProperty,
   type StrapiPropertyEnriched,
-} from "./strapi";
+} from "./catalogo";
 import { WasiProperty, PropertyFilters } from "./types";
 
 // Mapeo type Strapi → id_property_type Wasi (solo necesitamos los que el sitio usa)

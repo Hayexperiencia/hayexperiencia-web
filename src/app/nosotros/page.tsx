@@ -1,7 +1,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import type { Metadata } from "next";
-import { getPage, getTeamMembers, getZones } from "@/lib/strapi";
+import { getPage, getTeamMembers, getZones } from "@/lib/catalogo";
 
 export const revalidate = 3600;
 

@@ -7,7 +7,7 @@ import WhatsAppButton from "@/components/layout/WhatsAppButton";
 import CookieBanner from "@/components/layout/CookieBanner";
 import ConditionalChrome from "@/components/layout/ConditionalChrome";
 import Analytics from "@/components/analytics/Analytics";
-import { getNavigation, getSiteSettings } from "@/lib/strapi";
+import { getNavigation, getSiteSettings } from "@/lib/catalogo";
 
 const montserrat = Montserrat({
   subsets: ["latin"],

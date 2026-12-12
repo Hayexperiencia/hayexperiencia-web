@@ -1,4 +1,4 @@
-import type { StrapiPropertyEnriched } from "@/lib/strapi";
+import type { StrapiPropertyEnriched } from "@/lib/catalogo";
 
 const POSITION_LABEL: Record<string, string> = {
   BAJO: "Bajo el promedio del mercado",

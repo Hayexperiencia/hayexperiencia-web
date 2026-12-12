@@ -1,5 +1,5 @@
 import type { MetadataRoute } from "next";
-import { getStrapiProperties } from "@/lib/strapi";
+import { getStrapiProperties } from "@/lib/catalogo";
 import { listZonaSlugs } from "@/lib/zonas";
 
 const SITE = process.env.NEXT_PUBLIC_SITE_URL ?? "https://hayexperiencia.com";

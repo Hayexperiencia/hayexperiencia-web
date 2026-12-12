@@ -4,7 +4,7 @@ import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import ProjectGallery from "@/components/propiedades/ProjectGallery";
 import ProjectSidebar from "@/components/proyectos/ProjectSidebar";
-import { getProject } from "@/lib/strapi";
+import { getProject } from "@/lib/catalogo";
 import { markdownToHtml } from "@/lib/markdown";
 
 export const revalidate = 3600;

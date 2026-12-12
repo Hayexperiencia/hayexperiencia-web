@@ -5,7 +5,7 @@ import FeaturedProperties from "@/components/home/FeaturedProperties";
 import ProjectsPreview from "@/components/home/ProjectsPreview";
 import WhyUs from "@/components/home/WhyUs";
 import ContactForm from "@/components/ui/ContactForm";
-import { getHomepage, getProjects } from "@/lib/strapi";
+import { getHomepage, getProjects } from "@/lib/catalogo";
 
 export const revalidate = 3600;
 

@@ -2,7 +2,7 @@ import { notFound } from "next/navigation";
 import Link from "next/link";
 import type { Metadata } from "next";
 import { getZona, listZonaSlugs, type Zona } from "@/lib/zonas";
-import { getStrapiProperties } from "@/lib/strapi";
+import { getStrapiProperties } from "@/lib/catalogo";
 import { getWhatsAppLink } from "@/lib/utils";
 
 export const revalidate = 21600;
