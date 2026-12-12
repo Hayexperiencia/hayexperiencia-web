@@ -1,0 +1,172 @@
+{
+  "id": 28943,
+  "documentId": "qba4upo0e6bmrjiym0lhn4tu",
+  "title": "Apartamento en venta en Rionegro – 65,0 m², 2 hab",
+  "slug": "apartamento-en-venta-en-rionegro-65-0-m-2-hab-6846752",
+  "wasiId": "6846752",
+  "type": "apartamento",
+  "transaction": "venta",
+  "status": "activo",
+  "description": "<p>Apartamento de 65 m² en venta en la unidad Vivari San Nicolás, Rionegro (Oriente Antioqueño). Tiene 2 habitaciones, 2 baños, cocina, sala-comedor y 1 garaje, en un octavo piso con ascensor. Estrato 5. Precio: $580.000.000.</p><p><strong>Características</strong></p><ul><li>Área: 65 m² construidos</li><li>2 habitaciones | 2 baños</li><li>Cocina y sala-comedor</li><li>1 garaje | Piso 8 con ascensor</li><li>Estrato 5 | Inmueble terminado</li><li>Piscina y zona infantil</li><li>Zonas verdes y árboles frutales en entorno campestre</li><li>Cerca de centros comerciales</li></ul><p><strong>Ubicación y cercanías</strong></p><p>A 0,9 km del casco urbano de Rionegro, a 0,9 km de la autopista Medellín–Bogotá, a 5,0 km del Aeropuerto José María Córdova (Rionegro). Con conexión directa hacia Medellín por la autopista.</p><p><strong>Agenda una visita</strong></p><p>Escríbenos por WhatsApp o solicita más información. Hay Experiencia, inmobiliaria del Oriente Antioqueño.</p>",
+  "shortDescription": null,
+  "video": null,
+  "tour360Url": null,
+  "enrichedData": {
+    "version": 2,
+    "proximity": {
+      "narrativeShort": "0.9km de autopista, 0.9km del casco urbano, 5.0km del aeropuerto JMC",
+      "distanceToMedellinKm": 24.6,
+      "distanceToAutopistaKm": 0.9,
+      "distanceToAirportJmcKm": 5,
+      "distanceToCascoUrbanoKm": 0.9
+    },
+    "computedAt": "2026-12-01T22:00:16.802196+00:00",
+    "disclaimer": "Estimacion referencial calculada automaticamente desde 22,499 listings de mercado. NO constituye avaluo certificado. Para avaluos legales (escrituras, garantias, juicios) consultar profesional inscrito en RAA (Ley 1673/2013).",
+    "depreciation": {
+      "yearBuilt": null,
+      "confidence": "insufficient",
+      "narrativeLong": "Wasi no tiene building_date para esta propiedad. Verificar con dueno antes de mostrar al cliente.",
+      "narrativeShort": "Sin dato de ano de construccion"
+    },
+    "republishedIn": {
+      "count": 6,
+      "domains": [
+        "casainmobiliariajuridica.com",
+        "congeniainmobiliaria.com",
+        "orientamospropiedadraiz.com",
+        "probiservi.com",
+        "proventoinmobiliaria.com",
+        "vivain.co"
+      ],
+      "matchType": "shared_listing"
+    },
+    "marketActivity": {
+      "newInLast30Days": 131,
+      "saturationLabel": "saturado",
+      "medianListingAgeMonths": 0,
+      "competitorListingsActive": 139
+    },
+    "marketBenchmark": {
+      "level": "L0",
+      "codPct": 13,
+      "method": "comparables_jerarquicos_v2",
+      "p25PxM2": 5789473,
+      "p75PxM2": 7241379,
+      "segment": {
+        "city": "Rionegro",
+        "family": "apto",
+        "areaBand": "50-80m²",
+        "transaction": "venta",
+        "propertyType": "apartamento"
+      },
+      "p25Price": 330000000,
+      "p75Price": 420000000,
+      "confidence": "high",
+      "medianPxM2": 6315789,
+      "medianPrice": 370000000,
+      "levelCriteria": "radio 3km + area ±25%",
+      "comparablesRaw": 25,
+      "comparablesCount": 25,
+      "medianRecencyMonths": 0
+    },
+    "comparablesPublic": [
+      {
+        "pxM2": 5428571,
+        "zone": "San Antonio",
+        "price": 380000000,
+        "title": "Venta apartamento San Antonio de Pereira",
+        "areaM2": 70,
+        "distanceKm": 0.9
+      },
+      {
+        "pxM2": 5573770,
+        "zone": "Rionegro",
+        "price": 340000000,
+        "title": "Apartamento en Rionegro — RIONEGRO",
+        "areaM2": 61,
+        "distanceKm": 1
+      },
+      {
+        "pxM2": 7404415,
+        "zone": "El porvenir",
+        "price": 550000000,
+        "title": "Apartamento en Rionegro — EL PORVENIR",
+        "areaM2": 74.28,
+        "distanceKm": 0.6
+      },
+      {
+        "pxM2": 5789473,
+        "zone": "Rionegro",
+        "price": 330000000,
+        "title": "Apartamento en Rionegro — FONTIBON",
+        "areaM2": 57,
+        "distanceKm": 0.7
+      },
+      {
+        "pxM2": 5000000,
+        "zone": "Rionegro",
+        "price": 260000000,
+        "title": "Apartamento en Rionegro — FONTIBON",
+        "areaM2": 52,
+        "distanceKm": 0.7
+      }
+    ],
+    "competitivePosition": {
+      "status": "ALTO",
+      "confidence": "high",
+      "pxM2Market": 6315789,
+      "pxM2Property": 8927197,
+      "narrativeLong": "Esta propiedad esta 41.3% sobre la mediana del segmento (apartamento 50-80m² Rionegro, 25 comparables). Posicion: ALTO.",
+      "narrativeShort": "41.3% sobre mediana de Rionegro",
+      "diffVsMedianCop": 169663188,
+      "diffVsMedianPct": 41.3
+    }
+  },
+  "lastSyncedAt": "2026-08-14T12:00:29.915Z",
+  "createdAt": "2026-04-30T21:04:04.012Z",
+  "updatedAt": "2026-12-01T22:00:17.105Z",
+  "publishedAt": "2026-12-01T22:00:17.134Z",
+  "locale": "es-CO",
+  "coverUrl": "https://hayexperiencia.com/media/propiedades/6846752/00.jpg",
+  "galleryUrls": [
+    "https://hayexperiencia.com/media/propiedades/6846752/00.jpg",
+    "https://hayexperiencia.com/media/propiedades/6846752/01.jpg",
+    "https://hayexperiencia.com/media/propiedades/6846752/02.jpg"
+  ],
+  "wasiUrl": null,
+  "address": {
+    "id": 57023,
+    "country": "Colombia",
+    "department": "Antioquia",
+    "city": "Rionegro",
+    "neighborhood": null,
+    "lat": 6.15,
+    "lng": -75.38
+  },
+  "specs": {
+    "id": 57011,
+    "areaConstruida": 64.97,
+    "areaLote": 64.97,
+    "rooms": 2,
+    "bathrooms": 2,
+    "parking": 1,
+    "floors": null,
+    "yearBuilt": null,
+    "estrato": 5
+  },
+  "features": null,
+  "financial": {
+    "id": 57011,
+    "price": "580000000",
+    "currency": "COP",
+    "administracion": null,
+    "predial": null,
+    "valorMetroCuadrado": null
+  },
+  "cover": null,
+  "gallery": [],
+  "zone": null,
+  "project": null,
+  "seo": null,
+  "localizations": []
+}

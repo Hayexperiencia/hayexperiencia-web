@@ -1,0 +1,150 @@
+{
+  "id": 29028,
+  "documentId": "g7brrunw8j0yu57nzjsh7nsv",
+  "title": "Apartamento en venta/arriendo en Acacias, Marinilla – 57 m², 2 hab",
+  "slug": "apartamento-en-venta-arriendo-en-acacias-marinilla-57-m-2-hab-9991379",
+  "wasiId": "9991379",
+  "type": "apartamento",
+  "transaction": "venta_o_arriendo",
+  "status": "activo",
+  "description": "<p>&iexcl;No pierdas la oportunidad de adquirir este hermoso apartamento en Marinilla, Antioquia! Ubicado en una zona privilegiada, este inmueble cuenta con una &aacute;rea total y construida de 57 metros cuadrados, ideal para disfrutar en familia. Adem&aacute;s, su &aacute;rea privada tambi&eacute;n es de 57 metros cuadrados, lo que garantiza un ambiente amplio y c&oacute;modo para tus seres queridos.</p>\n\n<p>En su interior, encontrar&aacute;s 2 alcobas y 2 ba&ntilde;os, lo que lo convierte en una excelente opci&oacute;n para parejas o familias peque&ntilde;as. Adem&aacute;s, este apartamento cuenta con una distribuci&oacute;n inteligente de los espacios, lo que permite una buena iluminaci&oacute;n y ventilaci&oacute;n natural en todas sus &aacute;reas. Tambi&eacute;n podr&aacute;s disfrutar de un balc&oacute;n, perfecto para relajarte y admirar la vista panor&aacute;mica de la ciudad y sus alrededores.</p>\n\n<p>Este inmueble tambi&eacute;n cuenta con caracter&iacute;sticas que hacen la diferencia, como un ba&ntilde;o auxiliar y un ba&ntilde;o en la habitaci&oacute;n principal, lo que garantiza una mayor comodidad y privacidad. Adem&aacute;s, tendr&aacute;s acceso a electricidad y gas domiciliario, lo que facilita tu d&iacute;a a d&iacute;a.</p>\n\n<p>En cuanto a sus caracter&iacute;sticas externas, este apartamento tiene todo lo que necesitas para vivir c&oacute;moda y tranquilamente. Cuenta con ascensor, lo que facilita el acceso a todas las &aacute;reas del edificio. Tambi&eacute;n podr&aacute;s contar con un garaje, lo que te permite tener tu veh&iacute;culo siempre seguro y protegido.</p>\n\n<p>Pero eso no es todo, &iexcl;la ubicaci&oacute;n de este apartamento es perfecta! Rodeado de la belleza natural de las monta&ntilde;as, podr&aacute;s disfrutar de un ambiente tranquilo y alejado del estr&eacute;s de la ciudad. Adem&aacute;s, su cercan&iacute;a a la zona comercial de Marinilla te permitir&aacute; tener todo lo que necesites a pocos pasos de casa, ahorr&aacute;ndote tiempo y esfuerzo en tus compras diarias.</p>\n\n<p>Con todas estas caracter&iacute;sticas, este apartamento se convierte en una excelente opci&oacute;n para aquellos que buscan comodidad, comodidad y bienestar en una ubicaci&oacute;n privilegiada. &iexcl;No esperes m&aacute;s y cont&aacute;ctanos para visitar este maravilloso inmueble en Marinilla! &iexcl;Te esperamos!</p>\n",
+  "shortDescription": null,
+  "video": null,
+  "tour360Url": null,
+  "enrichedData": {
+    "version": 2,
+    "proximity": {
+      "narrativeShort": "0.9km de autopista, 0.9km del casco urbano, 10.3km del aeropuerto JMC",
+      "distanceToMedellinKm": 28.9,
+      "distanceToAutopistaKm": 0.9,
+      "distanceToAirportJmcKm": 10.3,
+      "distanceToCascoUrbanoKm": 0.9
+    },
+    "computedAt": "2026-12-01T22:01:07.250193+00:00",
+    "disclaimer": "Estimacion referencial calculada automaticamente desde 22,499 listings de mercado. NO constituye avaluo certificado. Para avaluos legales (escrituras, garantias, juicios) consultar profesional inscrito en RAA (Ley 1673/2013).",
+    "depreciation": {
+      "yearBuilt": null,
+      "confidence": "insufficient",
+      "narrativeLong": "Wasi no tiene building_date para esta propiedad. Verificar con dueno antes de mostrar al cliente.",
+      "narrativeShort": "Sin dato de ano de construccion"
+    },
+    "republishedIn": {
+      "count": 0,
+      "domains": [],
+      "matchType": null
+    },
+    "marketActivity": {
+      "newInLast30Days": 3,
+      "saturationLabel": "escaso",
+      "medianListingAgeMonths": 0,
+      "competitorListingsActive": 3
+    },
+    "marketBenchmark": {
+      "level": "L2-legacy",
+      "codPct": 21.8,
+      "method": "segmento_ciudad_legacy",
+      "p25PxM2": 4236111,
+      "p75PxM2": 5526909,
+      "segment": {
+        "city": "Marinilla",
+        "areaBand": "50-80m²",
+        "transaction": "venta_o_arriendo",
+        "propertyType": "apartamento"
+      },
+      "p25Price": 285000000,
+      "p75Price": 356500000,
+      "confidence": "low",
+      "medianPxM2": 4444444,
+      "medianPrice": 290000000,
+      "comparablesCount": 3,
+      "medianRecencyMonths": 0
+    },
+    "comparablesPublic": [
+      {
+        "pxM2": 4444444,
+        "zone": "El Hato",
+        "price": 280000000,
+        "title": "439- APARTAMENTO SEXTO PISO TORRES DE BARILOCHE",
+        "areaM2": 63,
+        "distanceKm": null
+      },
+      {
+        "pxM2": 6609375,
+        "zone": "Monte Verde",
+        "price": 423000000,
+        "title": "Apartamento Edificio Monte Verde - Marinilla",
+        "areaM2": 64,
+        "distanceKm": null
+      },
+      {
+        "pxM2": 4027777,
+        "zone": "Los Pinos",
+        "price": 290000000,
+        "title": "Apartamento en Urbanización Los Pinos",
+        "areaM2": 72,
+        "distanceKm": null
+      }
+    ],
+    "competitivePosition": {
+      "status": "ALTO",
+      "confidence": "low",
+      "pxM2Market": 4444444,
+      "pxM2Property": 6052631,
+      "narrativeLong": "Esta propiedad esta 36.2% sobre la mediana del segmento (apartamento 50-80m² Marinilla, 3 comparables). Posicion: ALTO.",
+      "narrativeShort": "36.2% sobre mediana de Marinilla",
+      "diffVsMedianCop": 91666691,
+      "diffVsMedianPct": 36.2
+    }
+  },
+  "lastSyncedAt": "2026-08-14T12:00:15.531Z",
+  "createdAt": "2026-05-15T06:00:08.320Z",
+  "updatedAt": "2026-12-01T22:01:07.524Z",
+  "publishedAt": "2026-12-01T22:01:07.552Z",
+  "locale": "es-CO",
+  "coverUrl": "https://hayexperiencia.com/media/propiedades/9991379/00.jpg",
+  "galleryUrls": [
+    "https://hayexperiencia.com/media/propiedades/9991379/00.jpg",
+    "https://hayexperiencia.com/media/propiedades/9991379/01.jpg",
+    "https://hayexperiencia.com/media/propiedades/9991379/02.jpg",
+    "https://hayexperiencia.com/media/propiedades/9991379/03.jpg",
+    "https://hayexperiencia.com/media/propiedades/9991379/04.jpg",
+    "https://hayexperiencia.com/media/propiedades/9991379/05.jpg",
+    "https://hayexperiencia.com/media/propiedades/9991379/06.jpg"
+  ],
+  "wasiUrl": null,
+  "address": {
+    "id": 57108,
+    "country": "Colombia",
+    "department": "Antioquia",
+    "city": "Marinilla",
+    "neighborhood": "Acacias",
+    "lat": 6.17,
+    "lng": -75.33
+  },
+  "specs": {
+    "id": 57096,
+    "areaConstruida": 57,
+    "areaLote": 57,
+    "rooms": 2,
+    "bathrooms": 2,
+    "parking": 1,
+    "floors": null,
+    "yearBuilt": null,
+    "estrato": 3
+  },
+  "features": null,
+  "financial": {
+    "id": 57096,
+    "price": "345000000",
+    "currency": "COP",
+    "administracion": null,
+    "predial": null,
+    "valorMetroCuadrado": null
+  },
+  "cover": null,
+  "gallery": [],
+  "zone": null,
+  "project": null,
+  "seo": null,
+  "localizations": []
+}

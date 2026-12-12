@@ -1,0 +1,156 @@
+{
+  "id": 28972,
+  "documentId": "aefzvsc1x7gtv2tqgx1d0nuh",
+  "title": "Lote en venta en Aeropuerto, Rionegro – 11.660 m² (1,2 ha)",
+  "slug": "lote-en-venta-en-aeropuerto-rionegro-11-660-m-1-2-ha-8124942",
+  "wasiId": "8124942",
+  "type": "lote",
+  "transaction": "venta",
+  "status": "activo",
+  "description": "<p>Lote de 11.660 m² (1,2 ha) en venta en Rionegro, cerca del Aeropuerto José María Córdova, en una zona de alto potencial de desarrollo. Terreno de topografía casi plana, a 30 metros de la vía principal y con acceso pavimentado, apto para proyectos industriales, comerciales o residenciales. Precio: $5.247.000.000.</p><p><strong>Características</strong></p><ul><li>Área del lote: 11.660 m² (1,2 ha)</li><li>Cerca del Aeropuerto José María Córdova</li><li>Topografía casi plana</li><li>A 30 m de la vía principal | Acceso pavimentado</li><li>Apto para proyectos industriales, comerciales o residenciales</li><li>Zona de alto potencial de desarrollo y conectividad</li></ul><p><strong>Precio frente al mercado</strong></p><p>El precio está en línea con la mediana de lotes comparables en Rionegro, sustentable con datos de mercado. Estimación referencial de mercado a junio de 2026, calculada con inmuebles comparables del Oriente Antioqueño; no constituye avalúo certificado (Ley 1673/2013).</p><p><strong>Agenda una visita</strong></p><p>Escríbenos por WhatsApp o solicita más información. Hay Experiencia, inmobiliaria del Oriente Antioqueño.</p>",
+  "shortDescription": null,
+  "video": null,
+  "tour360Url": null,
+  "enrichedData": {
+    "version": 2,
+    "proximity": {
+      "narrativeShort": "Sin coordenadas — no calculable"
+    },
+    "computedAt": "2026-12-01T22:00:34.064379+00:00",
+    "disclaimer": "Estimacion referencial calculada automaticamente desde 22,499 listings de mercado. NO constituye avaluo certificado. Para avaluos legales (escrituras, garantias, juicios) consultar profesional inscrito en RAA (Ley 1673/2013).",
+    "depreciation": {
+      "applicable": false,
+      "narrativeShort": "No aplica — es lote, no construccion"
+    },
+    "republishedIn": {
+      "count": 0,
+      "domains": [],
+      "matchType": null
+    },
+    "marketActivity": {
+      "newInLast30Days": 5,
+      "saturationLabel": "escaso",
+      "medianListingAgeMonths": 0,
+      "competitorListingsActive": 5
+    },
+    "marketBenchmark": {
+      "level": "L3",
+      "codPct": 182.5,
+      "method": "comparables_jerarquicos_v2",
+      "p25PxM2": 201416,
+      "p75PxM2": 647160,
+      "segment": {
+        "city": "Rionegro",
+        "family": "lote",
+        "areaBand": "6-12k m²",
+        "transaction": "venta",
+        "propertyType": "lote"
+      },
+      "p25Price": 585000000,
+      "p75Price": 1575000000,
+      "confidence": "insufficient",
+      "medianPxM2": 288633,
+      "medianPrice": 899104000,
+      "levelCriteria": "misma ciudad, solo familia",
+      "comparablesRaw": 25,
+      "comparablesCount": 22,
+      "medianRecencyMonths": 0
+    },
+    "comparablesPublic": [
+      {
+        "pxM2": 84000,
+        "zone": "VEREDA SAN LUIS",
+        "price": 908208000,
+        "title": "LOTES EN VENTA  MAS CASA",
+        "areaM2": 10812,
+        "distanceKm": null
+      },
+      {
+        "pxM2": 145301,
+        "zone": "Rionegro",
+        "price": 1206000000,
+        "title": "Lote en Rionegro — RIONEGRO",
+        "areaM2": 8300,
+        "distanceKm": null
+      },
+      {
+        "pxM2": 549144,
+        "zone": "Rionegro",
+        "price": 4399200000,
+        "title": "Lote en Rionegro — RIONEGRO",
+        "areaM2": 8011,
+        "distanceKm": null
+      },
+      {
+        "pxM2": 110000,
+        "zone": "Rionegro",
+        "price": 874500000,
+        "title": "Lote en Rionegro — RIONEGRO",
+        "areaM2": 7950,
+        "distanceKm": null
+      },
+      {
+        "pxM2": 206896,
+        "zone": "Rionegro",
+        "price": 1500000000,
+        "title": "Lote en Rionegro — RIONEGRO",
+        "areaM2": 7250,
+        "distanceKm": null
+      }
+    ],
+    "competitivePosition": {
+      "status": "SIN_BENCHMARK",
+      "confidence": "insufficient",
+      "narrativeLong": "Segmento muy especifico o con muestras dispersas. Mejor comparar con segmento adyacente o pricing manual con dueno.",
+      "narrativeShort": "COD alto o data antigua — sin confianza estadistica"
+    }
+  },
+  "lastSyncedAt": "2026-08-14T12:00:25.549Z",
+  "createdAt": "2026-04-30T21:04:03.297Z",
+  "updatedAt": "2026-12-01T22:00:34.203Z",
+  "publishedAt": "2026-12-01T22:00:34.237Z",
+  "locale": "es-CO",
+  "coverUrl": "https://hayexperiencia.com/media/propiedades/8124942/00.jpg",
+  "galleryUrls": [
+    "https://hayexperiencia.com/media/propiedades/8124942/00.jpg",
+    "https://hayexperiencia.com/media/propiedades/8124942/01.jpg",
+    "https://hayexperiencia.com/media/propiedades/8124942/02.jpg",
+    "https://hayexperiencia.com/media/propiedades/8124942/03.jpg"
+  ],
+  "wasiUrl": null,
+  "address": {
+    "id": 57052,
+    "country": "Colombia",
+    "department": "Antioquia",
+    "city": "Rionegro",
+    "neighborhood": "Aeropuerto",
+    "lat": null,
+    "lng": null
+  },
+  "specs": {
+    "id": 57040,
+    "areaConstruida": null,
+    "areaLote": 11660,
+    "rooms": 0,
+    "bathrooms": 0,
+    "parking": 0,
+    "floors": null,
+    "yearBuilt": null,
+    "estrato": null
+  },
+  "features": null,
+  "financial": {
+    "id": 57040,
+    "price": "5247000000",
+    "currency": "COP",
+    "administracion": null,
+    "predial": null,
+    "valorMetroCuadrado": null
+  },
+  "cover": null,
+  "gallery": [],
+  "zone": null,
+  "project": null,
+  "seo": null,
+  "localizations": []
+}

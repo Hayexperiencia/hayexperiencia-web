@@ -1,0 +1,161 @@
+{
+  "id": 29025,
+  "documentId": "exhurhz85xad7za5vednamcy",
+  "title": "Lote en venta en Autopista, Guarne – 1.272 m²",
+  "slug": "lote-en-venta-en-autopista-guarne-1-272-m-9924809",
+  "wasiId": "9924809",
+  "type": "lote",
+  "transaction": "venta",
+  "status": "activo",
+  "description": "<p>Lote campestre de 1.272 m² en venta dentro de un condominio en Guarne (Oriente Antioqueño), rodeado de zonas verdes y árboles frutales. Terreno amplio y privado, ideal para construir vivienda campestre o como inversión. Estrato 3. Precio: $270.000.000.</p><p><strong>Características</strong></p><ul><li>Área del lote: 1.272 m²</li><li>Dentro de condominio campestre con zonas verdes</li><li>Entorno natural con árboles frutales y jardín</li><li>Estrato 3 | Uso: vivienda campestre / inversión</li></ul><p><strong>Ubicación y cercanías</strong></p><p>A 2,1 km del casco urbano de Guarne, a 2,1 km de la autopista Medellín–Bogotá, a 14,5 km del Aeropuerto José María Córdova (Rionegro). Con conexión directa hacia Medellín por la autopista.</p><p><strong>Precio frente al mercado</strong></p><p>Su precio se ubica por debajo de la mediana de lotes comparables en Guarne, lo que representa una oportunidad de compra. Estimación referencial de mercado a junio de 2026, calculada con inmuebles comparables del Oriente Antioqueño; no constituye avalúo certificado (Ley 1673/2013).</p><p><strong>Agenda una visita</strong></p><p>Escríbenos por WhatsApp o solicita más información. Hay Experiencia, inmobiliaria del Oriente Antioqueño.</p>",
+  "shortDescription": null,
+  "video": null,
+  "tour360Url": null,
+  "enrichedData": {
+    "version": 2,
+    "proximity": {
+      "narrativeShort": "2.1km de autopista, 2.1km del casco urbano, 14.5km del aeropuerto JMC",
+      "distanceToMedellinKm": 14.3,
+      "distanceToAutopistaKm": 2.1,
+      "distanceToAirportJmcKm": 14.5,
+      "distanceToCascoUrbanoKm": 2.1
+    },
+    "computedAt": "2026-12-01T22:01:05.496457+00:00",
+    "disclaimer": "Estimacion referencial calculada automaticamente desde 22,499 listings de mercado. NO constituye avaluo certificado. Para avaluos legales (escrituras, garantias, juicios) consultar profesional inscrito en RAA (Ley 1673/2013).",
+    "depreciation": {
+      "applicable": false,
+      "narrativeShort": "No aplica — es lote, no construccion"
+    },
+    "republishedIn": {
+      "count": 0,
+      "domains": [],
+      "matchType": null
+    },
+    "marketActivity": {
+      "newInLast30Days": 17,
+      "saturationLabel": "moderado",
+      "medianListingAgeMonths": 0,
+      "competitorListingsActive": 17
+    },
+    "marketBenchmark": {
+      "level": "L1",
+      "codPct": 7.7,
+      "method": "comparables_jerarquicos_v2",
+      "p25PxM2": 240044,
+      "p75PxM2": 270979,
+      "segment": {
+        "city": "Guarne",
+        "family": "lote",
+        "areaBand": "500-1.5k m²",
+        "transaction": "venta",
+        "propertyType": "lote"
+      },
+      "p25Price": 290000000,
+      "p75Price": 365000000,
+      "confidence": "insufficient",
+      "medianPxM2": 251711,
+      "medianPrice": 300000000,
+      "levelCriteria": "radio 8km + area ±40%",
+      "comparablesRaw": 5,
+      "comparablesCount": 4,
+      "medianRecencyMonths": 0
+    },
+    "comparablesPublic": [
+      {
+        "pxM2": 1400000,
+        "zone": "Vereda Toldas",
+        "price": 1778000000,
+        "title": "EN VENTA LOTE INDRUSTRIAL PARQUE INDRUSTRIAL LOGIN, GUARNE",
+        "areaM2": 1270,
+        "distanceKm": 1.5
+      },
+      {
+        "pxM2": 263157,
+        "zone": "Vereda Charanga",
+        "price": 290000000,
+        "title": "LOTE EN VENTA VEREDA LA CHARANGA, GUARNE",
+        "areaM2": 1102,
+        "distanceKm": 2.4
+      },
+      {
+        "pxM2": 239382,
+        "zone": "VEREDA MONTAÑUELA",
+        "price": 310000000,
+        "title": "LOTE EN VENTA VEREDA MONTAÑUELA",
+        "areaM2": 1295,
+        "distanceKm": 3.6
+      },
+      {
+        "pxM2": 240265,
+        "zone": "VEREDA MONTAÑUELA",
+        "price": 290000000,
+        "title": "LOTE EN VENTA VEREDA MONTAÑUELA",
+        "areaM2": 1207,
+        "distanceKm": 3.6
+      },
+      {
+        "pxM2": 294444,
+        "zone": "Guarne",
+        "price": 530000000,
+        "title": "Lote en Guarne — Guarne",
+        "areaM2": 1800,
+        "distanceKm": 2.4
+      }
+    ],
+    "competitivePosition": {
+      "status": "SIN_BENCHMARK",
+      "confidence": "insufficient",
+      "narrativeLong": "Segmento muy especifico o con muestras dispersas. Mejor comparar con segmento adyacente o pricing manual con dueno.",
+      "narrativeShort": "COD alto o data antigua — sin confianza estadistica"
+    }
+  },
+  "lastSyncedAt": "2026-08-14T12:00:16.430Z",
+  "createdAt": "2026-04-30T21:04:01.232Z",
+  "updatedAt": "2026-12-01T22:01:05.761Z",
+  "publishedAt": "2026-12-01T22:01:05.790Z",
+  "locale": "es-CO",
+  "coverUrl": "https://hayexperiencia.com/media/propiedades/9924809/00.jpg",
+  "galleryUrls": [
+    "https://hayexperiencia.com/media/propiedades/9924809/00.jpg",
+    "https://hayexperiencia.com/media/propiedades/9924809/01.jpg",
+    "https://hayexperiencia.com/media/propiedades/9924809/02.jpg",
+    "https://hayexperiencia.com/media/propiedades/9924809/03.jpg",
+    "https://hayexperiencia.com/media/propiedades/9924809/04.jpg"
+  ],
+  "wasiUrl": null,
+  "address": {
+    "id": 57105,
+    "country": "Colombia",
+    "department": "Antioquia",
+    "city": "Guarne",
+    "neighborhood": "Autopista",
+    "lat": 6.29,
+    "lng": -75.46
+  },
+  "specs": {
+    "id": 57093,
+    "areaConstruida": 1272,
+    "areaLote": 1272,
+    "rooms": 0,
+    "bathrooms": 0,
+    "parking": 0,
+    "floors": null,
+    "yearBuilt": null,
+    "estrato": 3
+  },
+  "features": null,
+  "financial": {
+    "id": 57093,
+    "price": "270000000",
+    "currency": "COP",
+    "administracion": null,
+    "predial": null,
+    "valorMetroCuadrado": null
+  },
+  "cover": null,
+  "gallery": [],
+  "zone": null,
+  "project": null,
+  "seo": null,
+  "localizations": []
+}

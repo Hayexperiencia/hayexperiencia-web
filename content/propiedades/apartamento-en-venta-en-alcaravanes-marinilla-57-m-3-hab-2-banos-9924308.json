@@ -1,0 +1,177 @@
+{
+  "id": 29024,
+  "documentId": "ak38n0shthl28oewbyc6me55",
+  "title": "Apartamento en venta en Alcaravanes, Marinilla – 57 m², 3 hab, 2 baños",
+  "slug": "apartamento-en-venta-en-alcaravanes-marinilla-57-m-3-hab-2-banos-9924308",
+  "wasiId": "9924308",
+  "type": "apartamento",
+  "transaction": "venta",
+  "status": "activo",
+  "description": "<p>Apartamento de 57 m² en venta en el sector Alcaravanes, Marinilla (Oriente Antioqueño). Tiene 3 habitaciones con clóset, 2 baños (uno en la alcoba principal), cocina integral y parqueadero asignado. Ubicado en un séptimo piso con ascensor, en una unidad cerrada con portería. Precio: $280.000.000.</p><p><strong>Características</strong></p><ul><li>Área: 57 m² construidos</li><li>3 habitaciones con clóset | 2 baños (principal con baño en la alcoba)</li><li>Cocina integral | Cuarto útil</li><li>1 parqueadero asignado | Piso 7 con ascensor</li><li>Estrato 3 | Administración: $296.000</li><li>Servicios: agua, gas domiciliario y electricidad</li><li>Unidad cerrada: portería, zona infantil, cancha de fútbol y de baloncesto, acceso pavimentado</li></ul><p><strong>Ubicación y cercanías</strong></p><p>A 1,6 km del casco urbano de Marinilla, a 1,6 km de la autopista Medellín–Bogotá, a 8,2 km del Aeropuerto José María Córdova (Rionegro). Con conexión directa hacia Medellín por la autopista.</p><p><strong>Precio frente al mercado</strong></p><p>El precio está en línea con la mediana de apartamentos comparables en Marinilla, sustentable con datos de mercado. Estimación referencial de mercado a junio de 2026, calculada con inmuebles comparables del Oriente Antioqueño; no constituye avalúo certificado (Ley 1673/2013).</p><p><strong>Agenda una visita</strong></p><p>Escríbenos por WhatsApp o solicita más información. Hay Experiencia, inmobiliaria del Oriente Antioqueño.</p>",
+  "shortDescription": null,
+  "video": null,
+  "tour360Url": null,
+  "enrichedData": {
+    "version": 2,
+    "proximity": {
+      "narrativeShort": "1.6km de autopista, 1.6km del casco urbano, 8.2km del aeropuerto JMC",
+      "distanceToMedellinKm": 26.5,
+      "distanceToAutopistaKm": 1.6,
+      "distanceToAirportJmcKm": 8.2,
+      "distanceToCascoUrbanoKm": 1.6
+    },
+    "computedAt": "2026-12-01T22:01:04.931498+00:00",
+    "disclaimer": "Estimacion referencial calculada automaticamente desde 22,499 listings de mercado. NO constituye avaluo certificado. Para avaluos legales (escrituras, garantias, juicios) consultar profesional inscrito en RAA (Ley 1673/2013).",
+    "depreciation": {
+      "yearBuilt": null,
+      "confidence": "insufficient",
+      "narrativeLong": "Wasi no tiene building_date para esta propiedad. Verificar con dueno antes de mostrar al cliente.",
+      "narrativeShort": "Sin dato de ano de construccion"
+    },
+    "republishedIn": {
+      "count": 0,
+      "domains": [],
+      "matchType": null
+    },
+    "marketActivity": {
+      "newInLast30Days": 117,
+      "saturationLabel": "saturado",
+      "medianListingAgeMonths": 0,
+      "competitorListingsActive": 124
+    },
+    "marketBenchmark": {
+      "level": "L0",
+      "codPct": 10.6,
+      "method": "comparables_jerarquicos_v2",
+      "p25PxM2": 5390625,
+      "p75PxM2": 6514907,
+      "segment": {
+        "city": "Marinilla",
+        "family": "apto",
+        "areaBand": "50-80m²",
+        "transaction": "venta",
+        "propertyType": "apartamento"
+      },
+      "p25Price": 325000000,
+      "p75Price": 375500000,
+      "confidence": "high",
+      "medianPxM2": 6250000,
+      "medianPrice": 350000000,
+      "levelCriteria": "radio 3km + area ±25%",
+      "comparablesRaw": 15,
+      "comparablesCount": 15,
+      "medianRecencyMonths": 0
+    },
+    "comparablesPublic": [
+      {
+        "pxM2": 6386014,
+        "zone": "Colina de Alcaravanes",
+        "price": 358000000,
+        "title": "Apartameto Venta- Unidad Cerrada Colina de Alcaravanes",
+        "areaM2": 56.06,
+        "distanceKm": 0.5
+      },
+      {
+        "pxM2": 4074074,
+        "zone": "Sauces",
+        "price": 220000000,
+        "title": "APARTAMENTO QUINTO PISO LUNA VERDE",
+        "areaM2": 54,
+        "distanceKm": 0.4
+      },
+      {
+        "pxM2": 6375718,
+        "zone": "Marinilla",
+        "price": 355000000,
+        "title": "Apartamento en Marinilla — MARINILLA",
+        "areaM2": 55.68,
+        "distanceKm": 0.6
+      },
+      {
+        "pxM2": 6727272,
+        "zone": "Colina de Alcaravanes",
+        "price": 370000000,
+        "title": "Venta apartamento Colina de Alcaravanes",
+        "areaM2": 55,
+        "distanceKm": 0.5
+      },
+      {
+        "pxM2": 5932203,
+        "zone": "alcaravanes",
+        "price": 350000000,
+        "title": "Se vende apto en colina de alcaravanes",
+        "areaM2": 59,
+        "distanceKm": 0.5
+      }
+    ],
+    "competitivePosition": {
+      "status": "BAJO",
+      "confidence": "high",
+      "pxM2Market": 6250000,
+      "pxM2Property": 4912280,
+      "narrativeLong": "Esta propiedad esta 21.4% por debajo de la mediana del segmento (apartamento 50-80m² Marinilla, 15 comparables). Posicion: BAJO.",
+      "narrativeShort": "21.4% por debajo de mediana de Marinilla",
+      "diffVsMedianCop": -76250000,
+      "diffVsMedianPct": -21.4
+    }
+  },
+  "lastSyncedAt": "2026-08-14T12:00:16.601Z",
+  "createdAt": "2026-04-30T21:04:01.312Z",
+  "updatedAt": "2026-12-01T22:01:05.171Z",
+  "publishedAt": "2026-12-01T22:01:05.197Z",
+  "locale": "es-CO",
+  "coverUrl": "https://hayexperiencia.com/media/propiedades/9924308/00.jpg",
+  "galleryUrls": [
+    "https://hayexperiencia.com/media/propiedades/9924308/00.jpg",
+    "https://hayexperiencia.com/media/propiedades/9924308/01.jpg",
+    "https://hayexperiencia.com/media/propiedades/9924308/02.jpg",
+    "https://hayexperiencia.com/media/propiedades/9924308/03.jpg",
+    "https://hayexperiencia.com/media/propiedades/9924308/04.jpg",
+    "https://hayexperiencia.com/media/propiedades/9924308/05.jpg",
+    "https://hayexperiencia.com/media/propiedades/9924308/06.jpg",
+    "https://hayexperiencia.com/media/propiedades/9924308/07.jpg",
+    "https://hayexperiencia.com/media/propiedades/9924308/08.jpg",
+    "https://hayexperiencia.com/media/propiedades/9924308/09.jpg",
+    "https://hayexperiencia.com/media/propiedades/9924308/10.jpg",
+    "https://hayexperiencia.com/media/propiedades/9924308/11.jpg",
+    "https://hayexperiencia.com/media/propiedades/9924308/12.jpg",
+    "https://hayexperiencia.com/media/propiedades/9924308/13.jpg",
+    "https://hayexperiencia.com/media/propiedades/9924308/14.jpg"
+  ],
+  "wasiUrl": null,
+  "address": {
+    "id": 57104,
+    "country": "Colombia",
+    "department": "Antioquia",
+    "city": "Marinilla",
+    "neighborhood": "Alcaravanes",
+    "lat": 6.18,
+    "lng": -75.35
+  },
+  "specs": {
+    "id": 57092,
+    "areaConstruida": 57,
+    "areaLote": 57,
+    "rooms": 3,
+    "bathrooms": 2,
+    "parking": 1,
+    "floors": null,
+    "yearBuilt": null,
+    "estrato": 3
+  },
+  "features": null,
+  "financial": {
+    "id": 57092,
+    "price": "280000000",
+    "currency": "COP",
+    "administracion": null,
+    "predial": null,
+    "valorMetroCuadrado": null
+  },
+  "cover": null,
+  "gallery": [],
+  "zone": null,
+  "project": null,
+  "seo": null,
+  "localizations": []
+}

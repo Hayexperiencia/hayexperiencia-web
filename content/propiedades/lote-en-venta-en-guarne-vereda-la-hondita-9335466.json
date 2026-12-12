@@ -1,0 +1,161 @@
+{
+  "id": 29013,
+  "documentId": "gkqf4db53xdcggh64u53tp0u",
+  "title": "🌿 ¡LOTE EN VENTA EN GUARNE – VEREDA LA HONDITA!🌿",
+  "slug": "lote-en-venta-en-guarne-vereda-la-hondita-9335466",
+  "wasiId": "9335466",
+  "type": "lote",
+  "transaction": "venta",
+  "status": "retirado",
+  "description": "<div>🌿 Lote en Venta &ndash; Vereda La Hondita, Guarne 🌿</div>\n\n<div>&iexcl;Terreno amplio, ubicaci&oacute;n estrat&eacute;gica y gran proyecci&oacute;n!</div>\n\n<div>&nbsp;</div>\n\n<div>📍 A solo 1 km de la autopista Medell&iacute;n&ndash;Bogot&aacute; y a 2 km del parque principal de Guarne.</div>\n\n<div>Zona tranquila, con excelente conectividad y alta valorizaci&oacute;n.</div>\n\n<div>&nbsp;</div>\n\n<div>📐 &Aacute;rea total: 3.500 m&sup2;</div>\n\n<div>✅ 2.500 m&sup2; casi planos y 1.000 m&sup2; en pendiente</div>\n\n<div>🚪 2 accesos independientes</div>\n\n<div>💰 Precio: $700 millones</div>\n\n<div>&nbsp;</div>\n\n<div>✨ Ideal para construir tu casa campestre, un proyecto tur&iacute;stico o de inversi&oacute;n.</div>\n\n<div>💡 Servicios disponibles cerca</div>\n\n<div>🏞️ Entorno natural, aire puro y f&aacute;cil acceso</div>\n\n<div>&nbsp;</div>\n\n<div>Una oportunidad &uacute;nica para vivir o invertir en uno de los sectores m&aacute;s apetecidos del Oriente Antioque&ntilde;o.</div>\n\n<div>&nbsp;</div>\n\n<div>📲 &iexcl;Cont&aacute;ctanos y agenda tu visita!</div>\n\n<div>&nbsp;</div>\n",
+  "shortDescription": null,
+  "video": null,
+  "tour360Url": null,
+  "enrichedData": {
+    "version": 2,
+    "proximity": {
+      "narrativeShort": "Sin coordenadas — no calculable"
+    },
+    "computedAt": "2026-12-01T22:00:58.221723+00:00",
+    "disclaimer": "Estimacion referencial calculada automaticamente desde 22,499 listings de mercado. NO constituye avaluo certificado. Para avaluos legales (escrituras, garantias, juicios) consultar profesional inscrito en RAA (Ley 1673/2013).",
+    "depreciation": {
+      "applicable": false,
+      "narrativeShort": "No aplica — es lote, no construccion"
+    },
+    "republishedIn": {
+      "count": 0,
+      "domains": [],
+      "matchType": null
+    },
+    "marketActivity": {
+      "newInLast30Days": 28,
+      "saturationLabel": "moderado",
+      "medianListingAgeMonths": 0,
+      "competitorListingsActive": 28
+    },
+    "marketBenchmark": {
+      "level": "L2",
+      "codPct": 25.5,
+      "method": "comparables_jerarquicos_v2",
+      "p25PxM2": 118731,
+      "p75PxM2": 166349,
+      "segment": {
+        "city": "Guarne",
+        "family": "lote",
+        "areaBand": "3-6k m²",
+        "transaction": "venta",
+        "propertyType": "lote"
+      },
+      "p25Price": 360000000,
+      "p75Price": 490000000,
+      "confidence": "low",
+      "medianPxM2": 135857,
+      "medianPrice": 412500000,
+      "levelCriteria": "misma ciudad + area ±50%",
+      "comparablesRaw": 25,
+      "comparablesCount": 22,
+      "medianRecencyMonths": 0
+    },
+    "comparablesPublic": [
+      {
+        "pxM2": 70028,
+        "zone": null,
+        "price": 250000000,
+        "title": "VENTA DE LOTE VEREDA ALTO DE LA MEDINA - PIEDRAS BLANCAS, GUARNE",
+        "areaM2": 3570,
+        "distanceKm": null
+      },
+      {
+        "pxM2": 64049,
+        "zone": "VEREDA LA ENEA",
+        "price": 230000000,
+        "title": "LOTE EN VENTA EN LA VEREDA LA ENEA",
+        "areaM2": 3591,
+        "distanceKm": null
+      },
+      {
+        "pxM2": 118308,
+        "zone": "Vereda Guapante",
+        "price": 400000000,
+        "title": "LOTE EN VENTA VEREDA GUAPANTE",
+        "areaM2": 3381,
+        "distanceKm": null
+      },
+      {
+        "pxM2": 386674,
+        "zone": null,
+        "price": 1300000000,
+        "title": "VENTA DE LOTE SECTOR LA BRIZUELA",
+        "areaM2": 3362,
+        "distanceKm": null
+      },
+      {
+        "pxM2": 80597,
+        "zone": "VEREDA PLAYAS GUACIRÚ",
+        "price": 270000000,
+        "title": "LOTE EN VENTA",
+        "areaM2": 3350,
+        "distanceKm": null
+      }
+    ],
+    "competitivePosition": {
+      "status": "ALTO",
+      "confidence": "low",
+      "pxM2Market": 135857,
+      "pxM2Property": 200000,
+      "narrativeLong": "Esta propiedad esta 47.2% sobre la mediana del segmento (lote 3-6k m² Guarne, 22 comparables). Posicion: ALTO.",
+      "narrativeShort": "47.2% sobre mediana de Guarne",
+      "diffVsMedianCop": 224500500,
+      "diffVsMedianPct": 47.2
+    }
+  },
+  "lastSyncedAt": "2026-05-04T12:00:08.357Z",
+  "createdAt": "2026-04-30T21:04:01.906Z",
+  "updatedAt": "2026-12-01T22:00:58.498Z",
+  "publishedAt": "2026-12-01T22:00:58.526Z",
+  "locale": "es-CO",
+  "coverUrl": "https://hayexperiencia.com/media/propiedades/9335466/00.jpg",
+  "galleryUrls": [
+    "https://hayexperiencia.com/media/propiedades/9335466/00.jpg",
+    "https://hayexperiencia.com/media/propiedades/9335466/01.jpg",
+    "https://hayexperiencia.com/media/propiedades/9335466/02.jpg",
+    "https://hayexperiencia.com/media/propiedades/9335466/03.jpg",
+    "https://hayexperiencia.com/media/propiedades/9335466/04.jpg"
+  ],
+  "wasiUrl": null,
+  "address": {
+    "id": 57093,
+    "country": "Colombia",
+    "department": "Antioquia",
+    "city": "Guarne",
+    "neighborhood": "Vereda La Honda",
+    "lat": null,
+    "lng": null
+  },
+  "specs": {
+    "id": 57081,
+    "areaConstruida": 3500,
+    "areaLote": 3500,
+    "rooms": 0,
+    "bathrooms": 0,
+    "parking": 0,
+    "floors": null,
+    "yearBuilt": null,
+    "estrato": 3
+  },
+  "features": null,
+  "financial": {
+    "id": 57081,
+    "price": "700000000",
+    "currency": "COP",
+    "administracion": null,
+    "predial": null,
+    "valorMetroCuadrado": null
+  },
+  "cover": null,
+  "gallery": [],
+  "zone": null,
+  "project": null,
+  "seo": null,
+  "localizations": []
+}

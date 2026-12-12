@@ -1,0 +1,554 @@
+{
+  "nota": "Generado por scripts/exportar-catalogo.mjs. El orden de cada lista es el orden por defecto de Strapi.",
+  "locale": "es-CO",
+  "conteos": {
+    "propiedades": 99,
+    "propiedadesPorEstado": {
+      "activo": 64,
+      "retirado": 35
+    },
+    "proyectos": 5,
+    "zonas": 10,
+    "equipo": 5,
+    "paginas": 2
+  },
+  "excluidos": {
+    "propiedad": [
+      "address.street",
+      "assignedAgent",
+      "enrichedData.argumentosVenta",
+      "enrichedData.pricingAlert",
+      "enrichedData.comparablesPrivate",
+      "enrichedData.engagement",
+      "enrichedData.sourcesUsed",
+      "enrichedData.lastFeedbackApplied"
+    ]
+  },
+  "propiedades": [
+    {
+      "slug": "apartamento-en-venta-en-caribe-marinilla-83-m-3-hab-10007795",
+      "wasiId": "10007795",
+      "status": "activo"
+    },
+    {
+      "slug": "apartamento-en-venta-en-barrio-san-jose-marinilla-42-m-2-hab-10024094",
+      "wasiId": "10024094",
+      "status": "activo"
+    },
+    {
+      "slug": "lote-en-venta-en-vereda-gaviria-marinilla-709-m-10077399",
+      "wasiId": "10077399",
+      "status": "activo"
+    },
+    {
+      "slug": "portal-de-alcaravanes-apartamentos-sobre-plano-10227416",
+      "wasiId": "10227416",
+      "status": "activo"
+    },
+    {
+      "slug": "apto-en-plante-tu-nuevo-hogar-comodidad-y-estilo-80-mts-3061271",
+      "wasiId": "3061271",
+      "status": "retirado"
+    },
+    {
+      "slug": "lote-en-venta-en-vereda-salto-arriba-marinilla-6-400-m-3107231",
+      "wasiId": "3107231",
+      "status": "activo"
+    },
+    {
+      "slug": "lote-en-venta-en-barro-blanco-rionegro-93-8-m-estrato-5-urbano-3858573",
+      "wasiId": "3858573",
+      "status": "activo"
+    },
+    {
+      "slug": "finca-en-venta-en-vereda-las-mercedes-marinilla-3-400-m-4-hab-4771260",
+      "wasiId": "4771260",
+      "status": "activo"
+    },
+    {
+      "slug": "finca-para-la-venta-en-marinilla-cascajo-arriba-6329697",
+      "wasiId": "6329697",
+      "status": "activo"
+    },
+    {
+      "slug": "apto-en-monte-verde-84-mts-2-parqueadero-marinilla-6539421",
+      "wasiId": "6539421",
+      "status": "retirado"
+    },
+    {
+      "slug": "finca-en-venta-en-san-vicente-6-921-m-de-lote-y-casa-de-170-m-6572473",
+      "wasiId": "6572473",
+      "status": "activo"
+    },
+    {
+      "slug": "finca-marinilla-60m-construidos-3857m-terreno-total-6572734",
+      "wasiId": "6572734",
+      "status": "retirado"
+    },
+    {
+      "slug": "lote-en-venta-en-marinilla-3-346-m-6668656",
+      "wasiId": "6668656",
+      "status": "activo"
+    },
+    {
+      "slug": "apartamento-en-venta-en-rionegro-65-0-m-2-hab-6846752",
+      "wasiId": "6846752",
+      "status": "activo"
+    },
+    {
+      "slug": "lotes-marinilla-construye-tus-suenos-aqui-3-500-mts-6868789",
+      "wasiId": "6868789",
+      "status": "retirado"
+    },
+    {
+      "slug": "lote-parcelacion-montana-3-800m-3-minutos-de-marinilla-7109901",
+      "wasiId": "7109901",
+      "status": "retirado"
+    },
+    {
+      "slug": "lote-en-venta-en-marinilla-3-500-m-7169833",
+      "wasiId": "7169833",
+      "status": "activo"
+    },
+    {
+      "slug": "finca-en-venta-en-salto-arriba-marinilla-3-300-m-3-hab-2-banos-7387539",
+      "wasiId": "7387539",
+      "status": "activo"
+    },
+    {
+      "slug": "lote-en-venta-en-las-mercedes-marinilla-3-346-m-7387703",
+      "wasiId": "7387703",
+      "status": "activo"
+    },
+    {
+      "slug": "vive-el-paraiso-el-rodadero-santa-marta-7398755",
+      "wasiId": "7398755",
+      "status": "retirado"
+    },
+    {
+      "slug": "lote-en-venta-en-sopetran-590-m-7487253",
+      "wasiId": "7487253",
+      "status": "activo"
+    },
+    {
+      "slug": "lote-en-venta-en-valle-del-tonusco-santa-fe-de-antioquia-3-297-m-7487255",
+      "wasiId": "7487255",
+      "status": "activo"
+    },
+    {
+      "slug": "lote-en-venta-3-330-m-vered-la-milagrosa-zona-azul-340m-7608877",
+      "wasiId": "7608877",
+      "status": "retirado"
+    },
+    {
+      "slug": "proyecto-industrial-y-comercial-en-venta-en-marinilla-lote-70-000-m-7613624",
+      "wasiId": "7613624",
+      "status": "activo"
+    },
+    {
+      "slug": "lote-en-venta-en-chaparral-guarne-3-000-m-7630547",
+      "wasiId": "7630547",
+      "status": "activo"
+    },
+    {
+      "slug": "casa-en-venta-en-santuario-3-013-m-con-bosque-3-hab-2-banos-7655523",
+      "wasiId": "7655523",
+      "status": "activo"
+    },
+    {
+      "slug": "finca-en-el-penol-220-m-7694197",
+      "wasiId": "7694197",
+      "status": "retirado"
+    },
+    {
+      "slug": "finca-en-venta-en-llanadas-marinilla-12-812-m-1-3-ha-7752935",
+      "wasiId": "7752935",
+      "status": "activo"
+    },
+    {
+      "slug": "lote-en-venta-en-belen-marinilla-2-500-m-en-condominio-monte-verde-7813851",
+      "wasiId": "7813851",
+      "status": "activo"
+    },
+    {
+      "slug": "lote-en-venta-en-aluna-campestre-test-price-444m-7813883",
+      "wasiId": "7813883",
+      "status": "activo"
+    },
+    {
+      "slug": "finca-2-500m-400m2-casa-la-honda-parte-alta-guarne-700m-7965688",
+      "wasiId": "7965688",
+      "status": "retirado"
+    },
+    {
+      "slug": "estrena-hermoso-apartaestudio-entre-rionegro-y-marinilla-7989406",
+      "wasiId": "7989406",
+      "status": "activo"
+    },
+    {
+      "slug": "estrena-hermoso-apartamento-entre-rionegro-y-marinilla-7989456",
+      "wasiId": "7989456",
+      "status": "activo"
+    },
+    {
+      "slug": "estrena-hermoso-apartamento-entre-rionegro-y-marinilla-7989489",
+      "wasiId": "7989489",
+      "status": "activo"
+    },
+    {
+      "slug": "lote-en-urbanizacion-terra-grande-102-m-de-oportunidad-7990802",
+      "wasiId": "7990802",
+      "status": "retirado"
+    },
+    {
+      "slug": "apartamento-en-venta-marinilla-colina-de-alcaravanes-8012925",
+      "wasiId": "8012925",
+      "status": "activo"
+    },
+    {
+      "slug": "proyecto-distrito-plaza-bello-apto-tipo-f-71-m-bello-8054614",
+      "wasiId": "8054614",
+      "status": "retirado"
+    },
+    {
+      "slug": "lotes-via-marinilla-el-penol-sector-de-alta-valorizacion-8061699",
+      "wasiId": "8061699",
+      "status": "activo"
+    },
+    {
+      "slug": "lote-en-venta-en-parcelacion-alto-de-las-palmas-medellin-1-738-m-8072273",
+      "wasiId": "8072273",
+      "status": "activo"
+    },
+    {
+      "slug": "lote-en-venta-en-condominio-villa-del-este-llano-grande-119-m-8077990",
+      "wasiId": "8077990",
+      "status": "activo"
+    },
+    {
+      "slug": "oportunidad-unica-en-marinilla-vereda-el-pozo-8078074",
+      "wasiId": "8078074",
+      "status": "retirado"
+    },
+    {
+      "slug": "lotes-en-guarne-desde-200-millones-de-pesos-8093792",
+      "wasiId": "8093792",
+      "status": "retirado"
+    },
+    {
+      "slug": "lote-en-venta-en-aeropuerto-rionegro-11-660-m-1-2-ha-8124942",
+      "wasiId": "8124942",
+      "status": "activo"
+    },
+    {
+      "slug": "lote-en-venta-en-el-canada-el-carmen-de-viboral-2-000-m-8158313",
+      "wasiId": "8158313",
+      "status": "activo"
+    },
+    {
+      "slug": "apartamento-en-venta-en-el-hato-marinilla-68-7-m-3-hab-y-2-banos-8177781",
+      "wasiId": "8177781",
+      "status": "activo"
+    },
+    {
+      "slug": "lote-en-venta-en-el-marial-el-penol-3-534-m-con-vista-al-embalse-8266364",
+      "wasiId": "8266364",
+      "status": "activo"
+    },
+    {
+      "slug": "lote-en-parcelacion-tierra-prometida-guatape-8266468",
+      "wasiId": "8266468",
+      "status": "retirado"
+    },
+    {
+      "slug": "finca-en-venta-en-piedras-blancas-guarne-10-120-m-1-0-ha-8271505",
+      "wasiId": "8271505",
+      "status": "activo"
+    },
+    {
+      "slug": "tu-nuevo-hogar-en-mirador-del-hato-400-millones-8285644",
+      "wasiId": "8285644",
+      "status": "retirado"
+    },
+    {
+      "slug": "lote-13-parcelacion-la-selva-via-quirama-8297701",
+      "wasiId": "8297701",
+      "status": "retirado"
+    },
+    {
+      "slug": "apartamento-en-venta-en-los-giraldos-marinilla-8319718",
+      "wasiId": "8319718",
+      "status": "activo"
+    },
+    {
+      "slug": "lote-en-las-mercedes-3-350-m-vista-y-naturaleza-8341952",
+      "wasiId": "8341952",
+      "status": "retirado"
+    },
+    {
+      "slug": "lote-en-venta-en-santuario-3-340-m-plano-a-400-m-de-la-autopista-8346962",
+      "wasiId": "8346962",
+      "status": "activo"
+    },
+    {
+      "slug": "apartamento-en-venta-en-marinilla-55-m-3-hab-2-banos-piso-2-8454789",
+      "wasiId": "8454789",
+      "status": "activo"
+    },
+    {
+      "slug": "lote-en-venta-en-gaviria-marinilla-2-500-m-8460465",
+      "wasiId": "8460465",
+      "status": "activo"
+    },
+    {
+      "slug": "lote-en-senderos-de-fizebad-tu-lugar-ideal-para-vivir-8511574",
+      "wasiId": "8511574",
+      "status": "retirado"
+    },
+    {
+      "slug": "lote-en-venta-en-cascajo-abajo-marinilla-3-425-m-8542374",
+      "wasiId": "8542374",
+      "status": "activo"
+    },
+    {
+      "slug": "casa-en-venta-en-campo-alegre-marinilla-1-200-m-4-hab-8619060",
+      "wasiId": "8619060",
+      "status": "activo"
+    },
+    {
+      "slug": "lote-de-2-516-m-en-guarne-acceso-directo-480-000-000-8946075",
+      "wasiId": "8946075",
+      "status": "retirado"
+    },
+    {
+      "slug": "finca-en-venta-en-marinilla-6-956-m-casa-de-200-m-5-hab-8975628",
+      "wasiId": "8975628",
+      "status": "activo"
+    },
+    {
+      "slug": "lote-en-venta-en-san-vicente-8976015",
+      "wasiId": "8976015",
+      "status": "activo"
+    },
+    {
+      "slug": "casa-campestre-en-venta-en-el-retiro-234-m-2-hab-lote-1-823-m-8993845",
+      "wasiId": "8993845",
+      "status": "activo"
+    },
+    {
+      "slug": "casa-campestre-en-venta-en-rionegro-2-570-m-8998814",
+      "wasiId": "8998814",
+      "status": "activo"
+    },
+    {
+      "slug": "casa-campestre-en-venta-en-marinilla-1-500-m-9039603",
+      "wasiId": "9039603",
+      "status": "activo"
+    },
+    {
+      "slug": "lotes-campestres-en-la-frontera-espacio-y-naturaleza-9068238",
+      "wasiId": "9068238",
+      "status": "retirado"
+    },
+    {
+      "slug": "encanto-campestre-con-zona-verde-100-aprovechable-9101129",
+      "wasiId": "9101129",
+      "status": "retirado"
+    },
+    {
+      "slug": "finca-en-venta-en-rionegro-3-750-m-7-hab-9211668",
+      "wasiId": "9211668",
+      "status": "retirado"
+    },
+    {
+      "slug": "apartamento-en-venta-en-bariloche-marinilla-63-m-3-hab-2-banos-9219215",
+      "wasiId": "9219215",
+      "status": "activo"
+    },
+    {
+      "slug": "lote-de-5-000-m-en-la-clara-a-10-min-de-guarne-9227047",
+      "wasiId": "9227047",
+      "status": "retirado"
+    },
+    {
+      "slug": "finca-de-ensueno-en-quirama-entre-naturaleza-y-confort-9230146",
+      "wasiId": "9230146",
+      "status": "retirado"
+    },
+    {
+      "slug": "el-lote-de-tus-suenos-en-el-santuario-9230546",
+      "wasiId": "9230546",
+      "status": "retirado"
+    },
+    {
+      "slug": "lote-en-venta-en-la-milagrosa-marinilla-1-660-m-9231472",
+      "wasiId": "9231472",
+      "status": "activo"
+    },
+    {
+      "slug": "la-oportunidad-que-esperabas-para-tener-tu-apartamento-en-santuario-9239043",
+      "wasiId": "9239043",
+      "status": "retirado"
+    },
+    {
+      "slug": "lote-en-venta-en-sajonia-rionegro-4-810-m-cerca-al-aeropuerto-9274056",
+      "wasiId": "9274056",
+      "status": "activo"
+    },
+    {
+      "slug": "lote-con-cabana-en-madera-en-medio-de-la-naturaleza-9275562",
+      "wasiId": "9275562",
+      "status": "retirado"
+    },
+    {
+      "slug": "apartamento-en-venta-en-alcaravanes-marinilla-54-m-2-hab-9278410",
+      "wasiId": "9278410",
+      "status": "activo"
+    },
+    {
+      "slug": "lote-en-venta-en-guatape-17-ha-170-000-m-con-mirador-al-embalse-9285406",
+      "wasiId": "9285406",
+      "status": "activo"
+    },
+    {
+      "slug": "lote-en-venta-en-el-retiro-2-500-m-9295358",
+      "wasiId": "9295358",
+      "status": "activo"
+    },
+    {
+      "slug": "finca-en-venta-en-vereda-montanez-guarne-6-500-m-7-hab-9303585",
+      "wasiId": "9303585",
+      "status": "activo"
+    },
+    {
+      "slug": "vive-en-la-casa-campestre-que-siempre-sonaste-9319828",
+      "wasiId": "9319828",
+      "status": "retirado"
+    },
+    {
+      "slug": "vive-en-lorient-tu-nuevo-hogar-en-la-ceja-9324148",
+      "wasiId": "9324148",
+      "status": "retirado"
+    },
+    {
+      "slug": "terreno-de-ensueno-en-guatape-agua-y-potencial-9328234",
+      "wasiId": "9328234",
+      "status": "retirado"
+    },
+    {
+      "slug": "finca-en-venta-en-rionegro-3-750-m-374-m-construidos-7-hab-9330992",
+      "wasiId": "9330992",
+      "status": "activo"
+    },
+    {
+      "slug": "lote-en-venta-en-guarne-vereda-la-hondita-9335466",
+      "wasiId": "9335466",
+      "status": "retirado"
+    },
+    {
+      "slug": "casa-en-venta-en-marinilla-4-habitaciones-3-parqueaderos-9336993",
+      "wasiId": "9336993",
+      "status": "activo"
+    },
+    {
+      "slug": "casa-campestre-de-ensueno-en-santa-fe-de-antioquia-9346474",
+      "wasiId": "9346474",
+      "status": "retirado"
+    },
+    {
+      "slug": "lote-en-parcelacion-1215m-guarne-a-5-minutos-de-la-autopista-9352898",
+      "wasiId": "9352898",
+      "status": "retirado"
+    },
+    {
+      "slug": "lote-en-venta-en-san-vicente-vereda-porvenir-a-10-min-del-parque-9359167",
+      "wasiId": "9359167",
+      "status": "activo"
+    },
+    {
+      "slug": "casa-campestre-en-venta-en-san-vicente-1-950-m-4-hab-9391134",
+      "wasiId": "9391134",
+      "status": "activo"
+    },
+    {
+      "slug": "casa-en-venta-tu-nuevo-hogar-te-espera-9450657",
+      "wasiId": "9450657",
+      "status": "retirado"
+    },
+    {
+      "slug": "casa-campestre-en-venta-en-ferrer-san-vicente-9459824",
+      "wasiId": "9459824",
+      "status": "activo"
+    },
+    {
+      "slug": "oferta-apartamento-en-marinilla-neo-apartamento-de-46-metros-9484969",
+      "wasiId": "9484969",
+      "status": "retirado"
+    },
+    {
+      "slug": "apartamento-en-venta-en-laureles-9822468",
+      "wasiId": "9822468",
+      "status": "activo"
+    },
+    {
+      "slug": "finca-en-venta-en-la-planta-marinilla-1-500-m-4-hab-4-banos-9885567",
+      "wasiId": "9885567",
+      "status": "activo"
+    },
+    {
+      "slug": "apartamento-en-venta-en-alcaravanes-marinilla-57-m-3-hab-2-banos-9924308",
+      "wasiId": "9924308",
+      "status": "activo"
+    },
+    {
+      "slug": "lote-en-venta-en-autopista-guarne-1-272-m-9924809",
+      "wasiId": "9924809",
+      "status": "activo"
+    },
+    {
+      "slug": "finca-en-venta-en-la-laja-rionegro-4-150-m-3-hab-9980932",
+      "wasiId": "9980932",
+      "status": "activo"
+    },
+    {
+      "slug": "finca-en-venta-en-las-mercedes-marinilla-3-000-m-4-hab-3-garajes-9990574",
+      "wasiId": "9990574",
+      "status": "activo"
+    },
+    {
+      "slug": "apartamento-en-venta-arriendo-en-acacias-marinilla-57-m-2-hab-9991379",
+      "wasiId": "9991379",
+      "status": "activo"
+    }
+  ],
+  "proyectos": [
+    "aluna",
+    "el-faro",
+    "aquaverde",
+    "remanso",
+    "portal-de-alcaravanes"
+  ],
+  "zonas": [
+    "marinilla",
+    "rionegro",
+    "la-ceja",
+    "el-penol",
+    "guatape",
+    "el-retiro",
+    "el-carmen-de-viboral",
+    "san-vicente-ferrer",
+    "guarne",
+    "santuario"
+  ],
+  "equipo": [
+    "gabriel-ramirez",
+    "yoko-giraldo",
+    "cesar-delgado",
+    "laura-hoyos",
+    "yesica-vergara"
+  ],
+  "paginas": [
+    "contacto",
+    "nosotros"
+  ]
+}

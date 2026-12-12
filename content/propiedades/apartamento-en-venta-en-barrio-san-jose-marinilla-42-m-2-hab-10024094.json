@@ -1,0 +1,173 @@
+{
+  "id": 28931,
+  "documentId": "frnjfai8u0mwee6gdap9jd6p",
+  "title": "Apartamento en venta en Barrio San José, Marinilla – 42 m², 2 hab",
+  "slug": "apartamento-en-venta-en-barrio-san-jose-marinilla-42-m-2-hab-10024094",
+  "wasiId": "10024094",
+  "type": "apartamento",
+  "transaction": "venta",
+  "status": "activo",
+  "description": "<p>Apartamento de 42 m² en venta en el proyecto Altos de San José, Barrio San José, Marinilla (Oriente Antioqueño). Tiene 2 habitaciones, 1 baño y se ubica en el piso 10, con ascensor. Se entrega en obra gris, con acabados opcionales por costo adicional. Estrato 3. Precio desde $180.000.000.</p><p><strong>Características</strong></p><ul><li>Área: 42 m² construidos</li><li>2 habitaciones | 1 baño</li><li>Piso 10 con ascensor</li><li>Estrato 3</li><li>Entrega en obra gris (acabados con costo adicional de $35.000.000)</li><li>Unidad con zonas verdes</li><li>Proyecto Altos de San José, torre 1 (varias unidades disponibles)</li></ul><p><strong>Agenda una visita</strong></p><p>Escríbenos por WhatsApp o solicita más información. Hay Experiencia, inmobiliaria del Oriente Antioqueño.</p>",
+  "shortDescription": null,
+  "video": null,
+  "tour360Url": null,
+  "enrichedData": {
+    "version": 2,
+    "proximity": {
+      "narrativeShort": "0.7km de autopista, 0.7km del casco urbano, 9.3km del aeropuerto JMC",
+      "distanceToMedellinKm": 27.6,
+      "distanceToAutopistaKm": 0.7,
+      "distanceToAirportJmcKm": 9.3,
+      "distanceToCascoUrbanoKm": 0.7
+    },
+    "computedAt": "2026-12-01T22:00:07.118925+00:00",
+    "disclaimer": "Estimacion referencial calculada automaticamente desde 22,499 listings de mercado. NO constituye avaluo certificado. Para avaluos legales (escrituras, garantias, juicios) consultar profesional inscrito en RAA (Ley 1673/2013).",
+    "depreciation": {
+      "yearBuilt": null,
+      "confidence": "insufficient",
+      "narrativeLong": "Wasi no tiene building_date para esta propiedad. Verificar con dueno antes de mostrar al cliente.",
+      "narrativeShort": "Sin dato de ano de construccion"
+    },
+    "republishedIn": {
+      "count": 1,
+      "domains": [
+        "casainmobiliariajuridica.com"
+      ],
+      "matchType": "shared_listing"
+    },
+    "marketActivity": {
+      "newInLast30Days": 13,
+      "saturationLabel": "moderado",
+      "medianListingAgeMonths": 0,
+      "competitorListingsActive": 15
+    },
+    "marketBenchmark": {
+      "level": "L1",
+      "codPct": 7.3,
+      "method": "comparables_jerarquicos_v2",
+      "p25PxM2": 5809090,
+      "p75PxM2": 6560815,
+      "segment": {
+        "city": "Marinilla",
+        "family": "apto",
+        "areaBand": "<50m²",
+        "transaction": "venta",
+        "propertyType": "apartamento"
+      },
+      "p25Price": 312500000,
+      "p75Price": 370000000,
+      "confidence": "medium",
+      "medianPxM2": 6315789,
+      "medianPrice": 350000000,
+      "levelCriteria": "radio 8km + area ±40%",
+      "comparablesRaw": 25,
+      "comparablesCount": 23,
+      "medianRecencyMonths": 0
+    },
+    "comparablesPublic": [
+      {
+        "pxM2": 4074074,
+        "zone": "Sauces",
+        "price": 220000000,
+        "title": "APARTAMENTO QUINTO PISO LUNA VERDE",
+        "areaM2": 54,
+        "distanceKm": 1.4
+      },
+      {
+        "pxM2": 6603773,
+        "zone": "Alcaravanes",
+        "price": 350000000,
+        "title": "APARTAMENTO DECIMO PISO COLINA DE ALCARAVANES",
+        "areaM2": 53,
+        "distanceKm": 1.6
+      },
+      {
+        "pxM2": 6727272,
+        "zone": "Colina de Alcaravanes",
+        "price": 370000000,
+        "title": "Venta apartamento Colina de Alcaravanes",
+        "areaM2": 55,
+        "distanceKm": 1.6
+      },
+      {
+        "pxM2": 6900000,
+        "zone": "La Dalia",
+        "price": 396888000,
+        "title": "PROYECTO LAURUM",
+        "areaM2": 57.52,
+        "distanceKm": 1.1
+      },
+      {
+        "pxM2": 6375718,
+        "zone": "Marinilla",
+        "price": 355000000,
+        "title": "Apartamento en Marinilla — MARINILLA",
+        "areaM2": 55.68,
+        "distanceKm": 1.6
+      }
+    ],
+    "competitivePosition": {
+      "status": "BAJO",
+      "confidence": "medium",
+      "pxM2Market": 6315789,
+      "pxM2Property": 4285714,
+      "narrativeLong": "Esta propiedad esta 32.1% por debajo de la mediana del segmento (apartamento <50m² Marinilla, 23 comparables). Posicion: BAJO.",
+      "narrativeShort": "32.1% por debajo de mediana de Marinilla",
+      "diffVsMedianCop": -85263138,
+      "diffVsMedianPct": -32.1
+    }
+  },
+  "lastSyncedAt": "2026-08-14T12:00:14.339Z",
+  "createdAt": "2026-06-03T00:00:08.655Z",
+  "updatedAt": "2026-12-01T22:00:07.904Z",
+  "publishedAt": "2026-12-01T22:00:08.077Z",
+  "locale": "es-CO",
+  "coverUrl": "https://hayexperiencia.com/media/propiedades/10024094/00.jpg",
+  "galleryUrls": [
+    "https://hayexperiencia.com/media/propiedades/10024094/00.jpg",
+    "https://hayexperiencia.com/media/propiedades/10024094/01.jpg",
+    "https://hayexperiencia.com/media/propiedades/10024094/02.jpg",
+    "https://hayexperiencia.com/media/propiedades/10024094/03.jpg",
+    "https://hayexperiencia.com/media/propiedades/10024094/04.jpg",
+    "https://hayexperiencia.com/media/propiedades/10024094/05.jpg",
+    "https://hayexperiencia.com/media/propiedades/10024094/06.jpg",
+    "https://hayexperiencia.com/media/propiedades/10024094/07.jpg",
+    "https://hayexperiencia.com/media/propiedades/10024094/08.jpg"
+  ],
+  "wasiUrl": null,
+  "address": {
+    "id": 57011,
+    "country": "Colombia",
+    "department": "Antioquia",
+    "city": "Marinilla",
+    "neighborhood": "Barrio San José",
+    "lat": 6.18,
+    "lng": -75.34
+  },
+  "specs": {
+    "id": 56999,
+    "areaConstruida": 42,
+    "areaLote": 42,
+    "rooms": 2,
+    "bathrooms": 1,
+    "parking": 0,
+    "floors": null,
+    "yearBuilt": null,
+    "estrato": 3
+  },
+  "features": null,
+  "financial": {
+    "id": 56999,
+    "price": "180000000",
+    "currency": "COP",
+    "administracion": null,
+    "predial": null,
+    "valorMetroCuadrado": null
+  },
+  "cover": null,
+  "gallery": [],
+  "zone": null,
+  "project": null,
+  "seo": null,
+  "localizations": []
+}

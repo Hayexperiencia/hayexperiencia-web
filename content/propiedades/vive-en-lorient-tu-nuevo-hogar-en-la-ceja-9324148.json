@@ -1,0 +1,167 @@
+{
+  "id": 29010,
+  "documentId": "j1nvkcsbg8baemxwm73nj4db",
+  "title": "🏡✨ ¡VIVE EN LÓRIENT, TU NUEVO HOGAR EN LA CEJA! 🌿🌇",
+  "slug": "vive-en-lorient-tu-nuevo-hogar-en-la-ceja-9324148",
+  "wasiId": "9324148",
+  "type": "apartamento",
+  "transaction": "venta",
+  "status": "retirado",
+  "description": "<p>🌟 <strong>&iexcl;APARTAMENTOS DE LUJO EN L&Oacute;RIENT &ndash; LA CEJA!</strong> 🏞️✨</p>\n\n<p><strong>Tu nuevo estilo de vida te espera en el Oriente Antioque&ntilde;o</strong> 🏡💫</p>\n\n<p>&iquest;Buscas un lugar con todas las comodidades, en un entorno campestre pero cerca de todo? 😍<br />\n<strong>L&oacute;rient</strong>&nbsp; lujo, tranquilidad, y una ubicaci&oacute;n privilegiada a solo <strong>3 minutos del parque principal de La Ceja</strong> 🛣️🌳</p>\n\n<p>🏢 <strong>Proyecto exclusivo de 5 torres, 5 pisos cada una</strong><br />\nDise&ntilde;ado para vivir con confort, elegancia y espacios pensados en tu bienestar 🧘&zwj;♀️✨</p>\n\n<p>🔑 <strong>Apartamentos disponibles (332 y 333): con ascensor :)</strong></p>\n\n<ul>\n <li>\n <p>🛏️ 3 habitaciones</p>\n </li>\n <li>\n <p>🚿 2 ba&ntilde;os</p>\n </li>\n <li>\n <p>🛋️ Sala, 🍽️ comedor, 🍳 cocina integral</p>\n </li>\n <li>\n <p>🌇 Balc&oacute;n amplio con vista a La Ceja</p>\n </li>\n <li>\n <p>🧰 Cuarto &uacute;til</p>\n </li>\n <li>\n <p>🚗 Parqueaderos para camionetas grandes</p>\n </li>\n <li>\n <p>🪵 <strong>Acabados modernos y de alta calidad</strong><br />\n 💰 <strong>Precio: $520 millones<br />\n administracion 227.000</strong></p>\n </li>\n</ul>\n\n<p>🎯 <strong>ZONAS COMUNES PREMIUM</strong>:</p>\n\n<ul>\n <li>\n <p>🍖 <strong>Zona BBQ</strong></p>\n </li>\n <li>\n <p>🧖&zwj;♀️ <strong>Turco y sauna</strong></p>\n </li>\n <li>\n <p>☀️ <strong>Sol&aacute;rium</strong></p>\n </li>\n <li>\n <p>🏊&zwj;♂️ <strong>Piscina adultos y piscina ni&ntilde;os</strong></p>\n </li>\n <li>\n <p>🏀 <strong>Cancha m&uacute;ltiple</strong></p>\n </li>\n <li>\n <p>🏠 <strong>Sal&oacute;n social</strong></p>\n </li>\n <li>\n <p>🏋️ <strong>Gimnasio equipado</strong></p>\n </li>\n <li>\n <p>💻 <strong>&Aacute;rea de coworking</strong></p>\n </li>\n</ul>\n\n<p>🌿 Todo esto en un entorno campestre que brinda paz, aire puro y conexi&oacute;n con la naturaleza 🌄</p>\n\n<p>📲 <strong>Agenda tu visita hoy mismo</strong><br />\n&iexcl;No dejes pasar esta oportunidad de vivir o invertir en uno de los proyectos m&aacute;s exclusivos de La Ceja! ✨🔑</p>\n",
+  "shortDescription": null,
+  "video": null,
+  "tour360Url": null,
+  "enrichedData": {
+    "version": 2,
+    "proximity": {
+      "narrativeShort": "11.0km de autopista, 1.5km del casco urbano, 15.0km del aeropuerto JMC",
+      "distanceToMedellinKm": 29.7,
+      "distanceToAutopistaKm": 11,
+      "distanceToAirportJmcKm": 15,
+      "distanceToCascoUrbanoKm": 1.5
+    },
+    "computedAt": "2026-12-01T22:00:56.400606+00:00",
+    "disclaimer": "Estimacion referencial calculada automaticamente desde 22,499 listings de mercado. NO constituye avaluo certificado. Para avaluos legales (escrituras, garantias, juicios) consultar profesional inscrito en RAA (Ley 1673/2013).",
+    "depreciation": {
+      "yearBuilt": null,
+      "confidence": "insufficient",
+      "narrativeLong": "Wasi no tiene building_date para esta propiedad. Verificar con dueno antes de mostrar al cliente.",
+      "narrativeShort": "Sin dato de ano de construccion"
+    },
+    "republishedIn": {
+      "count": 0,
+      "domains": [],
+      "matchType": null
+    },
+    "marketActivity": {
+      "newInLast30Days": 14,
+      "saturationLabel": "moderado",
+      "medianListingAgeMonths": 0,
+      "competitorListingsActive": 16
+    },
+    "marketBenchmark": {
+      "level": "L2",
+      "codPct": 16.5,
+      "method": "comparables_jerarquicos_v2",
+      "p25PxM2": 5612244,
+      "p75PxM2": 7910447,
+      "segment": {
+        "city": "La Ceja",
+        "family": "apto",
+        "areaBand": "50-80m²",
+        "transaction": "venta",
+        "propertyType": "apartamento"
+      },
+      "p25Price": 275000000,
+      "p75Price": 530000000,
+      "confidence": "low",
+      "medianPxM2": 6312292,
+      "medianPrice": 420000000,
+      "levelCriteria": "misma ciudad + area ±50%",
+      "comparablesRaw": 21,
+      "comparablesCount": 21,
+      "medianRecencyMonths": 0
+    },
+    "comparablesPublic": [
+      {
+        "pxM2": 7910447,
+        "zone": "La ceja",
+        "price": 530000000,
+        "title": "Apartamento en La Ceja — LA CEJA",
+        "areaM2": 67,
+        "distanceKm": null
+      },
+      {
+        "pxM2": 8690528,
+        "zone": "La ceja",
+        "price": 590000000,
+        "title": "Apartamento en La Ceja — LA CEJA",
+        "areaM2": 67.89,
+        "distanceKm": null
+      },
+      {
+        "pxM2": 6470588,
+        "zone": "La ceja",
+        "price": 440000000,
+        "title": "Apartamento en La Ceja — LA CEJA",
+        "areaM2": 68,
+        "distanceKm": null
+      },
+      {
+        "pxM2": 6323529,
+        "zone": "La ceja",
+        "price": 430000000,
+        "title": "Apartamento en La Ceja — LA CEJA",
+        "areaM2": 68,
+        "distanceKm": null
+      },
+      {
+        "pxM2": 7794117,
+        "zone": "La ceja",
+        "price": 530000000,
+        "title": "Apartamento en La Ceja — LA CEJA",
+        "areaM2": 68,
+        "distanceKm": null
+      }
+    ],
+    "competitivePosition": {
+      "status": "EN_RANGO",
+      "confidence": "low",
+      "pxM2Market": 6312292,
+      "pxM2Property": 7761194,
+      "narrativeLong": "Esta propiedad esta 23.0% sobre la mediana del segmento (apartamento 50-80m² La Ceja, 21 comparables). Posicion: EN_RANGO.",
+      "narrativeShort": "23.0% sobre mediana de La Ceja",
+      "diffVsMedianCop": 97076436,
+      "diffVsMedianPct": 23
+    }
+  },
+  "lastSyncedAt": "2026-05-04T12:00:08.644Z",
+  "createdAt": "2026-04-30T21:04:02.042Z",
+  "updatedAt": "2026-12-01T22:00:56.692Z",
+  "publishedAt": "2026-12-01T22:00:56.715Z",
+  "locale": "es-CO",
+  "coverUrl": "https://hayexperiencia.com/media/propiedades/9324148/00.jpg",
+  "galleryUrls": [
+    "https://hayexperiencia.com/media/propiedades/9324148/00.jpg",
+    "https://hayexperiencia.com/media/propiedades/9324148/01.jpg",
+    "https://hayexperiencia.com/media/propiedades/9324148/02.jpg",
+    "https://hayexperiencia.com/media/propiedades/9324148/03.jpg",
+    "https://hayexperiencia.com/media/propiedades/9324148/04.jpg"
+  ],
+  "wasiUrl": null,
+  "address": {
+    "id": 57090,
+    "country": "Colombia",
+    "department": "Antioquia",
+    "city": "La Ceja",
+    "neighborhood": null,
+    "lat": 6.03,
+    "lng": -75.42
+  },
+  "specs": {
+    "id": 57078,
+    "areaConstruida": 67,
+    "areaLote": 67,
+    "rooms": 3,
+    "bathrooms": 2,
+    "parking": 1,
+    "floors": null,
+    "yearBuilt": null,
+    "estrato": 3
+  },
+  "features": null,
+  "financial": {
+    "id": 57078,
+    "price": "520000000",
+    "currency": "COP",
+    "administracion": null,
+    "predial": null,
+    "valorMetroCuadrado": null
+  },
+  "cover": null,
+  "gallery": [],
+  "zone": null,
+  "project": null,
+  "seo": null,
+  "localizations": []
+}

@@ -1,0 +1,165 @@
+{
+  "id": 28993,
+  "documentId": "j2os50szj5j7dn1ud0f49cfh",
+  "title": "Casa Campestre en venta en Marinilla – 1.500 m²",
+  "slug": "casa-campestre-en-venta-en-marinilla-1-500-m-9039603",
+  "wasiId": "9039603",
+  "type": "otro",
+  "transaction": "venta",
+  "status": "activo",
+  "description": "<p>Lote de 1.500 m² en venta en la parcelación cerrada Aqua Verde, vereda San Bosco, Marinilla (Oriente Antioqueño). Terreno con urbanismo, alcantarillado y acometidas de agua y luz, listo para construir vivienda campestre de hasta dos pisos. Precio: $327.000.000.</p><p><strong>Características</strong></p><ul><li>Área del lote: 1.500 m²</li><li>Parcelación cerrada de 41 lotes</li><li>Urbanismo y alcantarillado</li><li>Acometidas de agua y luz</li><li>Permite construcción de hasta dos pisos</li><li>Plan de pago: 30% inicial a 3 meses, 20% a 12 meses, 50% en la entrega</li></ul><p><strong>Ubicación</strong></p><p>Vereda San Bosco, Marinilla, en el Oriente Antioqueño, con conexión a la autopista Medellín–Bogotá.</p><p><strong>Agenda una visita</strong></p><p>Escríbenos por WhatsApp o solicita más información. Hay Experiencia, inmobiliaria del Oriente Antioqueño.</p>",
+  "shortDescription": null,
+  "video": null,
+  "tour360Url": null,
+  "enrichedData": {
+    "version": 2,
+    "proximity": {
+      "narrativeShort": "Sin coordenadas — no calculable"
+    },
+    "computedAt": "2026-12-01T22:00:47.211739+00:00",
+    "disclaimer": "Estimacion referencial calculada automaticamente desde 22,499 listings de mercado. NO constituye avaluo certificado. Para avaluos legales (escrituras, garantias, juicios) consultar profesional inscrito en RAA (Ley 1673/2013).",
+    "depreciation": {
+      "yearBuilt": null,
+      "confidence": "insufficient",
+      "narrativeLong": "Wasi no tiene building_date para esta propiedad. Verificar con dueno antes de mostrar al cliente.",
+      "narrativeShort": "Sin dato de ano de construccion"
+    },
+    "republishedIn": {
+      "count": 0,
+      "domains": [],
+      "matchType": null
+    },
+    "marketActivity": {
+      "newInLast30Days": 5,
+      "saturationLabel": "escaso",
+      "medianListingAgeMonths": 0,
+      "competitorListingsActive": 5
+    },
+    "marketBenchmark": {
+      "level": "L2",
+      "codPct": 28.4,
+      "method": "comparables_jerarquicos_v2",
+      "p25PxM2": 281442,
+      "p75PxM2": 493333,
+      "segment": {
+        "city": "Marinilla",
+        "family": "campestre",
+        "areaBand": ">1k m²",
+        "transaction": "venta",
+        "propertyType": "casa_campestre"
+      },
+      "p25Price": 390000000,
+      "p75Price": 650000000,
+      "confidence": "low",
+      "medianPxM2": 390000,
+      "medianPrice": 550000000,
+      "levelCriteria": "misma ciudad + area ±50%",
+      "comparablesRaw": 16,
+      "comparablesCount": 13,
+      "medianRecencyMonths": 0
+    },
+    "comparablesPublic": [
+      {
+        "pxM2": 493333,
+        "zone": "Pantanillo",
+        "price": 740000000,
+        "title": "Se vende finca en Marinilla - Santuario",
+        "areaM2": 1500,
+        "distanceKm": null
+      },
+      {
+        "pxM2": 464285,
+        "zone": "El Chagualo",
+        "price": 650000000,
+        "title": "Arriendo finca El Chagualo 174",
+        "areaM2": 1400,
+        "distanceKm": null
+      },
+      {
+        "pxM2": 200000,
+        "zone": "Cascajo Abajo",
+        "price": 320000000,
+        "title": "Se vende finca ubicada en cascajo abajo",
+        "areaM2": 1600,
+        "distanceKm": null
+      },
+      {
+        "pxM2": 495049,
+        "zone": "VEREDA EL SOCORRO",
+        "price": 650000000,
+        "title": "464 - FINCA VEREDA EL SOCORRO",
+        "areaM2": 1313,
+        "distanceKm": null
+      },
+      {
+        "pxM2": 495049,
+        "zone": "VEREDA CASCAJO",
+        "price": 650000000,
+        "title": "VENTA DE CASA FINCA VEREDA EL SOCORRO, MARINILLA",
+        "areaM2": 1313,
+        "distanceKm": null
+      }
+    ],
+    "competitivePosition": {
+      "status": "BAJO",
+      "confidence": "low",
+      "pxM2Market": 390000,
+      "pxM2Property": 218000,
+      "narrativeLong": "Esta propiedad esta 44.1% por debajo de la mediana del segmento (casa_campestre >1k m² Marinilla, 13 comparables). Posicion: BAJO.",
+      "narrativeShort": "44.1% por debajo de mediana de Marinilla",
+      "diffVsMedianCop": -258000000,
+      "diffVsMedianPct": -44.1
+    }
+  },
+  "lastSyncedAt": "2026-08-14T12:00:20.643Z",
+  "createdAt": "2026-04-30T21:04:02.630Z",
+  "updatedAt": "2026-12-01T22:00:47.382Z",
+  "publishedAt": "2026-12-01T22:00:47.404Z",
+  "locale": "es-CO",
+  "coverUrl": "https://hayexperiencia.com/media/propiedades/9039603/00.jpg",
+  "galleryUrls": [
+    "https://hayexperiencia.com/media/propiedades/9039603/00.jpg",
+    "https://hayexperiencia.com/media/propiedades/9039603/01.jpg",
+    "https://hayexperiencia.com/media/propiedades/9039603/02.jpg",
+    "https://hayexperiencia.com/media/propiedades/9039603/03.jpg",
+    "https://hayexperiencia.com/media/propiedades/9039603/04.jpg",
+    "https://hayexperiencia.com/media/propiedades/9039603/05.jpg",
+    "https://hayexperiencia.com/media/propiedades/9039603/06.jpg"
+  ],
+  "wasiUrl": null,
+  "address": {
+    "id": 57073,
+    "country": "Colombia",
+    "department": "Antioquia",
+    "city": "Marinilla",
+    "neighborhood": null,
+    "lat": null,
+    "lng": null
+  },
+  "specs": {
+    "id": 57061,
+    "areaConstruida": null,
+    "areaLote": 1500,
+    "rooms": 0,
+    "bathrooms": 0,
+    "parking": 0,
+    "floors": null,
+    "yearBuilt": null,
+    "estrato": null
+  },
+  "features": null,
+  "financial": {
+    "id": 57061,
+    "price": "327000000",
+    "currency": "COP",
+    "administracion": null,
+    "predial": null,
+    "valorMetroCuadrado": null
+  },
+  "cover": null,
+  "gallery": [],
+  "zone": null,
+  "project": null,
+  "seo": null,
+  "localizations": []
+}

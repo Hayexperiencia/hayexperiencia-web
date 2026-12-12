@@ -1,0 +1,168 @@
+{
+  "id": 28948,
+  "documentId": "oqol8aekkjb4336duei3veml",
+  "title": "Lote en venta en Las Mercedes, Marinilla – 3.346 m²",
+  "slug": "lote-en-venta-en-las-mercedes-marinilla-3-346-m-7387703",
+  "wasiId": "7387703",
+  "type": "lote",
+  "transaction": "venta",
+  "status": "activo",
+  "description": "<p>Lote de 3.346 m² en venta en la vereda Las Mercedes, Marinilla (Oriente Antioqueño). Terreno con explanación de al menos 400 m² lista para construir, vistas panorámicas y acceso a 300 metros de la vía pavimentada. Estrato 2. Precio: $334.600.000.</p><p><strong>Características</strong></p><ul><li>Área del lote: 3.346 m²</li><li>Estrato 2</li><li>Explanación de al menos 400 m² para construir</li><li>Acceso a 300 metros de la vía pavimentada</li><li>Cerca de dos quebradas</li><li>Vistas panorámicas</li></ul><p><strong>Ubicación y cercanías</strong></p><p>A 4,8 km del casco urbano de Marinilla, a 4,4 km de la autopista Medellín–Bogotá, a 12,8 km del Aeropuerto José María Córdova (Rionegro). Con conexión directa hacia Medellín por la autopista.</p><p><strong>Precio frente al mercado</strong></p><p>El precio está en línea con la mediana de lotes comparables en Marinilla, sustentable con datos de mercado. Estimación referencial de mercado a junio de 2026, calculada con inmuebles comparables del Oriente Antioqueño; no constituye avalúo certificado (Ley 1673/2013).</p><p><strong>Agenda una visita</strong></p><p>Escríbenos por WhatsApp o solicita más información. Hay Experiencia, inmobiliaria del Oriente Antioqueño.</p>",
+  "shortDescription": null,
+  "video": null,
+  "tour360Url": null,
+  "enrichedData": {
+    "version": 2,
+    "proximity": {
+      "narrativeShort": "4.4km de autopista, 4.8km del casco urbano, 12.8km del aeropuerto JMC",
+      "distanceToMedellinKm": 32.1,
+      "distanceToAutopistaKm": 4.4,
+      "distanceToAirportJmcKm": 12.8,
+      "distanceToCascoUrbanoKm": 4.8
+    },
+    "computedAt": "2026-12-01T22:00:19.632740+00:00",
+    "disclaimer": "Estimacion referencial calculada automaticamente desde 22,499 listings de mercado. NO constituye avaluo certificado. Para avaluos legales (escrituras, garantias, juicios) consultar profesional inscrito en RAA (Ley 1673/2013).",
+    "depreciation": {
+      "applicable": false,
+      "narrativeShort": "No aplica — es lote, no construccion"
+    },
+    "republishedIn": {
+      "count": 0,
+      "domains": [],
+      "matchType": null
+    },
+    "marketActivity": {
+      "newInLast30Days": 28,
+      "saturationLabel": "moderado",
+      "medianListingAgeMonths": 0,
+      "competitorListingsActive": 28
+    },
+    "marketBenchmark": {
+      "level": "L1",
+      "codPct": 15.6,
+      "method": "comparables_jerarquicos_v2",
+      "p25PxM2": 111780,
+      "p75PxM2": 145271,
+      "segment": {
+        "city": "Marinilla",
+        "family": "lote",
+        "areaBand": "3-6k m²",
+        "transaction": "venta",
+        "propertyType": "lote"
+      },
+      "p25Price": 334412500,
+      "p75Price": 420000000,
+      "confidence": "medium",
+      "medianPxM2": 120017,
+      "medianPrice": 390000000,
+      "levelCriteria": "radio 8km + area ±40%",
+      "comparablesRaw": 8,
+      "comparablesCount": 8,
+      "medianRecencyMonths": 0
+    },
+    "comparablesPublic": [
+      {
+        "pxM2": 121621,
+        "zone": "Las Mercedes",
+        "price": 450000000,
+        "title": "455 - LOTE EN PARCELACION CERRO AZUL, LAS MERCEDES",
+        "areaM2": 3700,
+        "distanceKm": 1
+      },
+      {
+        "pxM2": 118413,
+        "zone": null,
+        "price": 400000000,
+        "title": "LOTE EN PARAISO DE LA RIVERA, CASCAJO ARRIBA",
+        "areaM2": 3378,
+        "distanceKm": 4.2
+      },
+      {
+        "pxM2": 143695,
+        "zone": null,
+        "price": 490000000,
+        "title": "LOTE KM 4 VIA A GUATAPE",
+        "areaM2": 3410,
+        "distanceKm": 4.2
+      },
+      {
+        "pxM2": 105086,
+        "zone": "Vereda Aldana",
+        "price": 250000000,
+        "title": "Venta Lote Vereda Aldana",
+        "areaM2": 2379,
+        "distanceKm": 3
+      },
+      {
+        "pxM2": 114011,
+        "zone": "VEREDA EL SOCORRO",
+        "price": 380000000,
+        "title": "LOTES PROYECTO EL ROBLE",
+        "areaM2": 3333,
+        "distanceKm": 5.1
+      }
+    ],
+    "competitivePosition": {
+      "status": "BAJO",
+      "confidence": "medium",
+      "pxM2Market": 120017,
+      "pxM2Property": 100000,
+      "narrativeLong": "Esta propiedad esta 16.7% por debajo de la mediana del segmento (lote 3-6k m² Marinilla, 8 comparables). Posicion: BAJO.",
+      "narrativeShort": "16.7% por debajo de mediana de Marinilla",
+      "diffVsMedianCop": -66976882,
+      "diffVsMedianPct": -16.7
+    }
+  },
+  "lastSyncedAt": "2026-08-14T12:00:29.387Z",
+  "createdAt": "2026-04-30T21:04:03.882Z",
+  "updatedAt": "2026-12-01T22:00:20.047Z",
+  "publishedAt": "2026-12-01T22:00:20.072Z",
+  "locale": "es-CO",
+  "coverUrl": "https://hayexperiencia.com/media/propiedades/7387703/00.jpg",
+  "galleryUrls": [
+    "https://hayexperiencia.com/media/propiedades/7387703/00.jpg",
+    "https://hayexperiencia.com/media/propiedades/7387703/01.jpg",
+    "https://hayexperiencia.com/media/propiedades/7387703/02.jpg",
+    "https://hayexperiencia.com/media/propiedades/7387703/03.jpg",
+    "https://hayexperiencia.com/media/propiedades/7387703/04.jpg",
+    "https://hayexperiencia.com/media/propiedades/7387703/05.jpg",
+    "https://hayexperiencia.com/media/propiedades/7387703/06.jpg",
+    "https://hayexperiencia.com/media/propiedades/7387703/07.jpg"
+  ],
+  "wasiUrl": "https://hayexperiencia.wasi.co/inmueble/7387703",
+  "address": {
+    "id": 57028,
+    "country": "Colombia",
+    "department": "Antioquia",
+    "city": "Marinilla",
+    "neighborhood": "Las Mercedes",
+    "lat": 6.14,
+    "lng": -75.31
+  },
+  "specs": {
+    "id": 57016,
+    "areaConstruida": null,
+    "areaLote": 3346,
+    "rooms": 0,
+    "bathrooms": 0,
+    "parking": 0,
+    "floors": null,
+    "yearBuilt": null,
+    "estrato": 2
+  },
+  "features": null,
+  "financial": {
+    "id": 57016,
+    "price": "334600000",
+    "currency": "COP",
+    "administracion": null,
+    "predial": null,
+    "valorMetroCuadrado": null
+  },
+  "cover": null,
+  "gallery": [],
+  "zone": null,
+  "project": null,
+  "seo": null,
+  "localizations": []
+}

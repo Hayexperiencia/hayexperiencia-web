@@ -1,0 +1,172 @@
+{
+  "id": 29021,
+  "documentId": "vair7j97rtzy3nx2i41mank7",
+  "title": "OFERTA Apartamento en Marinilla Neo apartamento de 46 metros",
+  "slug": "oferta-apartamento-en-marinilla-neo-apartamento-de-46-metros-9484969",
+  "wasiId": "9484969",
+  "type": "apartamento",
+  "transaction": "venta",
+  "status": "retirado",
+  "description": "<p>&iexcl;Excelente oportunidad de inversi&oacute;n en Marinilla, Antioquia! Este hermoso apartamento de 50 M2 de &aacute;rea de terreno y construida, cuenta con una c&oacute;moda y funcional &aacute;rea privada de 46.92 M2 distribuidos en 3 alcobas, lo que lo convierte en el hogar perfecto para una familia peque&ntilde;a o una pareja en busca de su primer hogar.</p>\n\n<p>Cada detalle de este apartamento ha sido dise&ntilde;ado para brindar comodidad y funcionalidad a sus habitantes. El balc&oacute;n es el lugar ideal para disfrutar de un buen caf&eacute; mientras admiras la vista hacia las zonas verdes que rodean la propiedad. Adem&aacute;s, cada habitaci&oacute;n cuenta con ba&ntilde;o privado, por lo que no habr&aacute; largas esperas por la ducha por las ma&ntilde;anas.</p>\n\n<p>Sin embargo, las comodidades de este apartamento no se limitan a su interior. La propiedad se encuentra en una zona residencial tranquila y segura, ideal para aquellos que buscan un espacio para descansar del ajetreo de la ciudad. Tambi&eacute;n podr&aacute;s disfrutar de las &aacute;reas sociales y deportivas del edificio, as&iacute; como de un ascensor que te llevar&aacute; directamente a tu apartamento sin tener que subir escaleras.</p>\n\n<p>Adem&aacute;s, si tienes ni&ntilde;os, encontrar&aacute;s que este apartamento es perfecto para ellos, ya que cuenta con una zona infantil donde podr&aacute;n jugar y divertirse en un entorno seguro. Y si eres amante de la naturaleza, te encantar&aacute; saber que las zonas verdes y el aire puro de Marinilla ser&aacute;n parte de tu d&iacute;a a d&iacute;a en este maravilloso inmueble.</p>\n\n<p>No pierdas la oportunidad de adquirir este apartamento en una de las zonas m&aacute;s tranquilas y hermosas de Antioquia. &iexcl;Cont&aacute;ctanos para m&aacute;s informaci&oacute;n y agenda una visita hoy mismo!</p>\n",
+  "shortDescription": null,
+  "video": null,
+  "tour360Url": null,
+  "enrichedData": {
+    "version": 2,
+    "proximity": {
+      "narrativeShort": "0.6km de autopista, 0.6km del casco urbano, 9.2km del aeropuerto JMC",
+      "distanceToMedellinKm": 27.9,
+      "distanceToAutopistaKm": 0.6,
+      "distanceToAirportJmcKm": 9.2,
+      "distanceToCascoUrbanoKm": 0.6
+    },
+    "computedAt": "2026-12-01T22:01:03.209152+00:00",
+    "disclaimer": "Estimacion referencial calculada automaticamente desde 22,499 listings de mercado. NO constituye avaluo certificado. Para avaluos legales (escrituras, garantias, juicios) consultar profesional inscrito en RAA (Ley 1673/2013).",
+    "depreciation": {
+      "yearBuilt": null,
+      "confidence": "insufficient",
+      "narrativeLong": "Wasi no tiene building_date para esta propiedad. Verificar con dueno antes de mostrar al cliente.",
+      "narrativeShort": "Sin dato de ano de construccion"
+    },
+    "republishedIn": {
+      "count": 0,
+      "domains": [],
+      "matchType": null
+    },
+    "marketActivity": {
+      "newInLast30Days": 117,
+      "saturationLabel": "saturado",
+      "medianListingAgeMonths": 0,
+      "competitorListingsActive": 124
+    },
+    "marketBenchmark": {
+      "level": "L0",
+      "codPct": 8.4,
+      "method": "comparables_jerarquicos_v2",
+      "p25PxM2": 5673295,
+      "p75PxM2": 6559340,
+      "segment": {
+        "city": "Marinilla",
+        "family": "apto",
+        "areaBand": "50-80m²",
+        "transaction": "venta",
+        "propertyType": "apartamento"
+      },
+      "p25Price": 335000000,
+      "p75Price": 378250000,
+      "confidence": "high",
+      "medianPxM2": 6312859,
+      "medianPrice": 352500000,
+      "levelCriteria": "radio 3km + area ±25%",
+      "comparablesRaw": 15,
+      "comparablesCount": 14,
+      "medianRecencyMonths": 0
+    },
+    "comparablesPublic": [
+      {
+        "pxM2": 6900000,
+        "zone": "La Dalia",
+        "price": 396888000,
+        "title": "PROYECTO LAURUM",
+        "areaM2": 57.52,
+        "distanceKm": 0.8
+      },
+      {
+        "pxM2": 6250000,
+        "zone": "Bellavista",
+        "price": 400000000,
+        "title": "APARTAMENTO MONTE VERDE",
+        "areaM2": 64,
+        "distanceKm": 0.3
+      },
+      {
+        "pxM2": 4074074,
+        "zone": "Sauces",
+        "price": 220000000,
+        "title": "APARTAMENTO QUINTO PISO LUNA VERDE",
+        "areaM2": 54,
+        "distanceKm": 1.7
+      },
+      {
+        "pxM2": 7000000,
+        "zone": "Planté",
+        "price": 420000000,
+        "title": "Venta apartamento Planté",
+        "areaM2": 60,
+        "distanceKm": 1.1
+      },
+      {
+        "pxM2": 4761904,
+        "zone": "Urbanización Bambuco",
+        "price": 300000000,
+        "title": "Arriendo y venta apartamento bambuco",
+        "areaM2": 63,
+        "distanceKm": 0.8
+      }
+    ],
+    "competitivePosition": {
+      "status": "BAJO",
+      "confidence": "high",
+      "pxM2Market": 6312859,
+      "pxM2Property": 3800000,
+      "narrativeLong": "Esta propiedad esta 39.8% por debajo de la mediana del segmento (apartamento 50-80m² Marinilla, 14 comparables). Posicion: BAJO.",
+      "narrativeShort": "39.8% por debajo de mediana de Marinilla",
+      "diffVsMedianCop": -125642950,
+      "diffVsMedianPct": -39.8
+    }
+  },
+  "lastSyncedAt": "2026-06-26T18:00:18.026Z",
+  "createdAt": "2026-04-30T21:04:01.529Z",
+  "updatedAt": "2026-12-01T22:01:03.453Z",
+  "publishedAt": "2026-12-01T22:01:03.486Z",
+  "locale": "es-CO",
+  "coverUrl": "https://hayexperiencia.com/media/propiedades/9484969/00.jpg",
+  "galleryUrls": [
+    "https://hayexperiencia.com/media/propiedades/9484969/00.jpg",
+    "https://hayexperiencia.com/media/propiedades/9484969/01.jpg",
+    "https://hayexperiencia.com/media/propiedades/9484969/02.jpg",
+    "https://hayexperiencia.com/media/propiedades/9484969/03.jpg",
+    "https://hayexperiencia.com/media/propiedades/9484969/04.jpg",
+    "https://hayexperiencia.com/media/propiedades/9484969/05.jpg",
+    "https://hayexperiencia.com/media/propiedades/9484969/06.jpg",
+    "https://hayexperiencia.com/media/propiedades/9484969/07.jpg",
+    "https://hayexperiencia.com/media/propiedades/9484969/08.jpg",
+    "https://hayexperiencia.com/media/propiedades/9484969/09.jpg"
+  ],
+  "wasiUrl": null,
+  "address": {
+    "id": 57101,
+    "country": "Colombia",
+    "department": "Antioquia",
+    "city": "Marinilla",
+    "neighborhood": "La Dalia",
+    "lat": 6.17,
+    "lng": -75.34
+  },
+  "specs": {
+    "id": 57089,
+    "areaConstruida": 50,
+    "areaLote": 50,
+    "rooms": 3,
+    "bathrooms": 0,
+    "parking": 0,
+    "floors": null,
+    "yearBuilt": null,
+    "estrato": 3
+  },
+  "features": null,
+  "financial": {
+    "id": 57089,
+    "price": "190000000",
+    "currency": "COP",
+    "administracion": null,
+    "predial": null,
+    "valorMetroCuadrado": null
+  },
+  "cover": null,
+  "gallery": [],
+  "zone": null,
+  "project": null,
+  "seo": null,
+  "localizations": []
+}

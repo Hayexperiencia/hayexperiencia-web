@@ -1,0 +1,104 @@
+{
+  "id": 6,
+  "documentId": "p5huinucnsfrorpxff9e0zh8",
+  "name": "Aquaverde",
+  "slug": "aquaverde",
+  "tagline": "Condominio campestre exclusivo en Marinilla",
+  "status": "preventa",
+  "partner": "Aquaverde (proyecto aliado — aquaverde.co)",
+  "description": "**Aquaverde** es un condominio campestre exclusivo en Marinilla, Antioquia, que ofrece una experiencia de vida inigualable. El proyecto comprende **41 lotes campestres con tamanos entre 1.500 y 1.900 m²**, rodeados de naturaleza y con amenidades de primer nivel.\n\nA pocos minutos de Medellin, Aquaverde combina seguridad, valorizacion y exclusividad para quienes desean invertir en un lote campestre con lago privado y senderos ecologicos.",
+  "video": null,
+  "totalUnits": 41,
+  "availableUnits": 23,
+  "priceFrom": null,
+  "areaFrom": 1500,
+  "currency": "COP",
+  "amenities": [
+    "Lago privado",
+    "Senderos ecologicos",
+    "Seguridad 24/7",
+    "Urbanismo de primer nivel",
+    "Vias en excelente estado",
+    "Cercania a Marinilla y Medellin"
+  ],
+  "createdAt": "2026-04-30T02:54:52.099Z",
+  "updatedAt": "2026-04-30T02:54:52.099Z",
+  "publishedAt": "2026-04-30T02:54:52.129Z",
+  "locale": "es-CO",
+  "logo": null,
+  "cover": null,
+  "gallery": [],
+  "address": {
+    "id": 7,
+    "country": "Colombia",
+    "department": "Antioquia",
+    "city": "Marinilla",
+    "neighborhood": null,
+    "street": null,
+    "lat": 6.16,
+    "lng": -75.31
+  },
+  "unitTypes": [],
+  "timeline": [
+    {
+      "id": 19,
+      "phase": "lanzamiento",
+      "date": null,
+      "description": null,
+      "completed": true
+    },
+    {
+      "id": 20,
+      "phase": "preventa",
+      "date": null,
+      "description": null,
+      "completed": true
+    },
+    {
+      "id": 21,
+      "phase": "construccion",
+      "date": null,
+      "description": "En proceso de urbanismo",
+      "completed": false
+    },
+    {
+      "id": 22,
+      "phase": "entrega",
+      "date": "2026-12-31",
+      "description": null,
+      "completed": false
+    }
+  ],
+  "documents": [],
+  "zone": {
+    "id": 10,
+    "documentId": "rau3fdcrjf702bnhckinqysg",
+    "name": "Marinilla",
+    "slug": "marinilla",
+    "type": "municipio",
+    "description": null,
+    "summary": "Capital municipal del Oriente Antioqueno, sede principal de Hay Experiencia. Ciudad con identidad cultural fuerte y crecimiento inmobiliario sostenido.",
+    "highlights": [
+      "Sede HE",
+      "Centro historico",
+      "Sendero del Rio"
+    ],
+    "createdAt": "2026-04-30T02:39:22.917Z",
+    "updatedAt": "2026-04-30T02:49:40.379Z",
+    "publishedAt": "2026-04-30T02:49:40.460Z",
+    "locale": "es-CO"
+  },
+  "properties": [],
+  "testimonials": [],
+  "marketReports": [],
+  "seo": {
+    "id": 7,
+    "metaTitle": "Aquaverde — Condominio campestre en Marinilla",
+    "metaDescription": "Condominio campestre Aquaverde en Marinilla. 41 lotes entre 1.500 y 1.900 m2. Lago privado, senderos ecologicos, seguridad 24/7.",
+    "canonicalUrl": null,
+    "keywords": null,
+    "schemaType": "RealEstateListing",
+    "noindex": false
+  },
+  "localizations": []
+}

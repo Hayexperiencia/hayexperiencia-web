@@ -1,0 +1,186 @@
+{
+  "id": 28930,
+  "documentId": "uwqi43ac6ot80vs1yprm6dd4",
+  "title": "Apartamento en venta en Caribe, Marinilla – 83 m², 3 hab",
+  "slug": "apartamento-en-venta-en-caribe-marinilla-83-m-3-hab-10007795",
+  "wasiId": "10007795",
+  "type": "apartamento",
+  "transaction": "venta",
+  "status": "activo",
+  "description": "<p>Te presento una incre&iacute;ble oportunidad de adquirir un apartamento en una de las zonas m&aacute;s exclusivas de Marinilla, Antioquia. Con una ubicaci&oacute;n privilegiada, este inmueble te permitir&aacute; disfrutar de un estilo de vida c&oacute;modo, seguro y rodeado de hermosos paisajes. Si est&aacute;s buscando un lugar para vivir o invertir, este apartamento es la opci&oacute;n perfecta.</p>\n\n<p>Con un &aacute;rea total de 83 M2, esta propiedad cuenta con una construcci&oacute;n igualmente amplia que incluye una superficie privada de 83 M2. Adem&aacute;s, cuenta con 3 habitaciones y 3 ba&ntilde;os completos, lo que la convierte en un espacio ideal para una familia o para recibir invitados. Y para que no tengas que preocuparte por el estacionamiento, tambi&eacute;n cuenta con un garaje privado para tu comodidad.</p>\n\n<p>Su dise&ntilde;o interior es simplemente impresionante. Desde el balc&oacute;n, podr&aacute;s disfrutar de una vista panor&aacute;mica inigualable de los alrededores y de un clima agradable. En su interior, disfrutar&aacute;s de un ba&ntilde;o auxiliar y otro en la habitaci&oacute;n principal, lo que te brindar&aacute; privacidad y confort al mismo tiempo. Adem&aacute;s, su calentador y su sistema de gas domiciliario te garantizan servicios b&aacute;sicos de alta calidad y a un precio accesible.</p>\n\n<p>Pero eso no es todo, con sus closets y vestidor, podr&aacute;s mantener tu ropa y accesorios organizados y en perfecto estado. Y como si esto fuera poco, la cocina integral te permitir&aacute; preparar deliciosos platillos en un espacio moderno y equipado. Por &uacute;ltimo, su sistema de electricidad te garantiza un suministro constante y confiable de energ&iacute;a.</p>\n\n<p>No esperes m&aacute;s y cont&aacute;ctenos hoy mismo para conocer m&aacute;s detalles sobre este magn&iacute;fico apartamento. No encontrar&aacute;s una propiedad igual en la zona, &iexcl;aprovecha esta oportunidad &uacute;nica! No pierdas m&aacute;s tiempo y haz de este apartamento tu nuevo hogar o tu pr&oacute;xima inversi&oacute;n inmobiliaria en Colombia.</p>\n",
+  "shortDescription": null,
+  "video": null,
+  "tour360Url": null,
+  "enrichedData": {
+    "version": 2,
+    "proximity": {
+      "narrativeShort": "0.9km de autopista, 0.9km del casco urbano, 10.3km del aeropuerto JMC",
+      "distanceToMedellinKm": 28.9,
+      "distanceToAutopistaKm": 0.9,
+      "distanceToAirportJmcKm": 10.3,
+      "distanceToCascoUrbanoKm": 0.9
+    },
+    "computedAt": "2026-12-01T22:00:04.421714+00:00",
+    "disclaimer": "Estimacion referencial calculada automaticamente desde 22,499 listings de mercado. NO constituye avaluo certificado. Para avaluos legales (escrituras, garantias, juicios) consultar profesional inscrito en RAA (Ley 1673/2013).",
+    "depreciation": {
+      "yearBuilt": null,
+      "confidence": "insufficient",
+      "narrativeLong": "Wasi no tiene building_date para esta propiedad. Verificar con dueno antes de mostrar al cliente.",
+      "narrativeShort": "Sin dato de ano de construccion"
+    },
+    "republishedIn": {
+      "count": 0,
+      "domains": [],
+      "matchType": null
+    },
+    "marketActivity": {
+      "newInLast30Days": 25,
+      "saturationLabel": "moderado",
+      "medianListingAgeMonths": 0,
+      "competitorListingsActive": 25
+    },
+    "marketBenchmark": {
+      "level": "L0",
+      "codPct": 4.8,
+      "method": "comparables_jerarquicos_v2",
+      "p25PxM2": 5072463,
+      "p75PxM2": 5581395,
+      "segment": {
+        "city": "Marinilla",
+        "family": "apto",
+        "areaBand": "80-120m²",
+        "transaction": "venta",
+        "propertyType": "apartamento"
+      },
+      "p25Price": 350000000,
+      "p75Price": 480000000,
+      "confidence": "high",
+      "medianPxM2": 5540805,
+      "medianPrice": 420000000,
+      "levelCriteria": "radio 3km + area ±25%",
+      "comparablesRaw": 6,
+      "comparablesCount": 5,
+      "medianRecencyMonths": 0
+    },
+    "comparablesPublic": [
+      {
+        "pxM2": 5581395,
+        "zone": "SAUCES DE LA VEGA",
+        "price": 480000000,
+        "title": "APTO SEXTO PISO SAUCES DE LA VEGA",
+        "areaM2": 86,
+        "distanceKm": 0.4
+      },
+      {
+        "pxM2": 5540805,
+        "zone": "La Dalia",
+        "price": 480000000,
+        "title": "APARTAMENTO OCTAVO PISO ED. SAUCES DE LA VEGA",
+        "areaM2": 86.63,
+        "distanceKm": 1.4
+      },
+      {
+        "pxM2": 4923076,
+        "zone": "LA ESPERANZA",
+        "price": 320000000,
+        "title": "APARTAMENTO OCTAVO PISO AL PARQUE",
+        "areaM2": 65,
+        "distanceKm": 0.7
+      },
+      {
+        "pxM2": 6666666,
+        "zone": "alcaravanes",
+        "price": 500000000,
+        "title": "Apartamento en Pomarrosa",
+        "areaM2": 75,
+        "distanceKm": 2.1
+      },
+      {
+        "pxM2": 5753424,
+        "zone": "Alcaravanes",
+        "price": 420000000,
+        "title": "APARTAMENTO DECIMO PISO HATO VERDE",
+        "areaM2": 73,
+        "distanceKm": 2.3
+      }
+    ],
+    "competitivePosition": {
+      "status": "ALTO",
+      "confidence": "high",
+      "pxM2Market": 5540805,
+      "pxM2Property": 5963855,
+      "narrativeLong": "Esta propiedad esta 7.6% sobre la mediana del segmento (apartamento 80-120m² Marinilla, 5 comparables). Posicion: ALTO.",
+      "narrativeShort": "7.6% sobre mediana de Marinilla",
+      "diffVsMedianCop": 35113185,
+      "diffVsMedianPct": 7.6
+    }
+  },
+  "lastSyncedAt": "2026-08-14T12:00:14.728Z",
+  "createdAt": "2026-05-25T18:00:08.017Z",
+  "updatedAt": "2026-12-01T22:00:05.682Z",
+  "publishedAt": "2026-12-01T22:00:05.952Z",
+  "locale": "es-CO",
+  "coverUrl": "https://hayexperiencia.com/media/propiedades/10007795/00.jpg",
+  "galleryUrls": [
+    "https://hayexperiencia.com/media/propiedades/10007795/00.jpg",
+    "https://hayexperiencia.com/media/propiedades/10007795/01.jpg",
+    "https://hayexperiencia.com/media/propiedades/10007795/02.jpg",
+    "https://hayexperiencia.com/media/propiedades/10007795/03.jpg",
+    "https://hayexperiencia.com/media/propiedades/10007795/04.jpg",
+    "https://hayexperiencia.com/media/propiedades/10007795/05.jpg",
+    "https://hayexperiencia.com/media/propiedades/10007795/06.jpg",
+    "https://hayexperiencia.com/media/propiedades/10007795/07.jpg",
+    "https://hayexperiencia.com/media/propiedades/10007795/08.jpg",
+    "https://hayexperiencia.com/media/propiedades/10007795/09.jpg",
+    "https://hayexperiencia.com/media/propiedades/10007795/10.jpg",
+    "https://hayexperiencia.com/media/propiedades/10007795/11.jpg",
+    "https://hayexperiencia.com/media/propiedades/10007795/12.jpg",
+    "https://hayexperiencia.com/media/propiedades/10007795/13.jpg",
+    "https://hayexperiencia.com/media/propiedades/10007795/14.jpg",
+    "https://hayexperiencia.com/media/propiedades/10007795/15.jpg",
+    "https://hayexperiencia.com/media/propiedades/10007795/16.jpg",
+    "https://hayexperiencia.com/media/propiedades/10007795/17.jpg",
+    "https://hayexperiencia.com/media/propiedades/10007795/18.jpg",
+    "https://hayexperiencia.com/media/propiedades/10007795/19.jpg",
+    "https://hayexperiencia.com/media/propiedades/10007795/20.jpg",
+    "https://hayexperiencia.com/media/propiedades/10007795/21.jpg",
+    "https://hayexperiencia.com/media/propiedades/10007795/22.jpg",
+    "https://hayexperiencia.com/media/propiedades/10007795/23.jpg"
+  ],
+  "wasiUrl": null,
+  "address": {
+    "id": 57010,
+    "country": "Colombia",
+    "department": "Antioquia",
+    "city": "Marinilla",
+    "neighborhood": "Caribe",
+    "lat": 6.17,
+    "lng": -75.33
+  },
+  "specs": {
+    "id": 56998,
+    "areaConstruida": 83,
+    "areaLote": 83,
+    "rooms": 3,
+    "bathrooms": 3,
+    "parking": 1,
+    "floors": null,
+    "yearBuilt": null,
+    "estrato": 3
+  },
+  "features": null,
+  "financial": {
+    "id": 56998,
+    "price": "495000000",
+    "currency": "COP",
+    "administracion": null,
+    "predial": null,
+    "valorMetroCuadrado": null
+  },
+  "cover": null,
+  "gallery": [],
+  "zone": null,
+  "project": null,
+  "seo": null,
+  "localizations": []
+}

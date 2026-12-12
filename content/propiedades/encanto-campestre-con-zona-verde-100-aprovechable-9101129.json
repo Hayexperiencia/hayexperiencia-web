@@ -1,0 +1,173 @@
+{
+  "id": 28995,
+  "documentId": "r7dmfdeswzgjiwcnsg3ekpnn",
+  "title": "🏡 Encanto campestre con zona verde 100% aprovechable 🌳✨",
+  "slug": "encanto-campestre-con-zona-verde-100-aprovechable-9101129",
+  "wasiId": "9101129",
+  "type": "finca",
+  "transaction": "venta",
+  "status": "retirado",
+  "description": "<p><strong>🏡 Encanto campestre con zona verde 100% aprovechable 🌳✨</strong></p>\n\n<p>Ubicada en la <strong>Vereda Las Mercedes (Marinilla)</strong>, esta <strong>acogedora casa antigua</strong> cuenta con <strong>excelentes adecuaciones</strong> y un entorno ideal para vivir o invertir.<br />\n📐 <strong>300 m&sup2; construidos</strong> sobre un lote totalmente plano de <strong>2.300 m&sup2;</strong> 🌿<br />\n🚗 A solo <strong>10 minutos de la autopista Medell&iacute;n&ndash;Bogot&aacute;</strong>, con <strong>v&iacute;a pavimentada</strong><br />\n🏫 Cerca de colegios y supermercados<br />\n🍊 Rodeada de &aacute;rboles frutales<br />\n💧 Todos los <strong>servicios p&uacute;blicos</strong> disponibles<br />\n🌾 Zona de <strong>alta producci&oacute;n agr&iacute;cola</strong></p>\n\n<p>💰 Valor: <strong>$550 millones negociables</strong></p>\n\n<p>Una propiedad con gran potencial en un entorno natural y estrat&eacute;gico 🌄<br />\n📲 &iexcl;Cont&aacute;ctame para m&aacute;s informaci&oacute;n o agenda tu visita hoy mismo!</p>\n",
+  "shortDescription": null,
+  "video": null,
+  "tour360Url": null,
+  "enrichedData": {
+    "version": 2,
+    "proximity": {
+      "narrativeShort": "Sin coordenadas — no calculable"
+    },
+    "computedAt": "2026-12-01T22:00:48.274744+00:00",
+    "disclaimer": "Estimacion referencial calculada automaticamente desde 22,499 listings de mercado. NO constituye avaluo certificado. Para avaluos legales (escrituras, garantias, juicios) consultar profesional inscrito en RAA (Ley 1673/2013).",
+    "depreciation": {
+      "yearBuilt": null,
+      "confidence": "insufficient",
+      "narrativeLong": "Wasi no tiene building_date para esta propiedad. Verificar con dueno antes de mostrar al cliente.",
+      "narrativeShort": "Sin dato de ano de construccion"
+    },
+    "republishedIn": {
+      "count": 0,
+      "domains": [],
+      "matchType": null
+    },
+    "marketActivity": {
+      "newInLast30Days": 9,
+      "saturationLabel": "moderado",
+      "medianListingAgeMonths": 0,
+      "competitorListingsActive": 10
+    },
+    "marketBenchmark": {
+      "level": "L2",
+      "codPct": 40.2,
+      "method": "comparables_jerarquicos_v2",
+      "p25PxM2": 202941,
+      "p75PxM2": 443627,
+      "segment": {
+        "city": "Marinilla",
+        "family": "campestre",
+        "areaBand": "1.5-3k m²",
+        "transaction": "venta",
+        "propertyType": "finca"
+      },
+      "p25Price": 550000000,
+      "p75Price": 965000000,
+      "confidence": "low",
+      "medianPxM2": 287878,
+      "medianPrice": 750000000,
+      "levelCriteria": "misma ciudad + area ±50%",
+      "comparablesRaw": 21,
+      "comparablesCount": 19,
+      "medianRecencyMonths": 0
+    },
+    "comparablesPublic": [
+      {
+        "pxM2": 173913,
+        "zone": "Vereda Gaviria",
+        "price": 400000000,
+        "title": "Se vende finca en a vereda Gaviria",
+        "areaM2": 2300,
+        "distanceKm": null
+      },
+      {
+        "pxM2": 416666,
+        "zone": "El Rosario",
+        "price": 1000000000,
+        "title": "Se vende finca hermosa",
+        "areaM2": 2400,
+        "distanceKm": null
+      },
+      {
+        "pxM2": 580000,
+        "zone": "La Peña",
+        "price": 1450000000,
+        "title": "Venta Casa Finca Vereda La Peña",
+        "areaM2": 2500,
+        "distanceKm": null
+      },
+      {
+        "pxM2": 200000,
+        "zone": "La Inmaculada",
+        "price": 520000000,
+        "title": "Finca en La Inmaculada",
+        "areaM2": 2600,
+        "distanceKm": null
+      },
+      {
+        "pxM2": 3400000,
+        "zone": "Vereda Las Mercedes",
+        "price": 6800000000,
+        "title": "Venta y arriendo mansión Sant Serrant",
+        "areaM2": 2000,
+        "distanceKm": null
+      }
+    ],
+    "competitivePosition": {
+      "status": "EN_RANGO",
+      "confidence": "low",
+      "pxM2Market": 287878,
+      "pxM2Property": 239130,
+      "narrativeLong": "Esta propiedad esta 16.9% por debajo de la mediana del segmento (finca 1.5-3k m² Marinilla, 19 comparables). Posicion: EN_RANGO.",
+      "narrativeShort": "16.9% por debajo de mediana de Marinilla",
+      "diffVsMedianCop": -112119399,
+      "diffVsMedianPct": -16.9
+    }
+  },
+  "lastSyncedAt": "2026-05-04T12:00:10.117Z",
+  "createdAt": "2026-04-30T21:04:02.542Z",
+  "updatedAt": "2026-12-01T22:00:48.586Z",
+  "publishedAt": "2026-12-01T22:00:48.618Z",
+  "locale": "es-CO",
+  "coverUrl": "https://hayexperiencia.com/media/propiedades/9101129/00.jpg",
+  "galleryUrls": [
+    "https://hayexperiencia.com/media/propiedades/9101129/00.jpg",
+    "https://hayexperiencia.com/media/propiedades/9101129/01.jpg",
+    "https://hayexperiencia.com/media/propiedades/9101129/02.jpg",
+    "https://hayexperiencia.com/media/propiedades/9101129/03.jpg",
+    "https://hayexperiencia.com/media/propiedades/9101129/04.jpg",
+    "https://hayexperiencia.com/media/propiedades/9101129/05.jpg",
+    "https://hayexperiencia.com/media/propiedades/9101129/06.jpg",
+    "https://hayexperiencia.com/media/propiedades/9101129/07.jpg",
+    "https://hayexperiencia.com/media/propiedades/9101129/08.jpg",
+    "https://hayexperiencia.com/media/propiedades/9101129/09.jpg",
+    "https://hayexperiencia.com/media/propiedades/9101129/10.jpg",
+    "https://hayexperiencia.com/media/propiedades/9101129/11.jpg",
+    "https://hayexperiencia.com/media/propiedades/9101129/12.jpg",
+    "https://hayexperiencia.com/media/propiedades/9101129/13.jpg",
+    "https://hayexperiencia.com/media/propiedades/9101129/14.jpg"
+  ],
+  "wasiUrl": null,
+  "address": {
+    "id": 57075,
+    "country": "Colombia",
+    "department": "Antioquia",
+    "city": "Marinilla",
+    "neighborhood": "Las Mercedes",
+    "lat": null,
+    "lng": null
+  },
+  "specs": {
+    "id": 57063,
+    "areaConstruida": null,
+    "areaLote": 2300,
+    "rooms": 3,
+    "bathrooms": 2,
+    "parking": 19,
+    "floors": null,
+    "yearBuilt": null,
+    "estrato": 2
+  },
+  "features": null,
+  "financial": {
+    "id": 57063,
+    "price": "550000000",
+    "currency": "COP",
+    "administracion": null,
+    "predial": null,
+    "valorMetroCuadrado": null
+  },
+  "cover": null,
+  "gallery": [],
+  "zone": null,
+  "project": null,
+  "seo": null,
+  "localizations": []
+}

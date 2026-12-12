@@ -1,0 +1,184 @@
+{
+  "id": 28957,
+  "documentId": "tphqe4n80ufcosdtipmbc8mt",
+  "title": "Finca en venta en Llanadas, Marinilla – 12.812 m² (1,3 ha)",
+  "slug": "finca-en-venta-en-llanadas-marinilla-12-812-m-1-3-ha-7752935",
+  "wasiId": "7752935",
+  "type": "finca",
+  "transaction": "venta",
+  "status": "activo",
+  "description": "<p>Finca de descanso en venta en la vereda Llanadas, Marinilla (Oriente Antioqueño), con lote de 12.812 m² (1,3 ha) y 223 m² construidos en dos niveles. Se vende amoblada, con terraza cubierta de 39 m², pérgola de 30 m², jacuzzi y parqueadero cubierto. Construida en 2018. Estrato 2. Precio: $2.400.000.000.</p><p><strong>Características</strong></p><ul><li>Terreno: lote 12.812 m² (1,3 ha) · 223 m² construidos</li><li>2 baños</li><li>2 parqueaderos (parqueadero cubierto)</li><li>Estrato 2</li><li>Casa de dos niveles con doble altura, construida en 2018</li><li>Salón comedor integrado a cocina abierta con isla y alacena</li><li>Terraza cubierta de 39 m² hacia la zona verde, con jacuzzi</li><li>Pérgola de 30 m²</li><li>Habitación familiar, baño social y clóset de linos</li><li>Zona y patio de ropas</li><li>Se vende amoblada, con equipamiento de alta gama</li><li>Gallinero, perrera, cuarto útil de herramientas y casa de muñecas</li></ul><p><strong>Ubicación y cercanías</strong></p><p>A 5,4 km del casco urbano de Marinilla, a 5,4 km de la autopista Medellín–Bogotá, a 12,9 km del Aeropuerto José María Córdova (Rionegro). Con conexión directa hacia Medellín por la autopista.</p><p><strong>Agenda una visita</strong></p><p>Escríbenos por WhatsApp o solicita más información. Hay Experiencia, inmobiliaria del Oriente Antioqueño.</p>",
+  "shortDescription": null,
+  "video": null,
+  "tour360Url": null,
+  "enrichedData": {
+    "version": 2,
+    "proximity": {
+      "narrativeShort": "5.4km de autopista, 5.4km del casco urbano, 12.9km del aeropuerto JMC",
+      "distanceToMedellinKm": 29,
+      "distanceToAutopistaKm": 5.4,
+      "distanceToAirportJmcKm": 12.9,
+      "distanceToCascoUrbanoKm": 5.4
+    },
+    "computedAt": "2026-12-01T22:00:25.312590+00:00",
+    "disclaimer": "Estimacion referencial calculada automaticamente desde 22,499 listings de mercado. NO constituye avaluo certificado. Para avaluos legales (escrituras, garantias, juicios) consultar profesional inscrito en RAA (Ley 1673/2013).",
+    "depreciation": {
+      "yearBuilt": null,
+      "confidence": "insufficient",
+      "narrativeLong": "Wasi no tiene building_date para esta propiedad. Verificar con dueno antes de mostrar al cliente.",
+      "narrativeShort": "Sin dato de ano de construccion"
+    },
+    "republishedIn": {
+      "count": 0,
+      "domains": [],
+      "matchType": null
+    },
+    "marketActivity": {
+      "newInLast30Days": 9,
+      "saturationLabel": "escaso",
+      "medianListingAgeMonths": 0,
+      "competitorListingsActive": 9
+    },
+    "marketBenchmark": {
+      "level": "L2",
+      "codPct": 17.1,
+      "method": "comparables_jerarquicos_v2",
+      "p25PxM2": 98350,
+      "p75PxM2": 131182,
+      "segment": {
+        "city": "Marinilla",
+        "family": "campestre",
+        "areaBand": ">12k m²",
+        "transaction": "venta",
+        "propertyType": "finca"
+      },
+      "p25Price": 1150000000,
+      "p75Price": 1417500000,
+      "confidence": "low",
+      "medianPxM2": 122275,
+      "medianPrice": 1345000000,
+      "levelCriteria": "misma ciudad + area ±50%",
+      "comparablesRaw": 9,
+      "comparablesCount": 8,
+      "medianRecencyMonths": 0
+    },
+    "comparablesPublic": [
+      {
+        "pxM2": 115384,
+        "zone": "Montañita",
+        "price": 1500000000,
+        "title": "Finca con un gran lote",
+        "areaM2": 13000,
+        "distanceKm": null
+      },
+      {
+        "pxM2": 500000,
+        "zone": "Vereda El Chagualo",
+        "price": 6000000000,
+        "title": "Se vende finca recreativa en la vereda el chagualo.",
+        "areaM2": 12000,
+        "distanceKm": null
+      },
+      {
+        "pxM2": 129166,
+        "zone": "La Primavera",
+        "price": 1550000000,
+        "title": "Venta finca La Primavera 112",
+        "areaM2": 12000,
+        "distanceKm": null
+      },
+      {
+        "pxM2": 134729,
+        "zone": "La Primavera",
+        "price": 1390000000,
+        "title": "Finca en la primavera",
+        "areaM2": 10317,
+        "distanceKm": null
+      },
+      {
+        "pxM2": 134729,
+        "zone": null,
+        "price": 1390000000,
+        "title": "473 - CASA CAMPESTRE VEREDA LA PRIMAVERA",
+        "areaM2": 10317,
+        "distanceKm": null
+      }
+    ],
+    "competitivePosition": {
+      "status": "ALTO",
+      "confidence": "low",
+      "pxM2Market": 122275,
+      "pxM2Property": 187324,
+      "narrativeLong": "Esta propiedad esta 53.2% sobre la mediana del segmento (finca >12k m² Marinilla, 8 comparables). Posicion: ALTO.",
+      "narrativeShort": "53.2% sobre mediana de Marinilla",
+      "diffVsMedianCop": 833412700,
+      "diffVsMedianPct": 53.2
+    }
+  },
+  "lastSyncedAt": "2026-08-14T12:00:27.773Z",
+  "createdAt": "2026-04-30T21:04:03.665Z",
+  "updatedAt": "2026-12-01T22:00:25.581Z",
+  "publishedAt": "2026-12-01T22:00:25.612Z",
+  "locale": "es-CO",
+  "coverUrl": "https://hayexperiencia.com/media/propiedades/7752935/00.jpg",
+  "galleryUrls": [
+    "https://hayexperiencia.com/media/propiedades/7752935/00.jpg",
+    "https://hayexperiencia.com/media/propiedades/7752935/01.jpg",
+    "https://hayexperiencia.com/media/propiedades/7752935/02.jpg",
+    "https://hayexperiencia.com/media/propiedades/7752935/03.jpg",
+    "https://hayexperiencia.com/media/propiedades/7752935/04.jpg",
+    "https://hayexperiencia.com/media/propiedades/7752935/05.jpg",
+    "https://hayexperiencia.com/media/propiedades/7752935/06.jpg",
+    "https://hayexperiencia.com/media/propiedades/7752935/07.jpg",
+    "https://hayexperiencia.com/media/propiedades/7752935/08.jpg",
+    "https://hayexperiencia.com/media/propiedades/7752935/09.jpg",
+    "https://hayexperiencia.com/media/propiedades/7752935/10.jpg",
+    "https://hayexperiencia.com/media/propiedades/7752935/11.jpg",
+    "https://hayexperiencia.com/media/propiedades/7752935/12.jpg",
+    "https://hayexperiencia.com/media/propiedades/7752935/13.jpg",
+    "https://hayexperiencia.com/media/propiedades/7752935/14.jpg",
+    "https://hayexperiencia.com/media/propiedades/7752935/15.jpg",
+    "https://hayexperiencia.com/media/propiedades/7752935/16.jpg",
+    "https://hayexperiencia.com/media/propiedades/7752935/17.jpg",
+    "https://hayexperiencia.com/media/propiedades/7752935/18.jpg",
+    "https://hayexperiencia.com/media/propiedades/7752935/19.jpg",
+    "https://hayexperiencia.com/media/propiedades/7752935/20.jpg",
+    "https://hayexperiencia.com/media/propiedades/7752935/21.jpg"
+  ],
+  "wasiUrl": null,
+  "address": {
+    "id": 57037,
+    "country": "Colombia",
+    "department": "Antioquia",
+    "city": "Marinilla",
+    "neighborhood": "Llanadas",
+    "lat": 6.22,
+    "lng": -75.32
+  },
+  "specs": {
+    "id": 57025,
+    "areaConstruida": 223,
+    "areaLote": 12812,
+    "rooms": 0,
+    "bathrooms": 2,
+    "parking": 2,
+    "floors": null,
+    "yearBuilt": null,
+    "estrato": 2
+  },
+  "features": null,
+  "financial": {
+    "id": 57025,
+    "price": "2400000000",
+    "currency": "COP",
+    "administracion": null,
+    "predial": null,
+    "valorMetroCuadrado": null
+  },
+  "cover": null,
+  "gallery": [],
+  "zone": null,
+  "project": null,
+  "seo": null,
+  "localizations": []
+}

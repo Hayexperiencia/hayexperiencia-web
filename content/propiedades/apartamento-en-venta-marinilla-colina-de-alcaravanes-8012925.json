@@ -1,0 +1,172 @@
+{
+  "id": 28965,
+  "documentId": "kfmoc8q2n3s2db5fna1dkn1d",
+  "title": "APARTAMENTO EN VENTA ,MARINILLA, COLINA DE ALCARAVANES",
+  "slug": "apartamento-en-venta-marinilla-colina-de-alcaravanes-8012925",
+  "wasiId": "8012925",
+  "type": "apartamento",
+  "transaction": "venta",
+  "status": "activo",
+  "description": "<p>Apartamento ubicado en unidad residencial colina de alcarabanes, cuenta con un area de&nbsp;&nbsp;55,68 mts y altura muros 2,40mts, 2 habitaciones, 2 ba&ntilde;os, sala comedor, cocina intregral, servicio energia, agua, luz y gas natural ya instalado, la unidad cuenta con zonas sociales como, gimnancio, salon social, juegos infantiles, sauna, turco vigilancia 24 horas horas y parqueadero de visitantes, su ubicacion te permite estar a 5 minutos de la autopista medellin bogota y 5 minutos del parque principal de marinilla&nbsp;</p>\n",
+  "shortDescription": null,
+  "video": null,
+  "tour360Url": null,
+  "enrichedData": {
+    "version": 2,
+    "proximity": {
+      "narrativeShort": "0.6km de autopista, 0.6km del casco urbano, 9.2km del aeropuerto JMC",
+      "distanceToMedellinKm": 27.9,
+      "distanceToAutopistaKm": 0.6,
+      "distanceToAirportJmcKm": 9.2,
+      "distanceToCascoUrbanoKm": 0.6
+    },
+    "computedAt": "2026-12-01T22:00:30.142990+00:00",
+    "disclaimer": "Estimacion referencial calculada automaticamente desde 22,499 listings de mercado. NO constituye avaluo certificado. Para avaluos legales (escrituras, garantias, juicios) consultar profesional inscrito en RAA (Ley 1673/2013).",
+    "depreciation": {
+      "yearBuilt": null,
+      "confidence": "insufficient",
+      "narrativeLong": "Wasi no tiene building_date para esta propiedad. Verificar con dueno antes de mostrar al cliente.",
+      "narrativeShort": "Sin dato de ano de construccion"
+    },
+    "republishedIn": {
+      "count": 0,
+      "domains": [],
+      "matchType": null
+    },
+    "marketActivity": {
+      "newInLast30Days": 117,
+      "saturationLabel": "saturado",
+      "medianListingAgeMonths": 0,
+      "competitorListingsActive": 124
+    },
+    "marketBenchmark": {
+      "level": "L0",
+      "codPct": 11.7,
+      "method": "comparables_jerarquicos_v2",
+      "p25PxM2": 5156250,
+      "p75PxM2": 6426041,
+      "segment": {
+        "city": "Marinilla",
+        "family": "apto",
+        "areaBand": "50-80m²",
+        "transaction": "venta",
+        "propertyType": "apartamento"
+      },
+      "p25Price": 320000000,
+      "p75Price": 370000000,
+      "confidence": "high",
+      "medianPxM2": 5932203,
+      "medianPrice": 350000000,
+      "levelCriteria": "radio 3km + area ±25%",
+      "comparablesRaw": 17,
+      "comparablesCount": 17,
+      "medianRecencyMonths": 0
+    },
+    "comparablesPublic": [
+      {
+        "pxM2": 6250000,
+        "zone": "Bellavista",
+        "price": 400000000,
+        "title": "APARTAMENTO MONTE VERDE",
+        "areaM2": 64,
+        "distanceKm": 0.3
+      },
+      {
+        "pxM2": 6900000,
+        "zone": "La Dalia",
+        "price": 396888000,
+        "title": "PROYECTO LAURUM",
+        "areaM2": 57.52,
+        "distanceKm": 0.8
+      },
+      {
+        "pxM2": 7000000,
+        "zone": "Planté",
+        "price": 420000000,
+        "title": "Venta apartamento Planté",
+        "areaM2": 60,
+        "distanceKm": 1.1
+      },
+      {
+        "pxM2": 4761904,
+        "zone": "Urbanización Bambuco",
+        "price": 300000000,
+        "title": "Arriendo y venta apartamento bambuco",
+        "areaM2": 63,
+        "distanceKm": 0.8
+      },
+      {
+        "pxM2": 4074074,
+        "zone": "Sauces",
+        "price": 220000000,
+        "title": "APARTAMENTO QUINTO PISO LUNA VERDE",
+        "areaM2": 54,
+        "distanceKm": 1.7
+      }
+    ],
+    "competitivePosition": {
+      "status": "EN_RANGO",
+      "confidence": "high",
+      "pxM2Market": 5932203,
+      "pxM2Property": 5818181,
+      "narrativeLong": "Esta propiedad esta 1.9% por debajo de la mediana del segmento (apartamento 50-80m² Marinilla, 17 comparables). Posicion: EN_RANGO.",
+      "narrativeShort": "1.9% por debajo de mediana de Marinilla",
+      "diffVsMedianCop": -6271164,
+      "diffVsMedianPct": -1.9
+    }
+  },
+  "lastSyncedAt": "2026-08-14T12:00:26.479Z",
+  "createdAt": "2026-04-30T21:04:03.478Z",
+  "updatedAt": "2026-12-01T22:00:30.283Z",
+  "publishedAt": "2026-12-01T22:00:30.310Z",
+  "locale": "es-CO",
+  "coverUrl": "https://hayexperiencia.com/media/propiedades/8012925/00.jpg",
+  "galleryUrls": [
+    "https://hayexperiencia.com/media/propiedades/8012925/00.jpg",
+    "https://hayexperiencia.com/media/propiedades/8012925/01.jpg",
+    "https://hayexperiencia.com/media/propiedades/8012925/02.jpg",
+    "https://hayexperiencia.com/media/propiedades/8012925/03.jpg",
+    "https://hayexperiencia.com/media/propiedades/8012925/04.jpg",
+    "https://hayexperiencia.com/media/propiedades/8012925/05.jpg",
+    "https://hayexperiencia.com/media/propiedades/8012925/06.jpg",
+    "https://hayexperiencia.com/media/propiedades/8012925/07.jpg",
+    "https://hayexperiencia.com/media/propiedades/8012925/08.jpg",
+    "https://hayexperiencia.com/media/propiedades/8012925/09.jpg"
+  ],
+  "wasiUrl": "https://hayexperiencia.wasi.co/inmueble/8012925",
+  "address": {
+    "id": 57045,
+    "country": "Colombia",
+    "department": "Antioquia",
+    "city": "Marinilla",
+    "neighborhood": "Alcaravanes",
+    "lat": 6.17,
+    "lng": -75.34
+  },
+  "specs": {
+    "id": 57033,
+    "areaConstruida": 55,
+    "areaLote": 55,
+    "rooms": 2,
+    "bathrooms": 2,
+    "parking": 1,
+    "floors": null,
+    "yearBuilt": null,
+    "estrato": 4
+  },
+  "features": null,
+  "financial": {
+    "id": 57033,
+    "price": "320000000",
+    "currency": "COP",
+    "administracion": null,
+    "predial": null,
+    "valorMetroCuadrado": null
+  },
+  "cover": null,
+  "gallery": [],
+  "zone": null,
+  "project": null,
+  "seo": null,
+  "localizations": []
+}

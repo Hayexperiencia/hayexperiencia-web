@@ -1,0 +1,29 @@
+{
+  "id": 12,
+  "documentId": "h5htbvf9w7b6jak9jyerp3bt",
+  "name": "Rionegro",
+  "slug": "rionegro",
+  "type": "municipio",
+  "description": null,
+  "summary": "Capital del Oriente Antioqueno, hub aeroportuario y corredor empresarial. Mercado inmobiliario premium con mayor liquidez de la region.",
+  "highlights": [
+    "JMC aeropuerto",
+    "Llanogrande",
+    "Centros comerciales"
+  ],
+  "createdAt": "2026-04-30T02:49:40.557Z",
+  "updatedAt": "2026-04-30T02:49:40.557Z",
+  "publishedAt": "2026-04-30T02:49:40.601Z",
+  "locale": "es-CO",
+  "parent": null,
+  "cover": null,
+  "gallery": [],
+  "address": null,
+  "properties": [],
+  "projects": [],
+  "marketReports": [],
+  "articles": [],
+  "guides": [],
+  "seo": null,
+  "localizations": []
+}

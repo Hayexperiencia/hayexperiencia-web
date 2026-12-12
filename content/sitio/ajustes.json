@@ -1,0 +1,42 @@
+{
+  "id": 1,
+  "documentId": "xr6cdz0wcwqej6g2t450d7hw",
+  "siteName": "Hay Experiencia",
+  "tagline": "Tu sueno, nuestra experiencia. Lotes, casas, apartamentos y fincas en el Oriente Antioqueno.",
+  "contactEmail": "gerencia@hayexperiencia.com",
+  "contactPhone": "+573022343659",
+  "whatsapp": "573022343659",
+  "instagram": null,
+  "facebook": null,
+  "youtube": null,
+  "linkedin": null,
+  "tiktok": null,
+  "footerText": "© Hay Experiencia SAS. Todos los derechos reservados. Lun-Vie: 8am-6pm | Sab: 9am-1pm",
+  "createdAt": "2026-04-30T02:47:55.098Z",
+  "updatedAt": "2026-05-01T20:05:03.240Z",
+  "publishedAt": "2026-05-01T20:05:03.229Z",
+  "locale": "es-CO",
+  "logo": null,
+  "logoLight": null,
+  "favicon": null,
+  "address": {
+    "id": 1,
+    "country": "Colombia",
+    "department": "Antioquia",
+    "city": "Marinilla",
+    "neighborhood": null,
+    "street": null,
+    "lat": null,
+    "lng": null
+  },
+  "defaultSeo": {
+    "id": 1,
+    "metaTitle": "Hay Experiencia — Inmobiliaria en el Oriente Antioqueno",
+    "metaDescription": "Lotes, casas, apartamentos y fincas en Marinilla, El Penol, Rionegro y todo el Oriente Antioqueno. Acompanamiento integral en compra, venta y arriendo.",
+    "canonicalUrl": null,
+    "keywords": null,
+    "schemaType": "Organization",
+    "noindex": false
+  },
+  "localizations": []
+}

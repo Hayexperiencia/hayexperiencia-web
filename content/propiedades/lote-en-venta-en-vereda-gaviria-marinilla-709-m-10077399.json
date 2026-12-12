@@ -1,0 +1,169 @@
+{
+  "id": 28932,
+  "documentId": "fjqzs9j4chghq2rosibdszo8",
+  "title": "Lote en venta en Vereda Gaviria, Marinilla – 709 m²",
+  "slug": "lote-en-venta-en-vereda-gaviria-marinilla-709-m-10077399",
+  "wasiId": "10077399",
+  "type": "lote",
+  "transaction": "venta",
+  "status": "activo",
+  "description": "<p>Lote de 709 m² en venta en la vereda Gaviria, Marinilla (Oriente Antioqueño). Terreno en zona tranquila rodeada de naturaleza, con vista panorámica de los alrededores e ideal para construir vivienda campestre. Estrato 2. Precio: $170.000.000.</p><p><strong>Características</strong></p><ul><li>Área del lote: 709 m²</li><li>Estrato 2</li><li>Vista panorámica de los alrededores</li><li>Entorno natural con árboles frutales y zonas verdes</li><li>Uso: construcción de vivienda campestre</li></ul><p><strong>Agenda una visita</strong></p><p>Escríbenos por WhatsApp o solicita más información. Hay Experiencia, inmobiliaria del Oriente Antioqueño.</p>",
+  "shortDescription": null,
+  "video": null,
+  "tour360Url": null,
+  "enrichedData": {
+    "version": 2,
+    "proximity": {
+      "narrativeShort": "4.2km de autopista, 4.4km del casco urbano, 13.6km del aeropuerto JMC",
+      "distanceToMedellinKm": 32.4,
+      "distanceToAutopistaKm": 4.2,
+      "distanceToAirportJmcKm": 13.6,
+      "distanceToCascoUrbanoKm": 4.4
+    },
+    "computedAt": "2026-12-01T22:00:08.475759+00:00",
+    "disclaimer": "Estimacion referencial calculada automaticamente desde 22,499 listings de mercado. NO constituye avaluo certificado. Para avaluos legales (escrituras, garantias, juicios) consultar profesional inscrito en RAA (Ley 1673/2013).",
+    "depreciation": {
+      "applicable": false,
+      "narrativeShort": "No aplica — es lote, no construccion"
+    },
+    "republishedIn": {
+      "count": 1,
+      "domains": [
+        "casainmobiliariajuridica.com"
+      ],
+      "matchType": "shared_listing"
+    },
+    "marketActivity": {
+      "newInLast30Days": 10,
+      "saturationLabel": "moderado",
+      "medianListingAgeMonths": 0,
+      "competitorListingsActive": 10
+    },
+    "marketBenchmark": {
+      "level": "L2",
+      "codPct": 68.9,
+      "method": "comparables_jerarquicos_v2",
+      "p25PxM2": 185714,
+      "p75PxM2": 500000,
+      "segment": {
+        "city": "Marinilla",
+        "family": "lote",
+        "areaBand": "500-1.5k m²",
+        "transaction": "venta",
+        "propertyType": "lote"
+      },
+      "p25Price": 130000000,
+      "p75Price": 300000000,
+      "confidence": "low",
+      "medianPxM2": 259637,
+      "medianPrice": 250000000,
+      "levelCriteria": "misma ciudad + area ±50%",
+      "comparablesRaw": 9,
+      "comparablesCount": 9,
+      "medianRecencyMonths": 0
+    },
+    "comparablesPublic": [
+      {
+        "pxM2": 239774,
+        "zone": "Gaviria",
+        "price": 170000000,
+        "title": "Lote escritura 100",
+        "areaM2": 709,
+        "distanceKm": null
+      },
+      {
+        "pxM2": 185714,
+        "zone": "Las Mercedes",
+        "price": 130000000,
+        "title": "Lotes en Las Mercedes",
+        "areaM2": 700,
+        "distanceKm": null
+      },
+      {
+        "pxM2": 400000,
+        "zone": "El Recreo",
+        "price": 300000000,
+        "title": "Lotes en El Recreo",
+        "areaM2": 750,
+        "distanceKm": null
+      },
+      {
+        "pxM2": 800000,
+        "zone": "alcaravanes",
+        "price": 503200000,
+        "title": "Lotes  - unidad cerrada Alcaravanes - Marinilla",
+        "areaM2": 629,
+        "distanceKm": null
+      },
+      {
+        "pxM2": 100000,
+        "zone": "salto arriba",
+        "price": 50000000,
+        "title": "Se venden lotes en Salto Arriba",
+        "areaM2": 500,
+        "distanceKm": null
+      }
+    ],
+    "competitivePosition": {
+      "status": "EN_RANGO",
+      "confidence": "low",
+      "pxM2Market": 259637,
+      "pxM2Property": 239774,
+      "narrativeLong": "Esta propiedad esta 7.7% por debajo de la mediana del segmento (lote 500-1.5k m² Marinilla, 9 comparables). Posicion: EN_RANGO.",
+      "narrativeShort": "7.7% por debajo de mediana de Marinilla",
+      "diffVsMedianCop": -14082633,
+      "diffVsMedianPct": -7.7
+    }
+  },
+  "lastSyncedAt": "2026-08-14T12:00:13.660Z",
+  "createdAt": "2026-06-23T00:00:07.692Z",
+  "updatedAt": "2026-12-01T22:00:09.172Z",
+  "publishedAt": "2026-12-01T22:00:09.331Z",
+  "locale": "es-CO",
+  "coverUrl": "https://hayexperiencia.com/media/propiedades/10077399/00.jpg",
+  "galleryUrls": [
+    "https://hayexperiencia.com/media/propiedades/10077399/00.jpg",
+    "https://hayexperiencia.com/media/propiedades/10077399/01.jpg",
+    "https://hayexperiencia.com/media/propiedades/10077399/02.jpg",
+    "https://hayexperiencia.com/media/propiedades/10077399/03.jpg",
+    "https://hayexperiencia.com/media/propiedades/10077399/04.jpg",
+    "https://hayexperiencia.com/media/propiedades/10077399/05.jpg",
+    "https://hayexperiencia.com/media/propiedades/10077399/06.jpg"
+  ],
+  "wasiUrl": null,
+  "address": {
+    "id": 57012,
+    "country": "Colombia",
+    "department": "Antioquia",
+    "city": "Marinilla",
+    "neighborhood": "Vereda Gaviria",
+    "lat": 6.16,
+    "lng": -75.3
+  },
+  "specs": {
+    "id": 57000,
+    "areaConstruida": 709,
+    "areaLote": 709,
+    "rooms": 0,
+    "bathrooms": 0,
+    "parking": 0,
+    "floors": null,
+    "yearBuilt": null,
+    "estrato": 2
+  },
+  "features": null,
+  "financial": {
+    "id": 57000,
+    "price": "170000000",
+    "currency": "COP",
+    "administracion": null,
+    "predial": null,
+    "valorMetroCuadrado": null
+  },
+  "cover": null,
+  "gallery": [],
+  "zone": null,
+  "project": null,
+  "seo": null,
+  "localizations": []
+}

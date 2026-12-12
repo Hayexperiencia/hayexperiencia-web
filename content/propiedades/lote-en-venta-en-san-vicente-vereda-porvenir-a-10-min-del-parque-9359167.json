@@ -1,0 +1,106 @@
+{
+  "id": 29017,
+  "documentId": "u6wc4m9702mrmuqywh8s2w7f",
+  "title": "Lote en venta en San Vicente – vereda Porvenir, a 10 min del parque",
+  "slug": "lote-en-venta-en-san-vicente-vereda-porvenir-a-10-min-del-parque-9359167",
+  "wasiId": "9359167",
+  "type": "lote",
+  "transaction": "venta",
+  "status": "activo",
+  "description": "<p>Lote campestre en venta en la vereda Porvenir, San Vicente de Ferrer (Oriente Antioqueño). Entorno natural de clima fresco, a 10 minutos del parque principal y a 3 minutos de la vía pavimentada, en zona de alta valorización. Estrato 3. Precio: $150.000.000.</p><p><strong>Características</strong></p><ul><li>Ubicado en la vereda Porvenir, San Vicente</li><li>Estrato 3</li><li>Proyecto con lotes desde 2.000 m² (área de este lote por confirmar)</li><li>A 10 minutos del parque principal y a 3 minutos de la vía pavimentada</li><li>Entorno natural de clima fresco y aire puro</li><li>Zona de alta valorización</li><li>Uso: construcción de casa de descanso o inversión</li></ul><p><strong>Ubicación y cercanías</strong></p><p>A 5,1 km del casco urbano de San Vicente, a 15,7 km de la autopista Medellín–Bogotá, a 21,1 km del Aeropuerto José María Córdova (Rionegro). Con conexión directa hacia Medellín por la autopista.</p><p><strong>Agenda una visita</strong></p><p>Escríbenos por WhatsApp o solicita más información. Hay Experiencia, inmobiliaria del Oriente Antioqueño.</p>",
+  "shortDescription": null,
+  "video": null,
+  "tour360Url": null,
+  "enrichedData": {
+    "version": 2,
+    "proximity": {
+      "narrativeShort": "15.7km de autopista, 5.1km del casco urbano, 21.1km del aeropuerto JMC",
+      "distanceToMedellinKm": 31.9,
+      "distanceToAutopistaKm": 15.7,
+      "distanceToAirportJmcKm": 21.1,
+      "distanceToCascoUrbanoKm": 5.1
+    },
+    "computedAt": "2026-12-01T22:01:00.470419+00:00",
+    "disclaimer": "Estimacion referencial calculada automaticamente desde 22,499 listings de mercado. NO constituye avaluo certificado. Para avaluos legales (escrituras, garantias, juicios) consultar profesional inscrito en RAA (Ley 1673/2013).",
+    "depreciation": {
+      "applicable": false,
+      "narrativeShort": "No aplica — es lote, no construccion"
+    },
+    "republishedIn": {
+      "count": 0,
+      "domains": [],
+      "matchType": null
+    },
+    "marketActivity": {
+      "saturationLabel": "sin_data"
+    },
+    "marketBenchmark": {
+      "level": "L4",
+      "method": "comparables_jerarquicos_v2",
+      "segment": {
+        "city": "San Vicente Ferrer",
+        "family": "lote",
+        "areaBand": "sin-banda",
+        "transaction": "venta",
+        "propertyType": "lote"
+      },
+      "confidence": "insufficient",
+      "comparablesCount": 0
+    },
+    "comparablesPublic": [],
+    "competitivePosition": {
+      "status": "SIN_BENCHMARK",
+      "confidence": "insufficient",
+      "narrativeLong": "Segmento muy especifico o con muestras dispersas. Mejor comparar con segmento adyacente o pricing manual con dueno.",
+      "narrativeShort": "Solo 0 comparables — sin confianza estadistica"
+    }
+  },
+  "lastSyncedAt": "2026-08-14T12:00:17.739Z",
+  "createdAt": "2026-04-30T21:04:01.747Z",
+  "updatedAt": "2026-12-01T22:01:00.863Z",
+  "publishedAt": "2026-12-01T22:01:00.895Z",
+  "locale": "es-CO",
+  "coverUrl": "https://hayexperiencia.com/media/propiedades/9359167/00.jpg",
+  "galleryUrls": [
+    "https://hayexperiencia.com/media/propiedades/9359167/00.jpg",
+    "https://hayexperiencia.com/media/propiedades/9359167/01.jpg",
+    "https://hayexperiencia.com/media/propiedades/9359167/02.jpg",
+    "https://hayexperiencia.com/media/propiedades/9359167/03.jpg"
+  ],
+  "wasiUrl": "https://hayexperiencia.wasi.co/inmueble/9359167",
+  "address": {
+    "id": 57097,
+    "country": "Colombia",
+    "department": "Antioquia",
+    "city": "San Vicente",
+    "neighborhood": null,
+    "lat": 6.31,
+    "lng": -75.3
+  },
+  "specs": {
+    "id": 57085,
+    "areaConstruida": null,
+    "areaLote": null,
+    "rooms": 0,
+    "bathrooms": 0,
+    "parking": 0,
+    "floors": null,
+    "yearBuilt": null,
+    "estrato": 3
+  },
+  "features": null,
+  "financial": {
+    "id": 57085,
+    "price": "150000000",
+    "currency": "COP",
+    "administracion": null,
+    "predial": null,
+    "valorMetroCuadrado": null
+  },
+  "cover": null,
+  "gallery": [],
+  "zone": null,
+  "project": null,
+  "seo": null,
+  "localizations": []
+}

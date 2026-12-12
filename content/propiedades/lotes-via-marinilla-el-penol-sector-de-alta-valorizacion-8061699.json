@@ -1,0 +1,171 @@
+{
+  "id": 28967,
+  "documentId": "u4kyjkqrgf2g4t7b942qfg2m",
+  "title": "Lotes via Marinilla - El Peñol sector de alta valorización",
+  "slug": "lotes-via-marinilla-el-penol-sector-de-alta-valorizacion-8061699",
+  "wasiId": "8061699",
+  "type": "lote",
+  "transaction": "venta",
+  "status": "activo",
+  "description": "<p>Te invito a visitar este lugar encantador, con vista &uacute;nica a todo el valle de San Nicolas.</p>\n\n<p>Este lote de 3000 mts2 aproximadamente,&nbsp;&nbsp;cuenta una&nbsp;Vista excepcional, &nbsp;tiene ademas un jard&iacute;n con &aacute;rboles frutales y plantas ornamentales que atraen polinizadores y linda fauna local.</p>\n\n<p>Su ubicaci&oacute;n estrategica lo hace un lugar de alto potencial de valorizaci&oacute;n, a solo 12 minutos de Marinilla y 5 minutos del Alto del Chocho.&nbsp;</p>\n\n<p>Cont&aacute;ctame para agendar una visita y conocer el lugar donde quieres quedarte.&nbsp;</p>\n",
+  "shortDescription": null,
+  "video": null,
+  "tour360Url": null,
+  "enrichedData": {
+    "version": 2,
+    "proximity": {
+      "narrativeShort": "5.5km de autopista, 5.5km del casco urbano, 15.0km del aeropuerto JMC",
+      "distanceToMedellinKm": 32.7,
+      "distanceToAutopistaKm": 5.5,
+      "distanceToAirportJmcKm": 15,
+      "distanceToCascoUrbanoKm": 5.5
+    },
+    "computedAt": "2026-12-01T22:00:30.994776+00:00",
+    "disclaimer": "Estimacion referencial calculada automaticamente desde 22,499 listings de mercado. NO constituye avaluo certificado. Para avaluos legales (escrituras, garantias, juicios) consultar profesional inscrito en RAA (Ley 1673/2013).",
+    "depreciation": {
+      "applicable": false,
+      "narrativeShort": "No aplica — es lote, no construccion"
+    },
+    "republishedIn": {
+      "count": 0,
+      "domains": [],
+      "matchType": null
+    },
+    "marketActivity": {
+      "newInLast30Days": 28,
+      "saturationLabel": "moderado",
+      "medianListingAgeMonths": 0,
+      "competitorListingsActive": 28
+    },
+    "marketBenchmark": {
+      "level": "L1",
+      "codPct": 21.9,
+      "method": "comparables_jerarquicos_v2",
+      "p25PxM2": 97125,
+      "p75PxM2": 141862,
+      "segment": {
+        "city": "Marinilla",
+        "family": "lote",
+        "areaBand": "3-6k m²",
+        "transaction": "venta",
+        "propertyType": "lote"
+      },
+      "p25Price": 285000000,
+      "p75Price": 440000000,
+      "confidence": "medium",
+      "medianPxM2": 117816,
+      "medianPrice": 371275000,
+      "levelCriteria": "radio 8km + area ±40%",
+      "comparablesRaw": 11,
+      "comparablesCount": 10,
+      "medianRecencyMonths": 0
+    },
+    "comparablesPublic": [
+      {
+        "pxM2": 143695,
+        "zone": null,
+        "price": 490000000,
+        "title": "LOTE KM 4 VIA A GUATAPE",
+        "areaM2": 3410,
+        "distanceKm": 2.3
+      },
+      {
+        "pxM2": 114011,
+        "zone": "VEREDA EL SOCORRO",
+        "price": 380000000,
+        "title": "LOTES PROYECTO EL ROBLE",
+        "areaM2": 3333,
+        "distanceKm": 3.7
+      },
+      {
+        "pxM2": 68595,
+        "zone": "el marial",
+        "price": 230000000,
+        "title": "Se venden lotes con acceso a la represa",
+        "areaM2": 3353,
+        "distanceKm": 5.6
+      },
+      {
+        "pxM2": 150000,
+        "zone": "Las Mercedes",
+        "price": 362550000,
+        "title": "Se venden lotes vereda las mercedes",
+        "areaM2": 2417,
+        "distanceKm": 5.3
+      },
+      {
+        "pxM2": 300120,
+        "zone": "VEREDA EL SALTO",
+        "price": 750000000,
+        "title": "VENTA LOTE VEREDA EL SALTO CON VISTA PANORAMICA, EL PEÑOL",
+        "areaM2": 2499,
+        "distanceKm": 5.6
+      }
+    ],
+    "competitivePosition": {
+      "status": "EN_RANGO",
+      "confidence": "medium",
+      "pxM2Market": 117816,
+      "pxM2Property": 133333,
+      "narrativeLong": "Esta propiedad esta 13.2% sobre la mediana del segmento (lote 3-6k m² Marinilla, 10 comparables). Posicion: EN_RANGO.",
+      "narrativeShort": "13.2% sobre mediana de Marinilla",
+      "diffVsMedianCop": 46552000,
+      "diffVsMedianPct": 13.2
+    }
+  },
+  "lastSyncedAt": "2026-08-14T12:00:26.251Z",
+  "createdAt": "2026-04-30T21:04:03.435Z",
+  "updatedAt": "2026-12-01T22:00:31.295Z",
+  "publishedAt": "2026-12-01T22:00:31.319Z",
+  "locale": "es-CO",
+  "coverUrl": "https://hayexperiencia.com/media/propiedades/8061699/00.jpg",
+  "galleryUrls": [
+    "https://hayexperiencia.com/media/propiedades/8061699/00.jpg",
+    "https://hayexperiencia.com/media/propiedades/8061699/01.jpg",
+    "https://hayexperiencia.com/media/propiedades/8061699/02.jpg",
+    "https://hayexperiencia.com/media/propiedades/8061699/03.jpg",
+    "https://hayexperiencia.com/media/propiedades/8061699/04.jpg",
+    "https://hayexperiencia.com/media/propiedades/8061699/05.jpg",
+    "https://hayexperiencia.com/media/propiedades/8061699/06.jpg",
+    "https://hayexperiencia.com/media/propiedades/8061699/07.jpg",
+    "https://hayexperiencia.com/media/propiedades/8061699/08.jpg",
+    "https://hayexperiencia.com/media/propiedades/8061699/09.jpg",
+    "https://hayexperiencia.com/media/propiedades/8061699/10.jpg"
+  ],
+  "wasiUrl": null,
+  "address": {
+    "id": 57047,
+    "country": "Colombia",
+    "department": "Antioquia",
+    "city": "Marinilla",
+    "neighborhood": null,
+    "lat": 6.19,
+    "lng": -75.29
+  },
+  "specs": {
+    "id": 57035,
+    "areaConstruida": null,
+    "areaLote": 3000,
+    "rooms": 0,
+    "bathrooms": 0,
+    "parking": 0,
+    "floors": null,
+    "yearBuilt": null,
+    "estrato": 4
+  },
+  "features": null,
+  "financial": {
+    "id": 57035,
+    "price": "400000000",
+    "currency": "COP",
+    "administracion": null,
+    "predial": null,
+    "valorMetroCuadrado": null
+  },
+  "cover": null,
+  "gallery": [],
+  "zone": null,
+  "project": null,
+  "seo": null,
+  "localizations": []
+}

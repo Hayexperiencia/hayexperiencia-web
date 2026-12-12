@@ -1,0 +1,165 @@
+{
+  "id": 28938,
+  "documentId": "of8nk3pd2y74pypk6ssgs3fn",
+  "title": "Finca para la venta en Marinilla - Cascajo Arriba",
+  "slug": "finca-para-la-venta-en-marinilla-cascajo-arriba-6329697",
+  "wasiId": "6329697",
+  "type": "finca",
+  "transaction": "venta",
+  "status": "activo",
+  "description": "<p>Hermosa finca disponible para la venta en Marinilla, se encuentra ubicada en un sector de gran proyecci&oacute;n inmobiliaria con nacimiento de agua natural, &oacute;ptimo para parcelar cerca de la autopista Medell&iacute;n, Bogot&aacute;. C&oacute;digo de inmobiliaria&nbsp;No. 6329697</p>\n",
+  "shortDescription": null,
+  "video": null,
+  "tour360Url": null,
+  "enrichedData": {
+    "version": 2,
+    "proximity": {
+      "narrativeShort": "4.5km de autopista, 6.3km del casco urbano, 12.4km del aeropuerto JMC",
+      "distanceToMedellinKm": 32,
+      "distanceToAutopistaKm": 4.5,
+      "distanceToAirportJmcKm": 12.4,
+      "distanceToCascoUrbanoKm": 6.3
+    },
+    "computedAt": "2026-12-01T22:00:13.290481+00:00",
+    "disclaimer": "Estimacion referencial calculada automaticamente desde 22,499 listings de mercado. NO constituye avaluo certificado. Para avaluos legales (escrituras, garantias, juicios) consultar profesional inscrito en RAA (Ley 1673/2013).",
+    "depreciation": {
+      "yearBuilt": null,
+      "confidence": "insufficient",
+      "narrativeLong": "Wasi no tiene building_date para esta propiedad. Verificar con dueno antes de mostrar al cliente.",
+      "narrativeShort": "Sin dato de ano de construccion"
+    },
+    "republishedIn": {
+      "count": 0,
+      "domains": [],
+      "matchType": null
+    },
+    "marketActivity": {
+      "newInLast30Days": 9,
+      "saturationLabel": "escaso",
+      "medianListingAgeMonths": 0,
+      "competitorListingsActive": 9
+    },
+    "marketBenchmark": {
+      "level": "L3",
+      "codPct": 33.1,
+      "method": "comparables_jerarquicos_v2",
+      "p25PxM2": 107851,
+      "p75PxM2": 189151,
+      "segment": {
+        "city": "Marinilla",
+        "family": "campestre",
+        "areaBand": ">12k m²",
+        "transaction": "venta",
+        "propertyType": "finca"
+      },
+      "p25Price": 992500000,
+      "p75Price": 1497500000,
+      "confidence": "insufficient",
+      "medianPxM2": 131406,
+      "medianPrice": 1300000000,
+      "levelCriteria": "misma ciudad, solo familia",
+      "comparablesRaw": 25,
+      "comparablesCount": 22,
+      "medianRecencyMonths": 0
+    },
+    "comparablesPublic": [
+      {
+        "pxM2": 124995,
+        "zone": "Brisas del Río",
+        "price": 3552000000,
+        "title": "Venta finca vereda El Socorro",
+        "areaM2": 28417,
+        "distanceKm": null
+      },
+      {
+        "pxM2": 76158,
+        "zone": "Campo Alegre",
+        "price": 2100000000,
+        "title": "Lote para parcelar Campo Alegre Marinilla",
+        "areaM2": 27574,
+        "distanceKm": null
+      },
+      {
+        "pxM2": 42076,
+        "zone": "Vereda Chocho",
+        "price": 950000000,
+        "title": "Finca Subdivisible Vía Marinilla - El Peñol",
+        "areaM2": 22578,
+        "distanceKm": null
+      },
+      {
+        "pxM2": 63157,
+        "zone": "Vereda La Primavera ",
+        "price": 1200000000,
+        "title": "Venta Finca Vereda La Primavera",
+        "areaM2": 19000,
+        "distanceKm": null
+      },
+      {
+        "pxM2": 115384,
+        "zone": "Montañita",
+        "price": 1500000000,
+        "title": "Finca con un gran lote",
+        "areaM2": 13000,
+        "distanceKm": null
+      }
+    ],
+    "competitivePosition": {
+      "status": "SIN_BENCHMARK",
+      "confidence": "insufficient",
+      "narrativeLong": "Segmento muy especifico o con muestras dispersas. Mejor comparar con segmento adyacente o pricing manual con dueno.",
+      "narrativeShort": "COD alto o data antigua — sin confianza estadistica"
+    }
+  },
+  "lastSyncedAt": "2026-08-14T12:00:30.720Z",
+  "createdAt": "2026-04-30T21:04:04.125Z",
+  "updatedAt": "2026-12-01T22:00:13.669Z",
+  "publishedAt": "2026-12-01T22:00:13.697Z",
+  "locale": "es-CO",
+  "coverUrl": "https://hayexperiencia.com/media/propiedades/6329697/00.jpg",
+  "galleryUrls": [
+    "https://hayexperiencia.com/media/propiedades/6329697/00.jpg",
+    "https://hayexperiencia.com/media/propiedades/6329697/01.jpg",
+    "https://hayexperiencia.com/media/propiedades/6329697/02.jpg",
+    "https://hayexperiencia.com/media/propiedades/6329697/03.jpg",
+    "https://hayexperiencia.com/media/propiedades/6329697/04.jpg",
+    "https://hayexperiencia.com/media/propiedades/6329697/05.jpg",
+    "https://hayexperiencia.com/media/propiedades/6329697/06.jpg"
+  ],
+  "wasiUrl": null,
+  "address": {
+    "id": 57018,
+    "country": "Colombia",
+    "department": "Antioquia",
+    "city": "Marinilla",
+    "neighborhood": "Vereda Cascajo Arriba",
+    "lat": 6.12,
+    "lng": -75.32
+  },
+  "specs": {
+    "id": 57006,
+    "areaConstruida": 300,
+    "areaLote": 32000,
+    "rooms": 2,
+    "bathrooms": 1,
+    "parking": 0,
+    "floors": null,
+    "yearBuilt": null,
+    "estrato": 1
+  },
+  "features": null,
+  "financial": {
+    "id": 57006,
+    "price": "1500000000",
+    "currency": "COP",
+    "administracion": null,
+    "predial": null,
+    "valorMetroCuadrado": null
+  },
+  "cover": null,
+  "gallery": [],
+  "zone": null,
+  "project": null,
+  "seo": null,
+  "localizations": []
+}

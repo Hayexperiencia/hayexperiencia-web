@@ -1,0 +1,186 @@
+{
+  "id": 29008,
+  "documentId": "z6go7ywfbftuqfyteexitatk",
+  "title": "Finca en venta en Vereda Montañez, Guarne – 6.500 m², 7 hab",
+  "slug": "finca-en-venta-en-vereda-montanez-guarne-6-500-m-7-hab-9303585",
+  "wasiId": "9303585",
+  "type": "finca",
+  "transaction": "venta",
+  "status": "activo",
+  "description": "<p>Finca en venta en la Vereda Montañez (sector La Molona), Guarne (Oriente Antioqueño), con 6.500 m² de terreno y unos 600 m² construidos. Tiene 7 habitaciones con clóset, 5 baños, dos salas, dos balcones y terraza cubierta tipo estadero. Cocina integral con despensa y garaje doble. Precio: $2.000.000.000.</p><p><strong>Características</strong></p><ul><li>Terreno: 6.500 m² | Construido: 600 m²</li><li>7 habitaciones con clóset · 5 baños</li><li>2 salas | 2 balcones</li><li>Terraza cubierta tipo estadero</li><li>Cocina integral con despensa</li><li>Cuarto para zona húmeda | Corredores amplios</li><li>Espacio adicional en el nivel inferior</li><li>5 parqueaderos: garaje doble lineal y parqueadero exterior</li><li>Estrato 3</li><li>Sector La Molona, cerca del barrio San Vicente</li></ul><p><strong>Ubicación y cercanías</strong></p><p>A 0,4 km del casco urbano de Guarne, a 0,4 km de la autopista Medellín–Bogotá, a 12,9 km del Aeropuerto José María Córdova (Rionegro). Con conexión directa hacia Medellín por la autopista.</p><p><strong>Agenda una visita</strong></p><p>Escríbenos por WhatsApp o solicita más información. Hay Experiencia, inmobiliaria del Oriente Antioqueño.</p>",
+  "shortDescription": null,
+  "video": null,
+  "tour360Url": null,
+  "enrichedData": {
+    "version": 2,
+    "proximity": {
+      "narrativeShort": "0.4km de autopista, 0.4km del casco urbano, 12.9km del aeropuerto JMC",
+      "distanceToMedellinKm": 16.1,
+      "distanceToAutopistaKm": 0.4,
+      "distanceToAirportJmcKm": 12.9,
+      "distanceToCascoUrbanoKm": 0.4
+    },
+    "computedAt": "2026-12-01T22:00:55.517016+00:00",
+    "disclaimer": "Estimacion referencial calculada automaticamente desde 22,499 listings de mercado. NO constituye avaluo certificado. Para avaluos legales (escrituras, garantias, juicios) consultar profesional inscrito en RAA (Ley 1673/2013).",
+    "depreciation": {
+      "yearBuilt": null,
+      "confidence": "insufficient",
+      "narrativeLong": "Wasi no tiene building_date para esta propiedad. Verificar con dueno antes de mostrar al cliente.",
+      "narrativeShort": "Sin dato de ano de construccion"
+    },
+    "republishedIn": {
+      "count": 1,
+      "domains": [
+        "inmodeloriente.com"
+      ],
+      "matchType": "shared_listing"
+    },
+    "marketActivity": {
+      "newInLast30Days": 23,
+      "saturationLabel": "moderado",
+      "medianListingAgeMonths": 0,
+      "competitorListingsActive": 23
+    },
+    "marketBenchmark": {
+      "level": "L2",
+      "codPct": 25.6,
+      "method": "comparables_jerarquicos_v2",
+      "p25PxM2": 150394,
+      "p75PxM2": 191945,
+      "segment": {
+        "city": "Guarne",
+        "family": "campestre",
+        "areaBand": "6-12k m²",
+        "transaction": "venta",
+        "propertyType": "finca"
+      },
+      "p25Price": 800000000,
+      "p75Price": 1312602500,
+      "confidence": "low",
+      "medianPxM2": 171568,
+      "medianPrice": 1000000000,
+      "levelCriteria": "misma ciudad + area ±50%",
+      "comparablesRaw": 25,
+      "comparablesCount": 22,
+      "medianRecencyMonths": 0
+    },
+    "comparablesPublic": [
+      {
+        "pxM2": 156250,
+        "zone": "--garrido--",
+        "price": 1000000000,
+        "title": "Venta lote Guamito Km 31.5 Autopista Medellín Bogotá",
+        "areaM2": 6400,
+        "distanceKm": null
+      },
+      {
+        "pxM2": 375000,
+        "zone": "Vereda La Honda",
+        "price": 2400000000,
+        "title": "VENTA DE FINCA VEREDA LA HONDA GUARNE A 5 MINUTOS DE LA AUTOPISTA MEDELLIN - BOGOTÁ",
+        "areaM2": 6400,
+        "distanceKm": null
+      },
+      {
+        "pxM2": 234375,
+        "zone": "VEREDA ALTO DE LA MEDINA",
+        "price": 1500000000,
+        "title": "FINCA VEREDA ALTO DE LA MEDINA, GUARNE",
+        "areaM2": 6400,
+        "distanceKm": null
+      },
+      {
+        "pxM2": 188832,
+        "zone": "VEREDA SAN ISIDRO",
+        "price": 1200410000,
+        "title": "FINCA EN VENTA",
+        "areaM2": 6357,
+        "distanceKm": null
+      },
+      {
+        "pxM2": 399408,
+        "zone": "  VEREDA PIEDRAS BLANCAS",
+        "price": 2700000000,
+        "title": "FINCA EN VENTA",
+        "areaM2": 6760,
+        "distanceKm": null
+      }
+    ],
+    "competitivePosition": {
+      "status": "ALTO",
+      "confidence": "low",
+      "pxM2Market": 171568,
+      "pxM2Property": 307692,
+      "narrativeLong": "Esta propiedad esta 79.3% sobre la mediana del segmento (finca 6-12k m² Guarne, 22 comparables). Posicion: ALTO.",
+      "narrativeShort": "79.3% sobre mediana de Guarne",
+      "diffVsMedianCop": 884808000,
+      "diffVsMedianPct": 79.3
+    }
+  },
+  "lastSyncedAt": "2026-08-14T12:00:18.630Z",
+  "createdAt": "2026-04-30T21:04:02.116Z",
+  "updatedAt": "2026-12-01T22:00:55.683Z",
+  "publishedAt": "2026-12-01T22:00:55.705Z",
+  "locale": "es-CO",
+  "coverUrl": "https://hayexperiencia.com/media/propiedades/9303585/00.jpg",
+  "galleryUrls": [
+    "https://hayexperiencia.com/media/propiedades/9303585/00.jpg",
+    "https://hayexperiencia.com/media/propiedades/9303585/01.jpg",
+    "https://hayexperiencia.com/media/propiedades/9303585/02.jpg",
+    "https://hayexperiencia.com/media/propiedades/9303585/03.jpg",
+    "https://hayexperiencia.com/media/propiedades/9303585/04.jpg",
+    "https://hayexperiencia.com/media/propiedades/9303585/05.jpg",
+    "https://hayexperiencia.com/media/propiedades/9303585/06.jpg",
+    "https://hayexperiencia.com/media/propiedades/9303585/07.jpg",
+    "https://hayexperiencia.com/media/propiedades/9303585/08.jpg",
+    "https://hayexperiencia.com/media/propiedades/9303585/09.jpg",
+    "https://hayexperiencia.com/media/propiedades/9303585/10.jpg",
+    "https://hayexperiencia.com/media/propiedades/9303585/11.jpg",
+    "https://hayexperiencia.com/media/propiedades/9303585/12.jpg",
+    "https://hayexperiencia.com/media/propiedades/9303585/13.jpg",
+    "https://hayexperiencia.com/media/propiedades/9303585/14.jpg",
+    "https://hayexperiencia.com/media/propiedades/9303585/15.jpg",
+    "https://hayexperiencia.com/media/propiedades/9303585/16.jpg",
+    "https://hayexperiencia.com/media/propiedades/9303585/17.jpg",
+    "https://hayexperiencia.com/media/propiedades/9303585/18.jpg",
+    "https://hayexperiencia.com/media/propiedades/9303585/19.jpg",
+    "https://hayexperiencia.com/media/propiedades/9303585/20.jpg",
+    "https://hayexperiencia.com/media/propiedades/9303585/21.jpg"
+  ],
+  "wasiUrl": "https://hayexperiencia.wasi.co/inmueble/9303585",
+  "address": {
+    "id": 57088,
+    "country": "Colombia",
+    "department": "Antioquia",
+    "city": "Guarne",
+    "neighborhood": "Vereda Montañez",
+    "lat": 6.28,
+    "lng": -75.44
+  },
+  "specs": {
+    "id": 57076,
+    "areaConstruida": 600,
+    "areaLote": 6500,
+    "rooms": 7,
+    "bathrooms": 5,
+    "parking": 5,
+    "floors": null,
+    "yearBuilt": null,
+    "estrato": 3
+  },
+  "features": null,
+  "financial": {
+    "id": 57076,
+    "price": "2000000000",
+    "currency": "COP",
+    "administracion": null,
+    "predial": null,
+    "valorMetroCuadrado": null
+  },
+  "cover": null,
+  "gallery": [],
+  "zone": null,
+  "project": null,
+  "seo": null,
+  "localizations": []
+}

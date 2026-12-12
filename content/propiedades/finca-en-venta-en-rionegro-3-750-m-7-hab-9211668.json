@@ -1,0 +1,193 @@
+{
+  "id": 28996,
+  "documentId": "hg9ceb9dab6s4lw12nf8xrp6",
+  "title": "Finca en venta en Rionegro – 3.750 m², 7 hab",
+  "slug": "finca-en-venta-en-rionegro-3-750-m-7-hab-9211668",
+  "wasiId": "9211668",
+  "type": "finca",
+  "transaction": "venta",
+  "status": "retirado",
+  "description": "<p>Finca en venta en la vereda Santa Teresa, sector El Crucero Avinal, Rionegro (Oriente Antioqueño), con 3.750 m² de terreno y 374 m² construidos en dos casas independientes. En conjunto suman 7 habitaciones y 5 baños, con zonas verdes y parqueadero doble. Construcción de 12 años en buen estado. Precio: $2.000.000.000.</p><p><strong>Características</strong></p><ul><li>Lote: 3.750 m² | Construido: 374 m²</li><li>Dos casas independientes</li><li>Primera casa: 4 habitaciones (una con baño privado), baño social y sala-comedor integrados</li><li>Segunda casa: 3 habitaciones, cada una con baño privado, sala, comedor y balcones con vista</li><li>7 habitaciones y 5 baños en total</li><li>Parqueadero doble</li><li>Servicios: energía, agua (dos derechos de acueducto), internet y teléfono fijo (sin red de gas)</li><li>Zonas verdes y corredores amplios</li><li>12 años de construcción, en buen estado</li></ul><p><strong>Agenda una visita</strong></p><p>Escríbenos por WhatsApp o solicita más información. Hay Experiencia, inmobiliaria del Oriente Antioqueño.</p>",
+  "shortDescription": null,
+  "video": null,
+  "tour360Url": null,
+  "enrichedData": {
+    "version": 2,
+    "proximity": {
+      "narrativeShort": "Sin coordenadas — no calculable"
+    },
+    "computedAt": "2026-12-01T22:00:48.884380+00:00",
+    "disclaimer": "Estimacion referencial calculada automaticamente desde 22,499 listings de mercado. NO constituye avaluo certificado. Para avaluos legales (escrituras, garantias, juicios) consultar profesional inscrito en RAA (Ley 1673/2013).",
+    "depreciation": {
+      "yearBuilt": null,
+      "confidence": "insufficient",
+      "narrativeLong": "Wasi no tiene building_date para esta propiedad. Verificar con dueno antes de mostrar al cliente.",
+      "narrativeShort": "Sin dato de ano de construccion"
+    },
+    "republishedIn": {
+      "count": 0,
+      "domains": [],
+      "matchType": null
+    },
+    "marketActivity": {
+      "newInLast30Days": 4,
+      "saturationLabel": "escaso",
+      "medianListingAgeMonths": 0,
+      "competitorListingsActive": 5
+    },
+    "marketBenchmark": {
+      "level": "L3",
+      "codPct": 279.2,
+      "method": "comparables_jerarquicos_v2",
+      "p25PxM2": 190000,
+      "p75PxM2": 895638,
+      "segment": {
+        "city": "Rionegro",
+        "family": "campestre",
+        "areaBand": "3-6k m²",
+        "transaction": "venta",
+        "propertyType": "finca"
+      },
+      "p25Price": 1050000000,
+      "p75Price": 2700000000,
+      "confidence": "insufficient",
+      "medianPxM2": 300000,
+      "medianPrice": 1800000000,
+      "levelCriteria": "misma ciudad, solo familia",
+      "comparablesRaw": 20,
+      "comparablesCount": 17,
+      "medianRecencyMonths": 0
+    },
+    "comparablesPublic": [
+      {
+        "pxM2": 226500,
+        "zone": "VEREDA LA PLAYA",
+        "price": 800000000,
+        "title": "FINCA EN VENTA LA PLAYA RIONEGRO",
+        "areaM2": 3532,
+        "distanceKm": null
+      },
+      {
+        "pxM2": 690069,
+        "zone": "Rionegro",
+        "price": 2300000000,
+        "title": "Finca en Rionegro — RIONEGRO",
+        "areaM2": 3333,
+        "distanceKm": null
+      },
+      {
+        "pxM2": 1803563,
+        "zone": "VEREDA LA PLAYA",
+        "price": 8300000000,
+        "title": "FINCA HOTEL EN VENTA VEREDA LA PLAYA",
+        "areaM2": 4602,
+        "distanceKm": null
+      },
+      {
+        "pxM2": 956106,
+        "zone": null,
+        "price": 4400000000,
+        "title": "Finca hotel en venta",
+        "areaM2": 4602,
+        "distanceKm": null
+      },
+      {
+        "pxM2": 326315,
+        "zone": "Rionegro",
+        "price": 930000000,
+        "title": "Finca en Rionegro — RIONEGRO",
+        "areaM2": 2850,
+        "distanceKm": null
+      }
+    ],
+    "competitivePosition": {
+      "status": "SIN_BENCHMARK",
+      "confidence": "insufficient",
+      "narrativeLong": "Segmento muy especifico o con muestras dispersas. Mejor comparar con segmento adyacente o pricing manual con dueno.",
+      "narrativeShort": "COD alto o data antigua — sin confianza estadistica"
+    }
+  },
+  "lastSyncedAt": "2026-07-01T12:00:33.938Z",
+  "createdAt": "2026-04-30T21:04:02.489Z",
+  "updatedAt": "2026-12-01T22:00:49.311Z",
+  "publishedAt": "2026-12-01T22:00:49.352Z",
+  "locale": "es-CO",
+  "coverUrl": "https://hayexperiencia.com/media/propiedades/9211668/00.jpg",
+  "galleryUrls": [
+    "https://hayexperiencia.com/media/propiedades/9211668/00.jpg",
+    "https://hayexperiencia.com/media/propiedades/9211668/01.jpg",
+    "https://hayexperiencia.com/media/propiedades/9211668/02.jpg",
+    "https://hayexperiencia.com/media/propiedades/9211668/03.jpg",
+    "https://hayexperiencia.com/media/propiedades/9211668/04.jpg",
+    "https://hayexperiencia.com/media/propiedades/9211668/05.jpg",
+    "https://hayexperiencia.com/media/propiedades/9211668/06.jpg",
+    "https://hayexperiencia.com/media/propiedades/9211668/07.jpg",
+    "https://hayexperiencia.com/media/propiedades/9211668/08.jpg",
+    "https://hayexperiencia.com/media/propiedades/9211668/09.jpg",
+    "https://hayexperiencia.com/media/propiedades/9211668/10.jpg",
+    "https://hayexperiencia.com/media/propiedades/9211668/11.jpg",
+    "https://hayexperiencia.com/media/propiedades/9211668/12.jpg",
+    "https://hayexperiencia.com/media/propiedades/9211668/13.jpg",
+    "https://hayexperiencia.com/media/propiedades/9211668/14.jpg",
+    "https://hayexperiencia.com/media/propiedades/9211668/15.jpg",
+    "https://hayexperiencia.com/media/propiedades/9211668/16.jpg",
+    "https://hayexperiencia.com/media/propiedades/9211668/17.jpg",
+    "https://hayexperiencia.com/media/propiedades/9211668/18.jpg",
+    "https://hayexperiencia.com/media/propiedades/9211668/19.jpg",
+    "https://hayexperiencia.com/media/propiedades/9211668/20.jpg",
+    "https://hayexperiencia.com/media/propiedades/9211668/21.jpg",
+    "https://hayexperiencia.com/media/propiedades/9211668/22.jpg",
+    "https://hayexperiencia.com/media/propiedades/9211668/23.jpg",
+    "https://hayexperiencia.com/media/propiedades/9211668/24.jpg",
+    "https://hayexperiencia.com/media/propiedades/9211668/25.jpg",
+    "https://hayexperiencia.com/media/propiedades/9211668/26.jpg",
+    "https://hayexperiencia.com/media/propiedades/9211668/27.jpg",
+    "https://hayexperiencia.com/media/propiedades/9211668/28.jpg",
+    "https://hayexperiencia.com/media/propiedades/9211668/29.jpg",
+    "https://hayexperiencia.com/media/propiedades/9211668/30.jpg",
+    "https://hayexperiencia.com/media/propiedades/9211668/31.jpg",
+    "https://hayexperiencia.com/media/propiedades/9211668/32.jpg",
+    "https://hayexperiencia.com/media/propiedades/9211668/33.jpg",
+    "https://hayexperiencia.com/media/propiedades/9211668/34.jpg",
+    "https://hayexperiencia.com/media/propiedades/9211668/35.jpg",
+    "https://hayexperiencia.com/media/propiedades/9211668/36.jpg",
+    "https://hayexperiencia.com/media/propiedades/9211668/37.jpg",
+    "https://hayexperiencia.com/media/propiedades/9211668/38.jpg"
+  ],
+  "wasiUrl": null,
+  "address": {
+    "id": 57076,
+    "country": "Colombia",
+    "department": "Antioquia",
+    "city": "Rionegro",
+    "neighborhood": null,
+    "lat": null,
+    "lng": null
+  },
+  "specs": {
+    "id": 57064,
+    "areaConstruida": 374,
+    "areaLote": 3750,
+    "rooms": 7,
+    "bathrooms": 5,
+    "parking": 2,
+    "floors": null,
+    "yearBuilt": null,
+    "estrato": null
+  },
+  "features": null,
+  "financial": {
+    "id": 57064,
+    "price": "2000000000",
+    "currency": "COP",
+    "administracion": null,
+    "predial": null,
+    "valorMetroCuadrado": null
+  },
+  "cover": null,
+  "gallery": [],
+  "zone": null,
+  "project": null,
+  "seo": null,
+  "localizations": []
+}

@@ -1,0 +1,111 @@
+{
+  "id": 29020,
+  "documentId": "ijod12ot1127m2cjkfp1dkik",
+  "title": "Casa Campestre en venta en Ferrer, San Vicente",
+  "slug": "casa-campestre-en-venta-en-ferrer-san-vicente-9459824",
+  "wasiId": "9459824",
+  "type": "otro",
+  "transaction": "venta",
+  "status": "activo",
+  "description": "<p>Casa campestre en venta en zona rural de San Vicente Ferrer (Oriente Antioqueño), sector Ferrer, con lote de 4.800 m² y construcción moderna de 320 m². Tiene 6 habitaciones, 4 baños y 2 parqueaderos, diseño moderno, pesebreras y vista 360° a las montañas. Precio: $1.100.000.000.</p><p><strong>Características</strong></p><ul><li>Lote: 4.800 m² | Construido: 320 m²</li><li>6 habitaciones | 4 baños</li><li>2 parqueaderos amplios para varios vehículos</li><li>Diseño moderno con acabados de alta calidad</li><li>Pesebreras</li><li>Árboles frutales en producción</li><li>Vista 360° a las montañas</li><li>Uso: vivienda, descanso o inversión en turismo rural</li></ul><p><strong>Ubicación y cercanías</strong></p><p>A 11,5 km del casco urbano de San Vicente, a 2,6 km de la autopista Medellín–Bogotá, a 7,2 km del Aeropuerto José María Córdova (Rionegro). Con conexión directa hacia Medellín por la autopista.</p><p><strong>Agenda una visita</strong></p><p>Escríbenos por WhatsApp o solicita más información. Hay Experiencia, inmobiliaria del Oriente Antioqueño.</p>",
+  "shortDescription": null,
+  "video": null,
+  "tour360Url": null,
+  "enrichedData": {
+    "version": 2,
+    "proximity": {
+      "narrativeShort": "2.6km de autopista, 11.5km del casco urbano, 7.2km del aeropuerto JMC",
+      "distanceToMedellinKm": 25.4,
+      "distanceToAutopistaKm": 2.6,
+      "distanceToAirportJmcKm": 7.2,
+      "distanceToCascoUrbanoKm": 11.5
+    },
+    "computedAt": "2026-12-01T22:01:02.712636+00:00",
+    "disclaimer": "Estimacion referencial calculada automaticamente desde 22,499 listings de mercado. NO constituye avaluo certificado. Para avaluos legales (escrituras, garantias, juicios) consultar profesional inscrito en RAA (Ley 1673/2013).",
+    "depreciation": {
+      "yearBuilt": null,
+      "confidence": "insufficient",
+      "narrativeLong": "Wasi no tiene building_date para esta propiedad. Verificar con dueno antes de mostrar al cliente.",
+      "narrativeShort": "Sin dato de ano de construccion"
+    },
+    "republishedIn": {
+      "count": 0,
+      "domains": [],
+      "matchType": null
+    },
+    "marketActivity": {
+      "saturationLabel": "sin_data"
+    },
+    "marketBenchmark": {
+      "level": "L4",
+      "method": "comparables_jerarquicos_v2",
+      "segment": {
+        "city": "San Vicente Ferrer",
+        "family": "campestre",
+        "areaBand": "sin-banda",
+        "transaction": "venta",
+        "propertyType": "casa_campestre"
+      },
+      "confidence": "insufficient",
+      "comparablesCount": 0
+    },
+    "comparablesPublic": [],
+    "competitivePosition": {
+      "status": "SIN_BENCHMARK",
+      "confidence": "insufficient",
+      "narrativeLong": "Segmento muy especifico o con muestras dispersas. Mejor comparar con segmento adyacente o pricing manual con dueno.",
+      "narrativeShort": "Solo 0 comparables — sin confianza estadistica"
+    }
+  },
+  "lastSyncedAt": "2026-08-14T12:00:17.136Z",
+  "createdAt": "2026-04-30T21:04:01.589Z",
+  "updatedAt": "2026-12-01T22:01:02.903Z",
+  "publishedAt": "2026-12-01T22:01:02.932Z",
+  "locale": "es-CO",
+  "coverUrl": "https://hayexperiencia.com/media/propiedades/9459824/00.jpg",
+  "galleryUrls": [
+    "https://hayexperiencia.com/media/propiedades/9459824/00.jpg",
+    "https://hayexperiencia.com/media/propiedades/9459824/01.jpg",
+    "https://hayexperiencia.com/media/propiedades/9459824/02.jpg",
+    "https://hayexperiencia.com/media/propiedades/9459824/03.jpg",
+    "https://hayexperiencia.com/media/propiedades/9459824/04.jpg",
+    "https://hayexperiencia.com/media/propiedades/9459824/05.jpg",
+    "https://hayexperiencia.com/media/propiedades/9459824/06.jpg"
+  ],
+  "wasiUrl": null,
+  "address": {
+    "id": 57100,
+    "country": "Colombia",
+    "department": "Antioquia",
+    "city": "San Vicente",
+    "neighborhood": "Ferrer",
+    "lat": 6.18,
+    "lng": -75.36
+  },
+  "specs": {
+    "id": 57088,
+    "areaConstruida": null,
+    "areaLote": null,
+    "rooms": 6,
+    "bathrooms": 4,
+    "parking": 2,
+    "floors": null,
+    "yearBuilt": null,
+    "estrato": null
+  },
+  "features": null,
+  "financial": {
+    "id": 57088,
+    "price": "1100000000",
+    "currency": "COP",
+    "administracion": null,
+    "predial": null,
+    "valorMetroCuadrado": null
+  },
+  "cover": null,
+  "gallery": [],
+  "zone": null,
+  "project": null,
+  "seo": null,
+  "localizations": []
+}

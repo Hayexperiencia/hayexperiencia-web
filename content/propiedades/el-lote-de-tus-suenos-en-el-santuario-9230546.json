@@ -1,0 +1,164 @@
+{
+  "id": 29000,
+  "documentId": "cibhnud1ok356c2yvlrhxra7",
+  "title": "😀😀El lote de tus Sueños en El Santuario",
+  "slug": "el-lote-de-tus-suenos-en-el-santuario-9230546",
+  "wasiId": "9230546",
+  "type": "lote",
+  "transaction": "venta",
+  "status": "retirado",
+  "description": "<p>Gran oportunidad de invercion en el Satuario, Un&nbsp;lote ideal para construir la casa de tus sue&ntilde;os a tan solo 8 minutos del Carmen de Vivoral y 3 del Santuario en la vereda el Carmelo por la via pavimentada, sector tranquilo y seguro, rodeado de paz y naturaleza.</p>\n\n<p>Servicio de agua aprobado</p>\n\n<p>Escrituta al 100%</p>\n\n<p>Hermosa vista</p>\n\n<p>Acceso de cualquier tipo devehiculo</p>\n\n<p>Cerca de la autopista Medellin Bogota</p>\n",
+  "shortDescription": null,
+  "video": null,
+  "tour360Url": null,
+  "enrichedData": {
+    "version": 2,
+    "proximity": {
+      "narrativeShort": "3.4km de autopista, 14.1km del aeropuerto JMC",
+      "distanceToMedellinKm": 33.6,
+      "distanceToAutopistaKm": 3.4,
+      "distanceToAirportJmcKm": 14.1
+    },
+    "computedAt": "2026-12-01T22:00:51.427327+00:00",
+    "disclaimer": "Estimacion referencial calculada automaticamente desde 22,499 listings de mercado. NO constituye avaluo certificado. Para avaluos legales (escrituras, garantias, juicios) consultar profesional inscrito en RAA (Ley 1673/2013).",
+    "depreciation": {
+      "applicable": false,
+      "narrativeShort": "No aplica — es lote, no construccion"
+    },
+    "republishedIn": {
+      "count": 0,
+      "domains": [],
+      "matchType": null
+    },
+    "marketActivity": {
+      "newInLast30Days": 1,
+      "saturationLabel": "escaso",
+      "medianListingAgeMonths": 0,
+      "competitorListingsActive": 1
+    },
+    "marketBenchmark": {
+      "level": "L1",
+      "codPct": 22.5,
+      "method": "comparables_jerarquicos_v2",
+      "p25PxM2": 105086,
+      "p75PxM2": 213333,
+      "segment": {
+        "city": "El Santuario",
+        "family": "lote",
+        "areaBand": "1.5-3k m²",
+        "transaction": "venta",
+        "propertyType": "lote"
+      },
+      "p25Price": 250000000,
+      "p75Price": 330000000,
+      "confidence": "medium",
+      "medianPxM2": 205555,
+      "medianPrice": 320000000,
+      "levelCriteria": "radio 8km + area ±40%",
+      "comparablesRaw": 5,
+      "comparablesCount": 5,
+      "medianRecencyMonths": 0
+    },
+    "comparablesPublic": [
+      {
+        "pxM2": 97500,
+        "zone": "Las Mercedes",
+        "price": 195000000,
+        "title": "LOTES UBICADOS EN MARINILLA, VEREDA LAS MERCEDES",
+        "areaM2": 2000,
+        "distanceKm": 1.4
+      },
+      {
+        "pxM2": 213333,
+        "zone": "San Bosco",
+        "price": 320000000,
+        "title": "Venta lotes San Bosco",
+        "areaM2": 1500,
+        "distanceKm": 2.6
+      },
+      {
+        "pxM2": 105086,
+        "zone": "Vereda Aldana",
+        "price": 250000000,
+        "title": "Venta Lote Vereda Aldana",
+        "areaM2": 2379,
+        "distanceKm": 1.6
+      },
+      {
+        "pxM2": 220000,
+        "zone": "SAN BOSCO",
+        "price": 330000000,
+        "title": "397- CONDOMINIO CAMPESTRE AQUAVERDE",
+        "areaM2": 1500,
+        "distanceKm": 5.3
+      },
+      {
+        "pxM2": 205555,
+        "zone": "El Canadá",
+        "price": 370000000,
+        "title": "Lote en el canadá",
+        "areaM2": 1800,
+        "distanceKm": 7
+      }
+    ],
+    "competitivePosition": {
+      "status": "EN_RANGO",
+      "confidence": "medium",
+      "pxM2Market": 205555,
+      "pxM2Property": 191961,
+      "narrativeLong": "Esta propiedad esta 6.6% por debajo de la mediana del segmento (lote 1.5-3k m² El Santuario, 5 comparables). Posicion: EN_RANGO.",
+      "narrativeShort": "6.6% por debajo de mediana de El Santuario",
+      "diffVsMedianCop": -22660185,
+      "diffVsMedianPct": -6.6
+    }
+  },
+  "lastSyncedAt": "2026-05-04T12:00:09.567Z",
+  "createdAt": "2026-04-30T21:06:46.955Z",
+  "updatedAt": "2026-12-01T22:00:51.736Z",
+  "publishedAt": "2026-12-01T22:00:51.763Z",
+  "locale": "es-CO",
+  "coverUrl": "https://hayexperiencia.com/media/propiedades/9230546/00.jpg",
+  "galleryUrls": [
+    "https://hayexperiencia.com/media/propiedades/9230546/00.jpg",
+    "https://hayexperiencia.com/media/propiedades/9230546/01.jpg",
+    "https://hayexperiencia.com/media/propiedades/9230546/02.jpg",
+    "https://hayexperiencia.com/media/propiedades/9230546/03.jpg",
+    "https://hayexperiencia.com/media/propiedades/9230546/04.jpg"
+  ],
+  "wasiUrl": "https://hayexperiencia.wasi.co/inmueble/9230546",
+  "address": {
+    "id": 57080,
+    "country": "Colombia",
+    "department": "Antioquia",
+    "city": "Santuario",
+    "neighborhood": "Potreritos",
+    "lat": 6.13,
+    "lng": -75.3
+  },
+  "specs": {
+    "id": 57068,
+    "areaConstruida": null,
+    "areaLote": 1667,
+    "rooms": 0,
+    "bathrooms": 0,
+    "parking": 0,
+    "floors": null,
+    "yearBuilt": null,
+    "estrato": null
+  },
+  "features": null,
+  "financial": {
+    "id": 57068,
+    "price": "320000000",
+    "currency": "COP",
+    "administracion": null,
+    "predial": null,
+    "valorMetroCuadrado": null
+  },
+  "cover": null,
+  "gallery": [],
+  "zone": null,
+  "project": null,
+  "seo": null,
+  "localizations": []
+}

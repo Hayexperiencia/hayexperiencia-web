@@ -1,0 +1,179 @@
+{
+  "id": 28934,
+  "documentId": "djxqo1okjq2mbg6a2lb6sfz1",
+  "title": "🏡 Apto en Planté | Tu Nuevo Hogar | Comodidad y Estilo | 80 mts",
+  "slug": "apto-en-plante-tu-nuevo-hogar-comodidad-y-estilo-80-mts-3061271",
+  "wasiId": "3061271",
+  "type": "apartamento",
+  "transaction": "venta",
+  "status": "retirado",
+  "description": "<p>🏡 <strong>Venta de Apartamento en Plant&eacute;: Tu Nuevo Hogar con Comodidad y Estilo</strong> 🏡</p>\n\n<p>Descubre esta incre&iacute;ble oportunidad de adquirir un hermoso apartamento ubicado en la v&iacute;a que conecta Rionegro y Marinilla. Este hogar cuenta con caracter&iacute;sticas excepcionales que har&aacute;n de tu vida una experiencia &uacute;nica:</p>\n\n<ul>\n <li>🌟 <strong>Ubicaci&oacute;n Estrat&eacute;gica:</strong> Cerca del colegio Los Corazonistas y del prestigioso club La Macarena, disfruta de una ubicaci&oacute;n privilegiada.</li>\n <li>🌈 <strong>Espacios C&oacute;modos e Iluminados:</strong> Dise&ntilde;o interior que combina comodidad y luz natural, creando ambientes acogedores.</li>\n <li>🛏️ <strong>3 Habitaciones:</strong> Amplias habitaciones dise&ntilde;adas para tu descanso y confort.</li>\n <li>🚽 <strong>Instalaciones Nuevas:</strong> Modernidad y eficiencia en cada detalle.</li>\n <li>🌅 <strong>Balcones Privados:</strong> Dos balcones, uno en la sala y otro en la habitaci&oacute;n principal, para disfrutar de momentos especiales.</li>\n <li>🛗 <strong>Ascensor en la Torre:</strong> Mayor comodidad y accesibilidad.</li>\n <li>🏀 <strong>Cancha Deportiva:</strong> Espacios recreativos para el disfrute de toda la familia.</li>\n <li>🐾 <strong>Pet-Friendly:</strong> Ambientes amigables con los animales, para que tu mascota sea parte de la familia.</li>\n</ul>\n\n<p>Este apartamento representa no solo una propiedad, sino la oportunidad de crear un hogar lleno de comodidades y estilo. &iexcl;Cont&aacute;ctanos para obtener m&aacute;s detalles y hacer de este lugar tu nuevo refugio en Plant&eacute;! 🌟🏡</p>\n",
+  "shortDescription": null,
+  "video": null,
+  "tour360Url": null,
+  "enrichedData": {
+    "version": 2,
+    "proximity": {
+      "narrativeShort": "1.5km de autopista, 1.5km del casco urbano, 8.1km del aeropuerto JMC",
+      "distanceToMedellinKm": 26.8,
+      "distanceToAutopistaKm": 1.5,
+      "distanceToAirportJmcKm": 8.1,
+      "distanceToCascoUrbanoKm": 1.5
+    },
+    "computedAt": "2026-12-01T22:00:10.376602+00:00",
+    "disclaimer": "Estimacion referencial calculada automaticamente desde 22,499 listings de mercado. NO constituye avaluo certificado. Para avaluos legales (escrituras, garantias, juicios) consultar profesional inscrito en RAA (Ley 1673/2013).",
+    "depreciation": {
+      "yearBuilt": null,
+      "confidence": "insufficient",
+      "narrativeLong": "Wasi no tiene building_date para esta propiedad. Verificar con dueno antes de mostrar al cliente.",
+      "narrativeShort": "Sin dato de ano de construccion"
+    },
+    "republishedIn": {
+      "count": 0,
+      "domains": [],
+      "matchType": null
+    },
+    "marketActivity": {
+      "newInLast30Days": 25,
+      "saturationLabel": "moderado",
+      "medianListingAgeMonths": 0,
+      "competitorListingsActive": 25
+    },
+    "marketBenchmark": {
+      "level": "L0",
+      "codPct": 6.5,
+      "method": "comparables_jerarquicos_v2",
+      "p25PxM2": 5072463,
+      "p75PxM2": 5581395,
+      "segment": {
+        "city": "Marinilla",
+        "family": "apto",
+        "areaBand": "80-120m²",
+        "transaction": "venta",
+        "propertyType": "apartamento"
+      },
+      "p25Price": 330000000,
+      "p75Price": 420000000,
+      "confidence": "high",
+      "medianPxM2": 5468750,
+      "medianPrice": 350000000,
+      "levelCriteria": "radio 3km + area ±25%",
+      "comparablesRaw": 10,
+      "comparablesCount": 9,
+      "medianRecencyMonths": 0
+    },
+    "comparablesPublic": [
+      {
+        "pxM2": 6666666,
+        "zone": "alcaravanes",
+        "price": 500000000,
+        "title": "Apartamento en Pomarrosa",
+        "areaM2": 75,
+        "distanceKm": 0.6
+      },
+      {
+        "pxM2": 5072463,
+        "zone": "alcaravanes",
+        "price": 350000000,
+        "title": "Unidad Residencial Aires de Alcaravanes",
+        "areaM2": 69,
+        "distanceKm": 0.5
+      },
+      {
+        "pxM2": 5540805,
+        "zone": "La Dalia",
+        "price": 480000000,
+        "title": "APARTAMENTO OCTAVO PISO ED. SAUCES DE LA VEGA",
+        "areaM2": 86.63,
+        "distanceKm": 0.9
+      },
+      {
+        "pxM2": 5753424,
+        "zone": "Alcaravanes",
+        "price": 420000000,
+        "title": "APARTAMENTO DECIMO PISO HATO VERDE",
+        "areaM2": 73,
+        "distanceKm": 1.4
+      },
+      {
+        "pxM2": 6250000,
+        "zone": "Bellavista",
+        "price": 400000000,
+        "title": "APARTAMENTO MONTE VERDE",
+        "areaM2": 64,
+        "distanceKm": 1
+      }
+    ],
+    "competitivePosition": {
+      "status": "ALTO",
+      "confidence": "high",
+      "pxM2Market": 5468750,
+      "pxM2Property": 6484599,
+      "narrativeLong": "Esta propiedad esta 18.6% sobre la mediana del segmento (apartamento 80-120m² Marinilla, 9 comparables). Posicion: ALTO.",
+      "narrativeShort": "18.6% sobre mediana de Marinilla",
+      "diffVsMedianCop": 81460937,
+      "diffVsMedianPct": 18.6
+    }
+  },
+  "lastSyncedAt": "2026-05-04T12:00:15.798Z",
+  "createdAt": "2026-04-30T21:04:04.209Z",
+  "updatedAt": "2026-12-01T22:00:10.759Z",
+  "publishedAt": "2026-12-01T22:00:10.807Z",
+  "locale": "es-CO",
+  "coverUrl": "https://hayexperiencia.com/media/propiedades/3061271/00.jpg",
+  "galleryUrls": [
+    "https://hayexperiencia.com/media/propiedades/3061271/00.jpg",
+    "https://hayexperiencia.com/media/propiedades/3061271/01.jpg",
+    "https://hayexperiencia.com/media/propiedades/3061271/02.jpg",
+    "https://hayexperiencia.com/media/propiedades/3061271/03.jpg",
+    "https://hayexperiencia.com/media/propiedades/3061271/04.jpg",
+    "https://hayexperiencia.com/media/propiedades/3061271/05.jpg",
+    "https://hayexperiencia.com/media/propiedades/3061271/06.jpg",
+    "https://hayexperiencia.com/media/propiedades/3061271/07.jpg",
+    "https://hayexperiencia.com/media/propiedades/3061271/08.jpg",
+    "https://hayexperiencia.com/media/propiedades/3061271/09.jpg",
+    "https://hayexperiencia.com/media/propiedades/3061271/10.jpg",
+    "https://hayexperiencia.com/media/propiedades/3061271/11.jpg",
+    "https://hayexperiencia.com/media/propiedades/3061271/12.jpg",
+    "https://hayexperiencia.com/media/propiedades/3061271/13.jpg",
+    "https://hayexperiencia.com/media/propiedades/3061271/14.jpg",
+    "https://hayexperiencia.com/media/propiedades/3061271/15.jpg",
+    "https://hayexperiencia.com/media/propiedades/3061271/16.jpg"
+  ],
+  "wasiUrl": null,
+  "address": {
+    "id": 57014,
+    "country": "Colombia",
+    "department": "Antioquia",
+    "city": "Marinilla",
+    "neighborhood": "Belén",
+    "lat": 6.17,
+    "lng": -75.35
+  },
+  "specs": {
+    "id": 57002,
+    "areaConstruida": 80.19,
+    "areaLote": null,
+    "rooms": 3,
+    "bathrooms": 2,
+    "parking": 1,
+    "floors": null,
+    "yearBuilt": null,
+    "estrato": null
+  },
+  "features": null,
+  "financial": {
+    "id": 57002,
+    "price": "520000000",
+    "currency": "COP",
+    "administracion": null,
+    "predial": null,
+    "valorMetroCuadrado": null
+  },
+  "cover": null,
+  "gallery": [],
+  "zone": null,
+  "project": null,
+  "seo": null,
+  "localizations": []
+}

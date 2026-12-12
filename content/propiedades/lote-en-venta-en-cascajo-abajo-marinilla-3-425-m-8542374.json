@@ -1,0 +1,164 @@
+{
+  "id": 28986,
+  "documentId": "n5iuu1zea5dfho41vuws43n1",
+  "title": "Lote en venta en Cascajo Abajo, Marinilla – 3.425 m²",
+  "slug": "lote-en-venta-en-cascajo-abajo-marinilla-3-425-m-8542374",
+  "wasiId": "8542374",
+  "type": "lote",
+  "transaction": "venta",
+  "status": "activo",
+  "description": "<p>Lote de 3.425 m² en venta en el sector Cascajo Abajo, Marinilla (Oriente Antioqueño), con servicios de agua y luz disponibles. Terreno en zona de alto crecimiento, ideal para construir o invertir. Precio: $420.000.000.</p><p><strong>Características</strong></p><ul><li>Área del lote: 3.425 m²</li><li>Agua y luz disponibles</li><li>Valor aproximado de $120.000 por m²</li><li>A 2 km de la salida de Rionegro</li><li>Cerca del Carmen Mall Puerto Carmelo</li><li>Zona de alto crecimiento</li></ul><p><strong>Ubicación y cercanías</strong></p><p>A 5,0 km del casco urbano de Marinilla, a 5,0 km de la autopista Medellín–Bogotá, a 11,0 km del Aeropuerto José María Córdova (Rionegro). Con conexión directa hacia Medellín por la autopista.</p><p><strong>Precio frente al mercado</strong></p><p>El precio está en línea con la mediana de lotes comparables en Marinilla, sustentable con datos de mercado. Estimación referencial de mercado a junio de 2026, calculada con inmuebles comparables del Oriente Antioqueño; no constituye avalúo certificado (Ley 1673/2013).</p><p><strong>Agenda una visita</strong></p><p>Escríbenos por WhatsApp o solicita más información. Hay Experiencia, inmobiliaria del Oriente Antioqueño.</p>",
+  "shortDescription": null,
+  "video": null,
+  "tour360Url": null,
+  "enrichedData": {
+    "version": 2,
+    "proximity": {
+      "narrativeShort": "5.0km de autopista, 5.0km del casco urbano, 11.0km del aeropuerto JMC",
+      "distanceToMedellinKm": 30.5,
+      "distanceToAutopistaKm": 5,
+      "distanceToAirportJmcKm": 11,
+      "distanceToCascoUrbanoKm": 5
+    },
+    "computedAt": "2026-12-01T22:00:42.937820+00:00",
+    "disclaimer": "Estimacion referencial calculada automaticamente desde 22,499 listings de mercado. NO constituye avaluo certificado. Para avaluos legales (escrituras, garantias, juicios) consultar profesional inscrito en RAA (Ley 1673/2013).",
+    "depreciation": {
+      "applicable": false,
+      "narrativeShort": "No aplica — es lote, no construccion"
+    },
+    "republishedIn": {
+      "count": 0,
+      "domains": [],
+      "matchType": null
+    },
+    "marketActivity": {
+      "newInLast30Days": 28,
+      "saturationLabel": "moderado",
+      "medianListingAgeMonths": 0,
+      "competitorListingsActive": 28
+    },
+    "marketBenchmark": {
+      "level": "L1",
+      "codPct": 15.7,
+      "method": "comparables_jerarquicos_v2",
+      "p25PxM2": 116212,
+      "p75PxM2": 146847,
+      "segment": {
+        "city": "Marinilla",
+        "family": "lote",
+        "areaBand": "3-6k m²",
+        "transaction": "venta",
+        "propertyType": "lote"
+      },
+      "p25Price": 371275000,
+      "p75Price": 430000000,
+      "confidence": "medium",
+      "medianPxM2": 121621,
+      "medianPrice": 400000000,
+      "levelCriteria": "radio 8km + area ±40%",
+      "comparablesRaw": 7,
+      "comparablesCount": 7,
+      "medianRecencyMonths": 0
+    },
+    "comparablesPublic": [
+      {
+        "pxM2": 121621,
+        "zone": "Las Mercedes",
+        "price": 450000000,
+        "title": "455 - LOTE EN PARCELACION CERRO AZUL, LAS MERCEDES",
+        "areaM2": 3700,
+        "distanceKm": 2.1
+      },
+      {
+        "pxM2": 118413,
+        "zone": null,
+        "price": 400000000,
+        "title": "LOTE EN PARAISO DE LA RIVERA, CASCAJO ARRIBA",
+        "areaM2": 3378,
+        "distanceKm": 3.4
+      },
+      {
+        "pxM2": 164000,
+        "zone": "Vereda Campo Alegre",
+        "price": 410000000,
+        "title": "476 - LOTE ALUNA CAMPESTRE",
+        "areaM2": 2500,
+        "distanceKm": 3.9
+      },
+      {
+        "pxM2": 143695,
+        "zone": null,
+        "price": 490000000,
+        "title": "LOTE KM 4 VIA A GUATAPE",
+        "areaM2": 3410,
+        "distanceKm": 5.9
+      },
+      {
+        "pxM2": 114011,
+        "zone": "VEREDA EL SOCORRO",
+        "price": 380000000,
+        "title": "LOTES PROYECTO EL ROBLE",
+        "areaM2": 3333,
+        "distanceKm": 6.1
+      }
+    ],
+    "competitivePosition": {
+      "status": "EN_RANGO",
+      "confidence": "medium",
+      "pxM2Market": 121621,
+      "pxM2Property": 122627,
+      "narrativeLong": "Esta propiedad esta 0.8% sobre la mediana del segmento (lote 3-6k m² Marinilla, 7 comparables). Posicion: EN_RANGO.",
+      "narrativeShort": "0.8% sobre mediana de Marinilla",
+      "diffVsMedianCop": 3448074,
+      "diffVsMedianPct": 0.8
+    }
+  },
+  "lastSyncedAt": "2026-08-14T12:00:23.321Z",
+  "createdAt": "2026-04-30T21:04:02.852Z",
+  "updatedAt": "2026-12-01T22:00:43.141Z",
+  "publishedAt": "2026-12-01T22:00:43.169Z",
+  "locale": "es-CO",
+  "coverUrl": "https://hayexperiencia.com/media/propiedades/8542374/00.jpg",
+  "galleryUrls": [
+    "https://hayexperiencia.com/media/propiedades/8542374/00.jpg",
+    "https://hayexperiencia.com/media/propiedades/8542374/01.jpg",
+    "https://hayexperiencia.com/media/propiedades/8542374/02.jpg",
+    "https://hayexperiencia.com/media/propiedades/8542374/03.jpg"
+  ],
+  "wasiUrl": null,
+  "address": {
+    "id": 57066,
+    "country": "Colombia",
+    "department": "Antioquia",
+    "city": "Marinilla",
+    "neighborhood": "Cascajo Abajo",
+    "lat": 6.13,
+    "lng": -75.33
+  },
+  "specs": {
+    "id": 57054,
+    "areaConstruida": 3425,
+    "areaLote": 3425,
+    "rooms": 0,
+    "bathrooms": 0,
+    "parking": 0,
+    "floors": null,
+    "yearBuilt": null,
+    "estrato": null
+  },
+  "features": null,
+  "financial": {
+    "id": 57054,
+    "price": "420000000",
+    "currency": "COP",
+    "administracion": null,
+    "predial": null,
+    "valorMetroCuadrado": null
+  },
+  "cover": null,
+  "gallery": [],
+  "zone": null,
+  "project": null,
+  "seo": null,
+  "localizations": []
+}

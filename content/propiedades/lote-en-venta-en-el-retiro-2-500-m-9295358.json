@@ -1,0 +1,111 @@
+{
+  "id": 29007,
+  "documentId": "qzdvmveccrzyxl1j3e1et4ua",
+  "title": "Lote en venta en El Retiro – 2.500 m²",
+  "slug": "lote-en-venta-en-el-retiro-2-500-m-9295358",
+  "wasiId": "9295358",
+  "type": "lote",
+  "transaction": "venta",
+  "status": "activo",
+  "description": "<p>Lote plano de 2.500 m² en venta en El Retiro (Oriente Antioqueño), en un sector cercano a La Ceja. Terreno 100% aprovechable dentro de una unidad cerrada y rodeado de casas campestres de lujo, ideal para construir o invertir. Precio: $800.000.000.</p><p><strong>Características</strong></p><ul><li>Área del lote: 2.500 m²</li><li>Lote 100% plano y aprovechable</li><li>Lote #21, en unidad cerrada</li><li>Administración: $670.000</li><li>Escrituras al 100%, listo para traspaso</li><li>Rodeado de casas campestres de lujo</li><li>Zona campestre de alta demanda, cerca a La Ceja</li></ul><p><strong>Agenda una visita</strong></p><p>Escríbenos por WhatsApp o solicita más información. Hay Experiencia, inmobiliaria del Oriente Antioqueño.</p>",
+  "shortDescription": null,
+  "video": null,
+  "tour360Url": null,
+  "enrichedData": {
+    "version": 2,
+    "proximity": {
+      "narrativeShort": "Sin coordenadas — no calculable"
+    },
+    "computedAt": "2026-12-01T22:00:54.960304+00:00",
+    "disclaimer": "Estimacion referencial calculada automaticamente desde 22,499 listings de mercado. NO constituye avaluo certificado. Para avaluos legales (escrituras, garantias, juicios) consultar profesional inscrito en RAA (Ley 1673/2013).",
+    "depreciation": {
+      "applicable": false,
+      "narrativeShort": "No aplica — es lote, no construccion"
+    },
+    "republishedIn": {
+      "count": 0,
+      "domains": [],
+      "matchType": null
+    },
+    "marketActivity": {
+      "saturationLabel": "sin_data"
+    },
+    "marketBenchmark": {
+      "level": "L4",
+      "method": "comparables_jerarquicos_v2",
+      "segment": {
+        "city": "El Retiro",
+        "family": "lote",
+        "areaBand": "1.5-3k m²",
+        "transaction": "venta",
+        "propertyType": "lote"
+      },
+      "confidence": "insufficient",
+      "comparablesCount": 0
+    },
+    "comparablesPublic": [],
+    "competitivePosition": {
+      "status": "SIN_BENCHMARK",
+      "confidence": "insufficient",
+      "narrativeLong": "Segmento muy especifico o con muestras dispersas. Mejor comparar con segmento adyacente o pricing manual con dueno.",
+      "narrativeShort": "Solo 0 comparables — sin confianza estadistica"
+    }
+  },
+  "lastSyncedAt": "2026-08-14T12:00:18.937Z",
+  "createdAt": "2026-04-30T21:04:02.155Z",
+  "updatedAt": "2026-12-01T22:00:55.227Z",
+  "publishedAt": "2026-12-01T22:00:55.255Z",
+  "locale": "es-CO",
+  "coverUrl": "https://hayexperiencia.com/media/propiedades/9295358/00.jpg",
+  "galleryUrls": [
+    "https://hayexperiencia.com/media/propiedades/9295358/00.jpg",
+    "https://hayexperiencia.com/media/propiedades/9295358/01.jpg",
+    "https://hayexperiencia.com/media/propiedades/9295358/02.jpg",
+    "https://hayexperiencia.com/media/propiedades/9295358/03.jpg",
+    "https://hayexperiencia.com/media/propiedades/9295358/04.jpg",
+    "https://hayexperiencia.com/media/propiedades/9295358/05.jpg",
+    "https://hayexperiencia.com/media/propiedades/9295358/06.jpg",
+    "https://hayexperiencia.com/media/propiedades/9295358/07.jpg",
+    "https://hayexperiencia.com/media/propiedades/9295358/08.jpg",
+    "https://hayexperiencia.com/media/propiedades/9295358/09.jpg",
+    "https://hayexperiencia.com/media/propiedades/9295358/10.jpg",
+    "https://hayexperiencia.com/media/propiedades/9295358/11.jpg",
+    "https://hayexperiencia.com/media/propiedades/9295358/12.jpg"
+  ],
+  "wasiUrl": null,
+  "address": {
+    "id": 57087,
+    "country": "Colombia",
+    "department": "Antioquia",
+    "city": "El Retiro",
+    "neighborhood": null,
+    "lat": null,
+    "lng": null
+  },
+  "specs": {
+    "id": 57075,
+    "areaConstruida": null,
+    "areaLote": 2500,
+    "rooms": 0,
+    "bathrooms": 0,
+    "parking": 0,
+    "floors": null,
+    "yearBuilt": null,
+    "estrato": null
+  },
+  "features": null,
+  "financial": {
+    "id": 57075,
+    "price": "800000000",
+    "currency": "COP",
+    "administracion": null,
+    "predial": null,
+    "valorMetroCuadrado": null
+  },
+  "cover": null,
+  "gallery": [],
+  "zone": null,
+  "project": null,
+  "seo": null,
+  "localizations": []
+}

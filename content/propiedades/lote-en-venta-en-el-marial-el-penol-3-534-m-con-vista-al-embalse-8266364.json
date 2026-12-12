@@ -1,0 +1,161 @@
+{
+  "id": 28975,
+  "documentId": "cqnuszj8642ewzwwkozee9rc",
+  "title": "Lote en venta en El Marial, El Peñol – 3.534 m² con vista al embalse",
+  "slug": "lote-en-venta-en-el-marial-el-penol-3-534-m-con-vista-al-embalse-8266364",
+  "wasiId": "8266364",
+  "type": "lote",
+  "transaction": "venta",
+  "status": "activo",
+  "description": "<p>Lote de 3.534 m² en venta en la vereda El Marial, El Peñol (Oriente Antioqueño), dentro de la parcelación cerrada Lacus. Terreno con explanación y vista al embalse, con redes subterráneas de acueducto y electricidad. Precio: $300.000.000.</p><p><strong>Características</strong></p><ul><li>Área del lote: 3.534 m²</li><li>En parcelación cerrada Lacus</li><li>Vista al embalse, con gran explanación y fácil acceso</li><li>Redes subterráneas de acueducto y electricidad</li><li>Zonas comunes: 3 lagos de pesca privados, fogatas comunitarias y sendero ecológico en el bosque</li><li>Acceso a la represa</li></ul><p><strong>Ubicación y cercanías</strong></p><p>A 1,8 km del casco urbano de El Peñol, a 9,2 km de la autopista Medellín–Bogotá, a 21,9 km del Aeropuerto José María Córdova (Rionegro). Con conexión directa hacia Medellín por la autopista.</p><p><strong>Precio frente al mercado</strong></p><p>Su precio se ubica por debajo de la mediana de lotes comparables en El Peñol, lo que representa una oportunidad de compra. Estimación referencial de mercado a junio de 2026, calculada con inmuebles comparables del Oriente Antioqueño; no constituye avalúo certificado (Ley 1673/2013).</p><p><strong>Agenda una visita</strong></p><p>Escríbenos por WhatsApp o solicita más información. Hay Experiencia, inmobiliaria del Oriente Antioqueño.</p>",
+  "shortDescription": null,
+  "video": null,
+  "tour360Url": null,
+  "enrichedData": {
+    "version": 2,
+    "proximity": {
+      "narrativeShort": "9.2km de autopista, 1.8km del casco urbano, 21.9km del aeropuerto JMC",
+      "distanceToMedellinKm": 39,
+      "distanceToAutopistaKm": 9.2,
+      "distanceToAirportJmcKm": 21.9,
+      "distanceToCascoUrbanoKm": 1.8
+    },
+    "computedAt": "2026-12-01T22:00:36.208490+00:00",
+    "disclaimer": "Estimacion referencial calculada automaticamente desde 22,499 listings de mercado. NO constituye avaluo certificado. Para avaluos legales (escrituras, garantias, juicios) consultar profesional inscrito en RAA (Ley 1673/2013).",
+    "depreciation": {
+      "applicable": false,
+      "narrativeShort": "No aplica — es lote, no construccion"
+    },
+    "republishedIn": {
+      "count": 0,
+      "domains": [],
+      "matchType": null
+    },
+    "marketActivity": {
+      "newInLast30Days": 7,
+      "saturationLabel": "escaso",
+      "medianListingAgeMonths": 0,
+      "competitorListingsActive": 7
+    },
+    "marketBenchmark": {
+      "level": "L3",
+      "codPct": 24.5,
+      "method": "comparables_jerarquicos_v2",
+      "p25PxM2": 67575,
+      "p75PxM2": 113148,
+      "segment": {
+        "city": "El Peñol",
+        "family": "lote",
+        "areaBand": "3-6k m²",
+        "transaction": "venta",
+        "propertyType": "lote"
+      },
+      "p25Price": 297500000,
+      "p75Price": 540950000,
+      "confidence": "insufficient",
+      "medianPxM2": 95161,
+      "medianPrice": 437000000,
+      "levelCriteria": "misma ciudad, solo familia",
+      "comparablesRaw": 13,
+      "comparablesCount": 12,
+      "medianRecencyMonths": 0
+    },
+    "comparablesPublic": [
+      {
+        "pxM2": 68595,
+        "zone": "el marial",
+        "price": 230000000,
+        "title": "Se venden lotes con acceso a la represa",
+        "areaM2": 3353,
+        "distanceKm": null
+      },
+      {
+        "pxM2": 112500,
+        "zone": "Chiquinquira",
+        "price": 450000000,
+        "title": "Se venden lotes en El Peñol",
+        "areaM2": 4000,
+        "distanceKm": null
+      },
+      {
+        "pxM2": 70000,
+        "zone": "el marial",
+        "price": 280000000,
+        "title": "Lote en el Peñol",
+        "areaM2": 4000,
+        "distanceKm": null
+      },
+      {
+        "pxM2": 100000,
+        "zone": "Parcelación Las Acacias",
+        "price": 424000000,
+        "title": "Venta lotes Parcelación Las Acacias",
+        "areaM2": 4240,
+        "distanceKm": null
+      },
+      {
+        "pxM2": 64444,
+        "zone": "Vereda Victorial",
+        "price": 290000000,
+        "title": "Venta lote vereda Victorial",
+        "areaM2": 4500,
+        "distanceKm": null
+      }
+    ],
+    "competitivePosition": {
+      "status": "SIN_BENCHMARK",
+      "confidence": "insufficient",
+      "narrativeLong": "Segmento muy especifico o con muestras dispersas. Mejor comparar con segmento adyacente o pricing manual con dueno.",
+      "narrativeShort": "COD alto o data antigua — sin confianza estadistica"
+    }
+  },
+  "lastSyncedAt": "2026-08-14T12:00:24.915Z",
+  "createdAt": "2026-04-30T21:04:03.186Z",
+  "updatedAt": "2026-12-01T22:00:36.562Z",
+  "publishedAt": "2026-12-01T22:00:36.598Z",
+  "locale": "es-CO",
+  "coverUrl": "https://hayexperiencia.com/media/propiedades/8266364/00.jpg",
+  "galleryUrls": [
+    "https://hayexperiencia.com/media/propiedades/8266364/00.jpg",
+    "https://hayexperiencia.com/media/propiedades/8266364/01.jpg",
+    "https://hayexperiencia.com/media/propiedades/8266364/02.jpg",
+    "https://hayexperiencia.com/media/propiedades/8266364/03.jpg",
+    "https://hayexperiencia.com/media/propiedades/8266364/04.jpg"
+  ],
+  "wasiUrl": null,
+  "address": {
+    "id": 57055,
+    "country": "Colombia",
+    "department": "Antioquia",
+    "city": "El Peñol",
+    "neighborhood": "El Marial",
+    "lat": 6.21,
+    "lng": -75.23
+  },
+  "specs": {
+    "id": 57043,
+    "areaConstruida": null,
+    "areaLote": 3534,
+    "rooms": 0,
+    "bathrooms": 0,
+    "parking": 0,
+    "floors": null,
+    "yearBuilt": null,
+    "estrato": null
+  },
+  "features": null,
+  "financial": {
+    "id": 57043,
+    "price": "300000000",
+    "currency": "COP",
+    "administracion": null,
+    "predial": null,
+    "valorMetroCuadrado": null
+  },
+  "cover": null,
+  "gallery": [],
+  "zone": null,
+  "project": null,
+  "seo": null,
+  "localizations": []
+}

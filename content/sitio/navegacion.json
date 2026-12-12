@@ -1,0 +1,110 @@
+{
+  "id": 3,
+  "documentId": "l4tydee85hwkb2cy9anb4m5b",
+  "primary": [
+    {
+      "url": "/propiedades",
+      "label": "Propiedades"
+    },
+    {
+      "url": "/proyectos",
+      "label": "Proyectos",
+      "children": [
+        {
+          "url": "/proyectos/aluna",
+          "label": "ALUNA Campestre"
+        },
+        {
+          "url": "/proyectos/el-faro",
+          "label": "El Faro"
+        },
+        {
+          "url": "/proyectos/aquaverde",
+          "label": "Aquaverde"
+        },
+        {
+          "url": "/proyectos/remanso",
+          "label": "Remanso de Oriente"
+        }
+      ]
+    },
+    {
+      "url": "/cotizador",
+      "label": "Cotizador"
+    },
+    {
+      "url": "/nosotros",
+      "label": "Nosotros"
+    },
+    {
+      "url": "/contacto",
+      "label": "Contacto"
+    }
+  ],
+  "footer": [
+    {
+      "items": [
+        {
+          "url": "/propiedades",
+          "label": "Propiedades"
+        },
+        {
+          "url": "/proyectos",
+          "label": "Proyectos"
+        },
+        {
+          "url": "/nosotros",
+          "label": "Nosotros"
+        },
+        {
+          "url": "/contacto",
+          "label": "Contacto"
+        }
+      ],
+      "title": "Navegación"
+    },
+    {
+      "items": [
+        {
+          "url": "#",
+          "label": "Marinilla, Antioquia"
+        },
+        {
+          "url": "tel:+573022343659",
+          "label": "302 234 3659"
+        },
+        {
+          "url": "https://wa.me/573022343659",
+          "label": "WhatsApp: 302 234 3659"
+        },
+        {
+          "url": "mailto:gerencia@hayexperiencia.com",
+          "label": "gerencia@hayexperiencia.com"
+        }
+      ],
+      "title": "Contacto"
+    },
+    {
+      "items": [
+        {
+          "url": "/",
+          "label": "hayexperiencia.com — Inmobiliaria"
+        },
+        {
+          "url": "https://capiolab.com",
+          "label": "capiolab.com — Tecnología y CRM"
+        },
+        {
+          "url": "#",
+          "label": "hayexperiencia.co — Corporativa (próximamente)"
+        }
+      ],
+      "title": "Grupo Hay Experiencia"
+    }
+  ],
+  "createdAt": "2026-04-30T02:56:15.068Z",
+  "updatedAt": "2026-05-01T20:24:15.216Z",
+  "publishedAt": "2026-05-01T20:24:15.224Z",
+  "locale": "es-CO",
+  "localizations": []
+}

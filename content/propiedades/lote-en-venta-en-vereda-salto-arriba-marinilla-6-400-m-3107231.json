@@ -1,0 +1,165 @@
+{
+  "id": 28935,
+  "documentId": "w4gd66qx9ikw4z7myn3mrfo8",
+  "title": "Lote en venta en Vereda Salto Arriba, Marinilla – 6.400 m²",
+  "slug": "lote-en-venta-en-vereda-salto-arriba-marinilla-6-400-m-3107231",
+  "wasiId": "3107231",
+  "type": "lote",
+  "transaction": "venta",
+  "status": "activo",
+  "description": "<p>Lote de 6.400 m² en venta en el sector La Peña, vereda Salto Arriba, Marinilla (Oriente Antioqueño). Terreno amplio para construir vivienda campestre, con vista panorámica hacia la Piedra del Peñol y cerca al Museo Internacional de Arte. Estrato 3. Precio: $260.000.000.</p><p><strong>Características</strong></p><ul><li>Área del lote: 6.400 m²</li><li>Estrato 3</li><li>Vista panorámica hacia la Piedra del Peñol</li><li>Cerca al Museo Internacional de Arte</li><li>Uso: construcción de vivienda campestre o inversión</li></ul><p><strong>Ubicación y cercanías</strong></p><p>A 8,1 km del casco urbano de Marinilla, a 8,1 km de la autopista Medellín–Bogotá, a 16,4 km del Aeropuerto José María Córdova (Rionegro). Con conexión directa hacia Medellín por la autopista.</p><p><strong>Precio frente al mercado</strong></p><p>Su precio se ubica por debajo de la mediana de lotes comparables en Marinilla, lo que representa una oportunidad de compra. Estimación referencial de mercado a junio de 2026, calculada con inmuebles comparables del Oriente Antioqueño; no constituye avalúo certificado (Ley 1673/2013).</p><p><strong>Agenda una visita</strong></p><p>Escríbenos por WhatsApp o solicita más información. Hay Experiencia, inmobiliaria del Oriente Antioqueño.</p>",
+  "shortDescription": null,
+  "video": null,
+  "tour360Url": null,
+  "enrichedData": {
+    "version": 2,
+    "proximity": {
+      "narrativeShort": "8.1km de autopista, 8.1km del casco urbano, 16.4km del aeropuerto JMC",
+      "distanceToMedellinKm": 32.2,
+      "distanceToAutopistaKm": 8.1,
+      "distanceToAirportJmcKm": 16.4,
+      "distanceToCascoUrbanoKm": 8.1
+    },
+    "computedAt": "2026-12-01T22:00:11.164058+00:00",
+    "disclaimer": "Estimacion referencial calculada automaticamente desde 22,499 listings de mercado. NO constituye avaluo certificado. Para avaluos legales (escrituras, garantias, juicios) consultar profesional inscrito en RAA (Ley 1673/2013).",
+    "depreciation": {
+      "applicable": false,
+      "narrativeShort": "No aplica — es lote, no construccion"
+    },
+    "republishedIn": {
+      "count": 0,
+      "domains": [],
+      "matchType": null
+    },
+    "marketActivity": {
+      "newInLast30Days": 12,
+      "saturationLabel": "moderado",
+      "medianListingAgeMonths": 0,
+      "competitorListingsActive": 12
+    },
+    "marketBenchmark": {
+      "level": "L2",
+      "codPct": 25.6,
+      "method": "comparables_jerarquicos_v2",
+      "p25PxM2": 66181,
+      "p75PxM2": 115593,
+      "segment": {
+        "city": "Marinilla",
+        "family": "lote",
+        "areaBand": "6-12k m²",
+        "transaction": "venta",
+        "propertyType": "lote"
+      },
+      "p25Price": 422500000,
+      "p75Price": 755000000,
+      "confidence": "low",
+      "medianPxM2": 88133,
+      "medianPrice": 575000000,
+      "levelCriteria": "misma ciudad + area ±50%",
+      "comparablesRaw": 16,
+      "comparablesCount": 14,
+      "medianRecencyMonths": 0
+    },
+    "comparablesPublic": [
+      {
+        "pxM2": 125000,
+        "zone": "Gaviria",
+        "price": 800000000,
+        "title": "Lote en bosques de gaviria",
+        "areaM2": 6400,
+        "distanceKm": null
+      },
+      {
+        "pxM2": 121875,
+        "zone": "Alto del Chocho",
+        "price": 780000000,
+        "title": "Gran oportunidad de lotes planos en venta",
+        "areaM2": 6400,
+        "distanceKm": null
+      },
+      {
+        "pxM2": 85937,
+        "zone": "Alto del Mercado",
+        "price": 550000000,
+        "title": "Gran oportunidad de lotes planos en venta",
+        "areaM2": 6400,
+        "distanceKm": null
+      },
+      {
+        "pxM2": 59337,
+        "zone": "El Rosario",
+        "price": 380000000,
+        "title": "Lote en el rosario",
+        "areaM2": 6404,
+        "distanceKm": null
+      },
+      {
+        "pxM2": 827067,
+        "zone": "Alto de San José",
+        "price": 5500000000,
+        "title": "Lote urbano en Alto de San José",
+        "areaM2": 6650,
+        "distanceKm": null
+      }
+    ],
+    "competitivePosition": {
+      "status": "BAJO",
+      "confidence": "low",
+      "pxM2Market": 88133,
+      "pxM2Property": 40625,
+      "narrativeLong": "Esta propiedad esta 53.9% por debajo de la mediana del segmento (lote 6-12k m² Marinilla, 14 comparables). Posicion: BAJO.",
+      "narrativeShort": "53.9% por debajo de mediana de Marinilla",
+      "diffVsMedianCop": -304051200,
+      "diffVsMedianPct": -53.9
+    }
+  },
+  "lastSyncedAt": "2026-08-14T12:00:31.328Z",
+  "createdAt": "2026-04-30T21:04:04.190Z",
+  "updatedAt": "2026-12-01T22:00:11.448Z",
+  "publishedAt": "2026-12-01T22:00:11.497Z",
+  "locale": "es-CO",
+  "coverUrl": "https://hayexperiencia.com/media/propiedades/3107231/00.jpg",
+  "galleryUrls": [
+    "https://hayexperiencia.com/media/propiedades/3107231/00.jpg",
+    "https://hayexperiencia.com/media/propiedades/3107231/01.jpg",
+    "https://hayexperiencia.com/media/propiedades/3107231/02.jpg",
+    "https://hayexperiencia.com/media/propiedades/3107231/03.jpg",
+    "https://hayexperiencia.com/media/propiedades/3107231/04.jpg"
+  ],
+  "wasiUrl": null,
+  "address": {
+    "id": 57015,
+    "country": "Colombia",
+    "department": "Antioquia",
+    "city": "Marinilla",
+    "neighborhood": "Vereda Salto Arriba",
+    "lat": 6.23,
+    "lng": -75.29
+  },
+  "specs": {
+    "id": 57003,
+    "areaConstruida": 6400,
+    "areaLote": 6400,
+    "rooms": 0,
+    "bathrooms": 0,
+    "parking": 0,
+    "floors": null,
+    "yearBuilt": null,
+    "estrato": 3
+  },
+  "features": null,
+  "financial": {
+    "id": 57003,
+    "price": "260000000",
+    "currency": "COP",
+    "administracion": null,
+    "predial": null,
+    "valorMetroCuadrado": null
+  },
+  "cover": null,
+  "gallery": [],
+  "zone": null,
+  "project": null,
+  "seo": null,
+  "localizations": []
+}

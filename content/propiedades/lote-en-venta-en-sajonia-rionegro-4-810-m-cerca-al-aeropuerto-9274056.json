@@ -1,0 +1,163 @@
+{
+  "id": 29003,
+  "documentId": "vv94dtm9s89ascu2hqs4bbn5",
+  "title": "Lote en venta en Sajonia, Rionegro – 4.810 m² cerca al aeropuerto",
+  "slug": "lote-en-venta-en-sajonia-rionegro-4-810-m-cerca-al-aeropuerto-9274056",
+  "wasiId": "9274056",
+  "type": "lote",
+  "transaction": "venta",
+  "status": "activo",
+  "description": "<p>Lote de 4.810 m² en venta en el sector Sajonia, Rionegro (Oriente Antioqueño), a pocos minutos del Aeropuerto José María Córdova. Lote habilitado y listo para construir, dentro de una parcelación privada de solo 9 lotes (4 ya construidos), con acceso por puerta eléctrica y derecho a acueducto. Precio: $2.300.000.000.</p><p><strong>Características</strong></p><ul><li>Área del lote: 4.810 m²</li><li>Parcelación privada de baja densidad (9 lotes, 4 ya construidos)</li><li>Lote habilitado y listo para construir</li><li>Acceso privado con puerta eléctrica</li><li>Derecho al acueducto</li><li>Impuestos y valorización al día (paz y salvo)</li></ul><p><strong>Ubicación y cercanías</strong></p><p>A 7,8 km del casco urbano de Rionegro, a 7,8 km de la autopista Medellín–Bogotá, a 2,5 km del Aeropuerto José María Córdova (Rionegro). Con conexión directa hacia Medellín por la autopista.</p><p><strong>Agenda una visita</strong></p><p>Escríbenos por WhatsApp o solicita más información. Hay Experiencia, inmobiliaria del Oriente Antioqueño.</p>",
+  "shortDescription": null,
+  "video": null,
+  "tour360Url": null,
+  "enrichedData": {
+    "version": 2,
+    "proximity": {
+      "narrativeShort": "7.8km de autopista, 7.8km del casco urbano, 2.5km del aeropuerto JMC",
+      "distanceToMedellinKm": 17.1,
+      "distanceToAutopistaKm": 7.8,
+      "distanceToAirportJmcKm": 2.5,
+      "distanceToCascoUrbanoKm": 7.8
+    },
+    "computedAt": "2026-12-01T22:00:53.086967+00:00",
+    "disclaimer": "Estimacion referencial calculada automaticamente desde 22,499 listings de mercado. NO constituye avaluo certificado. Para avaluos legales (escrituras, garantias, juicios) consultar profesional inscrito en RAA (Ley 1673/2013).",
+    "depreciation": {
+      "applicable": false,
+      "narrativeShort": "No aplica — es lote, no construccion"
+    },
+    "republishedIn": {
+      "count": 0,
+      "domains": [],
+      "matchType": null
+    },
+    "marketActivity": {
+      "newInLast30Days": 7,
+      "saturationLabel": "escaso",
+      "medianListingAgeMonths": 0,
+      "competitorListingsActive": 7
+    },
+    "marketBenchmark": {
+      "level": "L3",
+      "codPct": 187.3,
+      "method": "comparables_jerarquicos_v2",
+      "p25PxM2": 206896,
+      "p75PxM2": 1963350,
+      "segment": {
+        "city": "Rionegro",
+        "family": "lote",
+        "areaBand": "3-6k m²",
+        "transaction": "venta",
+        "propertyType": "lote"
+      },
+      "p25Price": 400000000,
+      "p75Price": 1500000000,
+      "confidence": "insufficient",
+      "medianPxM2": 549144,
+      "medianPrice": 800000000,
+      "levelCriteria": "misma ciudad, solo familia",
+      "comparablesRaw": 25,
+      "comparablesCount": 25,
+      "medianRecencyMonths": 0
+    },
+    "comparablesPublic": [
+      {
+        "pxM2": 330000,
+        "zone": "Rionegro",
+        "price": 1650000000,
+        "title": "Lote en Rionegro — RIONEGRO",
+        "areaM2": 5000,
+        "distanceKm": null
+      },
+      {
+        "pxM2": 240000,
+        "zone": "Rionegro",
+        "price": 1200000000,
+        "title": "Lote en Rionegro — RIONEGRO",
+        "areaM2": 5000,
+        "distanceKm": null
+      },
+      {
+        "pxM2": 608695,
+        "zone": "San antonio",
+        "price": 2800000000,
+        "title": "Lote en Rionegro — SAN ANTONIO DE PEREIRA",
+        "areaM2": 4600,
+        "distanceKm": null
+      },
+      {
+        "pxM2": 295311,
+        "zone": "Rionegro",
+        "price": 1600000000,
+        "title": "Lote en Rionegro — RIONEGRO",
+        "areaM2": 5418,
+        "distanceKm": null
+      },
+      {
+        "pxM2": 222500,
+        "zone": "Ojo de agua",
+        "price": 890000000,
+        "title": "Lote en Rionegro — Ojo De Agua",
+        "areaM2": 4000,
+        "distanceKm": null
+      }
+    ],
+    "competitivePosition": {
+      "status": "SIN_BENCHMARK",
+      "confidence": "insufficient",
+      "narrativeLong": "Segmento muy especifico o con muestras dispersas. Mejor comparar con segmento adyacente o pricing manual con dueno.",
+      "narrativeShort": "COD alto o data antigua — sin confianza estadistica"
+    }
+  },
+  "lastSyncedAt": "2026-08-14T12:00:20.097Z",
+  "createdAt": "2026-04-30T21:04:02.322Z",
+  "updatedAt": "2026-12-01T22:00:53.208Z",
+  "publishedAt": "2026-12-01T22:00:53.231Z",
+  "locale": "es-CO",
+  "coverUrl": "https://hayexperiencia.com/media/propiedades/9274056/00.jpg",
+  "galleryUrls": [
+    "https://hayexperiencia.com/media/propiedades/9274056/00.jpg",
+    "https://hayexperiencia.com/media/propiedades/9274056/01.jpg",
+    "https://hayexperiencia.com/media/propiedades/9274056/02.jpg",
+    "https://hayexperiencia.com/media/propiedades/9274056/03.jpg",
+    "https://hayexperiencia.com/media/propiedades/9274056/04.jpg",
+    "https://hayexperiencia.com/media/propiedades/9274056/05.jpg",
+    "https://hayexperiencia.com/media/propiedades/9274056/06.jpg"
+  ],
+  "wasiUrl": null,
+  "address": {
+    "id": 57083,
+    "country": "Colombia",
+    "department": "Antioquia",
+    "city": "Rionegro",
+    "neighborhood": "Sajonia",
+    "lat": 6.18,
+    "lng": -75.44
+  },
+  "specs": {
+    "id": 57071,
+    "areaConstruida": null,
+    "areaLote": 4810,
+    "rooms": 0,
+    "bathrooms": 0,
+    "parking": 0,
+    "floors": null,
+    "yearBuilt": null,
+    "estrato": null
+  },
+  "features": null,
+  "financial": {
+    "id": 57071,
+    "price": "2300000000",
+    "currency": "COP",
+    "administracion": null,
+    "predial": null,
+    "valorMetroCuadrado": null
+  },
+  "cover": null,
+  "gallery": [],
+  "zone": null,
+  "project": null,
+  "seo": null,
+  "localizations": []
+}

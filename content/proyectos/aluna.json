@@ -1,0 +1,104 @@
+{
+  "id": 2,
+  "documentId": "cqa4x6quh9kraeomllgdzqgu",
+  "name": "ALUNA Campestre",
+  "slug": "aluna",
+  "tagline": "Tu espacio para crear la casa de tus suenos, rodeado de naturaleza y tranquilidad",
+  "status": "preventa",
+  "partner": "Arka11 (Ludwig Zuluaga)",
+  "description": "**ALUNA Campestre** es un desarrollo exclusivo en Marinilla, Oriente Antioqueno, disenado para quienes buscan construir la casa de sus suenos en un entorno natural, seguro y con toda la infraestructura. Desarrollado en alianza con Arka11, el proyecto ofrece **9 lotes desde 2.500 m²** en una unidad cerrada con vias pavimentadas y redes subterraneas.\n\nEl nombre ALUNA proviene de la conexion con la tierra y el proposito de crear un espacio donde cuerpo, mente y espiritu encuentren equilibrio. A solo **45 minutos de Medellin**, es la combinacion perfecta entre tranquilidad campestre y cercanias urbanas.\n\n**El equipo detras de ALUNA**\n\nHay Experiencia es un holding inmobiliario del Oriente Antioqueno, con experiencia en estructuracion de proyectos, comercializacion y administracion de propiedades. ALUNA es nuestro proyecto insignia.\n\nArka11, liderado por Ludwig Zuluaga, es el socio desarrollador. Con amplia trayectoria en proyectos inmobiliarios en el Oriente Antioqueno, aporta la experiencia tecnica y constructiva.",
+  "video": "https://www.youtube.com/embed/8IQI6uGWI2c",
+  "totalUnits": 39,
+  "availableUnits": 9,
+  "priceFrom": "411000000",
+  "areaFrom": 2500,
+  "currency": "COP",
+  "amenities": [
+    "Lotes desde 2.500 m2",
+    "Unidad cerrada",
+    "Vias pavimentadas",
+    "Redes subterraneas (acueducto, gas, alcantarillado, energia)",
+    "Cerca de vias a El Carmen de Viboral y Rionegro",
+    "45-50 minutos de Medellin"
+  ],
+  "createdAt": "2026-04-30T02:54:51.354Z",
+  "updatedAt": "2026-04-30T02:54:51.354Z",
+  "publishedAt": "2026-04-30T02:54:51.404Z",
+  "locale": "es-CO",
+  "logo": null,
+  "cover": null,
+  "gallery": [],
+  "address": {
+    "id": 3,
+    "country": "Colombia",
+    "department": "Antioquia",
+    "city": "Marinilla",
+    "neighborhood": null,
+    "street": null,
+    "lat": 6.15,
+    "lng": -75.33
+  },
+  "unitTypes": [],
+  "timeline": [
+    {
+      "id": 5,
+      "phase": "lanzamiento",
+      "date": null,
+      "description": null,
+      "completed": true
+    },
+    {
+      "id": 6,
+      "phase": "preventa",
+      "date": null,
+      "description": null,
+      "completed": true
+    },
+    {
+      "id": 7,
+      "phase": "construccion",
+      "date": null,
+      "description": "95% terminada (Abr 2026)",
+      "completed": true
+    },
+    {
+      "id": 8,
+      "phase": "entrega",
+      "date": null,
+      "description": "En escrituracion. Plan de pagos hasta junio 2027.",
+      "completed": false
+    }
+  ],
+  "documents": [],
+  "zone": {
+    "id": 10,
+    "documentId": "rau3fdcrjf702bnhckinqysg",
+    "name": "Marinilla",
+    "slug": "marinilla",
+    "type": "municipio",
+    "description": null,
+    "summary": "Capital municipal del Oriente Antioqueno, sede principal de Hay Experiencia. Ciudad con identidad cultural fuerte y crecimiento inmobiliario sostenido.",
+    "highlights": [
+      "Sede HE",
+      "Centro historico",
+      "Sendero del Rio"
+    ],
+    "createdAt": "2026-04-30T02:39:22.917Z",
+    "updatedAt": "2026-04-30T02:49:40.379Z",
+    "publishedAt": "2026-04-30T02:49:40.460Z",
+    "locale": "es-CO"
+  },
+  "properties": [],
+  "testimonials": [],
+  "marketReports": [],
+  "seo": {
+    "id": 3,
+    "metaTitle": "ALUNA Campestre — Lotes en Marinilla",
+    "metaDescription": "Lotes campestres desde 2.500 m2 en Marinilla, Oriente Antioqueno. Proyecto Hay Experiencia + Arka11. Unidad cerrada, vias pavimentadas, entorno natural.",
+    "canonicalUrl": null,
+    "keywords": null,
+    "schemaType": "RealEstateListing",
+    "noindex": false
+  },
+  "localizations": []
+}

@@ -1,0 +1,173 @@
+{
+  "id": 28941,
+  "documentId": "ratywurgqrqvfxnkqxq4yvjb",
+  "title": "🏡 Finca | Marinilla | 60m² construidos | 3857m² terreno total 🌳⭐",
+  "slug": "finca-marinilla-60m-construidos-3857m-terreno-total-6572734",
+  "wasiId": "6572734",
+  "type": "finca",
+  "transaction": "venta",
+  "status": "retirado",
+  "description": "<p>🏡 <strong>Finca Campo Alegre en Marinilla</strong> 🌳</p>\n\n<p>Descubre esta hermosa finca ubicada en Campo Alegre, Marinilla, a tan solo 5 minutos de la autopista Medell&iacute;n - Bogot&aacute;. Con una distribuci&oacute;n y dise&ntilde;o pensados para la comodidad y tranquilidad, esta propiedad ofrece un espacio &uacute;nico para disfrutar de la vida en el campo.</p>\n\n<p><strong>Caracter&iacute;sticas Destacadas:</strong></p>\n\n<ul>\n <li>🛌 <strong>Habitaciones:</strong> 2 habitaciones amplias con closet.</li>\n <li>🚿 <strong>Ba&ntilde;os:</strong> 1 ba&ntilde;o principal y 1 ba&ntilde;o auxiliar.</li>\n <li>🍽️ <strong>Cocina Integral:</strong> Con hermosa vista al campo.</li>\n <li>🛋️ <strong>Sala Comedor:</strong> Amplios espacios para el disfrute familiar.</li>\n <li>📚 <strong>Estudio:</strong> Un espacio ideal para trabajar o estudiar desde casa.</li>\n <li>🌾 <strong>&Aacute;rea Verde:</strong> Con sembrado de ma&iacute;z y arboles frutales.</li>\n <li>🌳 <strong>Zonas Verdes:</strong> Espacios para disfrutar de la naturaleza.</li>\n</ul>\n\n<p>Esta finca ofrece un entorno tranquilo y natural, ideal para quienes buscan escapar del bullicio de la ciudad. &iexcl;Aprovecha esta oportunidad &uacute;nica! Cont&aacute;ctanos para m&aacute;s detalles y para agendar tu visita. 🏡✨</p>\n",
+  "shortDescription": null,
+  "video": null,
+  "tour360Url": null,
+  "enrichedData": {
+    "version": 2,
+    "proximity": {
+      "narrativeShort": "1.6km de autopista, 1.6km del casco urbano, 9.2km del aeropuerto JMC",
+      "distanceToMedellinKm": 28.2,
+      "distanceToAutopistaKm": 1.6,
+      "distanceToAirportJmcKm": 9.2,
+      "distanceToCascoUrbanoKm": 1.6
+    },
+    "computedAt": "2026-12-01T22:00:15.289727+00:00",
+    "disclaimer": "Estimacion referencial calculada automaticamente desde 22,499 listings de mercado. NO constituye avaluo certificado. Para avaluos legales (escrituras, garantias, juicios) consultar profesional inscrito en RAA (Ley 1673/2013).",
+    "depreciation": {
+      "yearBuilt": null,
+      "confidence": "insufficient",
+      "narrativeLong": "Wasi no tiene building_date para esta propiedad. Verificar con dueno antes de mostrar al cliente.",
+      "narrativeShort": "Sin dato de ano de construccion"
+    },
+    "republishedIn": {
+      "count": 0,
+      "domains": [],
+      "matchType": null
+    },
+    "marketActivity": {
+      "newInLast30Days": 27,
+      "saturationLabel": "moderado",
+      "medianListingAgeMonths": 0,
+      "competitorListingsActive": 28
+    },
+    "marketBenchmark": {
+      "level": "L2",
+      "codPct": 29.4,
+      "method": "comparables_jerarquicos_v2",
+      "p25PxM2": 181379,
+      "p75PxM2": 294696,
+      "segment": {
+        "city": "Marinilla",
+        "family": "campestre",
+        "areaBand": "3-6k m²",
+        "transaction": "venta",
+        "propertyType": "finca"
+      },
+      "p25Price": 647500000,
+      "p75Price": 995000000,
+      "confidence": "low",
+      "medianPxM2": 213922,
+      "medianPrice": 850000000,
+      "levelCriteria": "misma ciudad + area ±50%",
+      "comparablesRaw": 25,
+      "comparablesCount": 22,
+      "medianRecencyMonths": 0
+    },
+    "comparablesPublic": [
+      {
+        "pxM2": 830090,
+        "zone": "Cimarronas",
+        "price": 3200000000,
+        "title": "Finca urbana en Cimarronas",
+        "areaM2": 3855,
+        "distanceKm": null
+      },
+      {
+        "pxM2": 132500,
+        "zone": "Vereda La Primavera ",
+        "price": 530000000,
+        "title": "Venta finca vereda la primavera",
+        "areaM2": 4000,
+        "distanceKm": null
+      },
+      {
+        "pxM2": 156716,
+        "zone": "El Rosario",
+        "price": 630000000,
+        "title": "Finca en venta en El Rosario",
+        "areaM2": 4020,
+        "distanceKm": null
+      },
+      {
+        "pxM2": 371011,
+        "zone": "La Esmeralda",
+        "price": 1500000000,
+        "title": "Se arrienda hermosa finca en la vereda la esmeralda",
+        "areaM2": 4043,
+        "distanceKm": null
+      },
+      {
+        "pxM2": 207317,
+        "zone": "LA MILAGROSA",
+        "price": 850000000,
+        "title": "Finca en la milagrosa",
+        "areaM2": 4100,
+        "distanceKm": null
+      }
+    ],
+    "competitivePosition": {
+      "status": "BAJO",
+      "confidence": "low",
+      "pxM2Market": 213922,
+      "pxM2Property": 140005,
+      "narrativeLong": "Esta propiedad esta 34.6% por debajo de la mediana del segmento (finca 3-6k m² Marinilla, 22 comparables). Posicion: BAJO.",
+      "narrativeShort": "34.6% por debajo de mediana de Marinilla",
+      "diffVsMedianCop": -285097154,
+      "diffVsMedianPct": -34.6
+    }
+  },
+  "lastSyncedAt": "2026-06-26T18:00:33.778Z",
+  "createdAt": "2026-04-30T21:04:04.067Z",
+  "updatedAt": "2026-12-01T22:00:15.610Z",
+  "publishedAt": "2026-12-01T22:00:15.719Z",
+  "locale": "es-CO",
+  "coverUrl": "https://hayexperiencia.com/media/propiedades/6572734/00.jpg",
+  "galleryUrls": [
+    "https://hayexperiencia.com/media/propiedades/6572734/00.jpg",
+    "https://hayexperiencia.com/media/propiedades/6572734/01.jpg",
+    "https://hayexperiencia.com/media/propiedades/6572734/02.jpg",
+    "https://hayexperiencia.com/media/propiedades/6572734/03.jpg",
+    "https://hayexperiencia.com/media/propiedades/6572734/04.jpg",
+    "https://hayexperiencia.com/media/propiedades/6572734/05.jpg",
+    "https://hayexperiencia.com/media/propiedades/6572734/06.jpg",
+    "https://hayexperiencia.com/media/propiedades/6572734/07.jpg",
+    "https://hayexperiencia.com/media/propiedades/6572734/08.jpg",
+    "https://hayexperiencia.com/media/propiedades/6572734/09.jpg",
+    "https://hayexperiencia.com/media/propiedades/6572734/10.jpg"
+  ],
+  "wasiUrl": null,
+  "address": {
+    "id": 57021,
+    "country": "Colombia",
+    "department": "Antioquia",
+    "city": "Marinilla",
+    "neighborhood": "Vereda Campo Alegre",
+    "lat": 6.16,
+    "lng": -75.34
+  },
+  "specs": {
+    "id": 57009,
+    "areaConstruida": 60,
+    "areaLote": 3857,
+    "rooms": 2,
+    "bathrooms": 2,
+    "parking": 4,
+    "floors": null,
+    "yearBuilt": null,
+    "estrato": null
+  },
+  "features": null,
+  "financial": {
+    "id": 57009,
+    "price": "540000000",
+    "currency": "COP",
+    "administracion": null,
+    "predial": null,
+    "valorMetroCuadrado": null
+  },
+  "cover": null,
+  "gallery": [],
+  "zone": null,
+  "project": null,
+  "seo": null,
+  "localizations": []
+}

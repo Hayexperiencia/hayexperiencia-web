@@ -1,0 +1,187 @@
+{
+  "id": 29026,
+  "documentId": "a1sd347ovnn5qij9lmqouorw",
+  "title": "Finca en venta en La Laja, Rionegro – 4.150 m², 3 hab",
+  "slug": "finca-en-venta-en-la-laja-rionegro-4-150-m-3-hab-9980932",
+  "wasiId": "9980932",
+  "type": "finca",
+  "transaction": "venta",
+  "status": "activo",
+  "description": "<p>Finca en venta en la vereda La Laja, Rionegro (Oriente Antioqueño), con lote de 4.150 m² y casa de 100 m² construidos. Tiene 3 habitaciones, 2 baños, baño auxiliar, 2 garajes, gas domiciliario y amplias zonas verdes con árboles frutales. Estrato 2. Precio: $650.000.000.</p><p><strong>Características</strong></p><ul><li>Terreno: lote 4.150 m² · 100 m² construidos</li><li>3 habitaciones · 2 baños</li><li>2 garajes</li><li>Estrato 2</li><li>Baño auxiliar</li><li>Gas domiciliario</li><li>Árboles frutales</li><li>Amplia zona verde</li></ul><p><strong>Ubicación y cercanías</strong></p><p>A 3,3 km del casco urbano de Rionegro, a 3,3 km de la autopista Medellín–Bogotá, a 4,0 km del Aeropuerto José María Córdova (Rionegro). Con conexión directa hacia Medellín por la autopista.</p><p><strong>Agenda una visita</strong></p><p>Escríbenos por WhatsApp o solicita más información. Hay Experiencia, inmobiliaria del Oriente Antioqueño.</p>",
+  "shortDescription": null,
+  "video": null,
+  "tour360Url": null,
+  "enrichedData": {
+    "version": 2,
+    "proximity": {
+      "narrativeShort": "3.3km de autopista, 3.3km del casco urbano, 4.0km del aeropuerto JMC",
+      "distanceToMedellinKm": 22.3,
+      "distanceToAutopistaKm": 3.3,
+      "distanceToAirportJmcKm": 4,
+      "distanceToCascoUrbanoKm": 3.3
+    },
+    "computedAt": "2026-12-01T22:01:06.077927+00:00",
+    "disclaimer": "Estimacion referencial calculada automaticamente desde 22,499 listings de mercado. NO constituye avaluo certificado. Para avaluos legales (escrituras, garantias, juicios) consultar profesional inscrito en RAA (Ley 1673/2013).",
+    "depreciation": {
+      "yearBuilt": null,
+      "confidence": "insufficient",
+      "narrativeLong": "Wasi no tiene building_date para esta propiedad. Verificar con dueno antes de mostrar al cliente.",
+      "narrativeShort": "Sin dato de ano de construccion"
+    },
+    "republishedIn": {
+      "count": 0,
+      "domains": [],
+      "matchType": null
+    },
+    "marketActivity": {
+      "newInLast30Days": 4,
+      "saturationLabel": "escaso",
+      "medianListingAgeMonths": 0,
+      "competitorListingsActive": 5
+    },
+    "marketBenchmark": {
+      "level": "L2",
+      "codPct": 72.9,
+      "method": "comparables_jerarquicos_v2",
+      "p25PxM2": 181250,
+      "p75PxM2": 508192,
+      "segment": {
+        "city": "Rionegro",
+        "family": "campestre",
+        "areaBand": "3-6k m²",
+        "transaction": "venta",
+        "propertyType": "finca"
+      },
+      "p25Price": 740000000,
+      "p75Price": 2050000000,
+      "confidence": "low",
+      "medianPxM2": 300000,
+      "medianPrice": 930000000,
+      "levelCriteria": "misma ciudad + area ±50%",
+      "comparablesRaw": 8,
+      "comparablesCount": 7,
+      "medianRecencyMonths": 0
+    },
+    "comparablesPublic": [
+      {
+        "pxM2": 956106,
+        "zone": null,
+        "price": 4400000000,
+        "title": "Finca hotel en venta",
+        "areaM2": 4602,
+        "distanceKm": null
+      },
+      {
+        "pxM2": 1803563,
+        "zone": "VEREDA LA PLAYA",
+        "price": 8300000000,
+        "title": "FINCA HOTEL EN VENTA VEREDA LA PLAYA",
+        "areaM2": 4602,
+        "distanceKm": null
+      },
+      {
+        "pxM2": 226500,
+        "zone": "VEREDA LA PLAYA",
+        "price": 800000000,
+        "title": "FINCA EN VENTA LA PLAYA RIONEGRO",
+        "areaM2": 3532,
+        "distanceKm": null
+      },
+      {
+        "pxM2": 690069,
+        "zone": "Rionegro",
+        "price": 2300000000,
+        "title": "Finca en Rionegro — RIONEGRO",
+        "areaM2": 3333,
+        "distanceKm": null
+      },
+      {
+        "pxM2": 136000,
+        "zone": "Rionegro",
+        "price": 680000000,
+        "title": "Finca en Rionegro — RIONEGRO",
+        "areaM2": 5000,
+        "distanceKm": null
+      }
+    ],
+    "competitivePosition": {
+      "status": "BAJO",
+      "confidence": "low",
+      "pxM2Market": 300000,
+      "pxM2Property": 156626,
+      "narrativeLong": "Esta propiedad esta 47.8% por debajo de la mediana del segmento (finca 3-6k m² Rionegro, 7 comparables). Posicion: BAJO.",
+      "narrativeShort": "47.8% por debajo de mediana de Rionegro",
+      "diffVsMedianCop": -595000000,
+      "diffVsMedianPct": -47.8
+    }
+  },
+  "lastSyncedAt": "2026-08-14T12:00:16.208Z",
+  "createdAt": "2026-05-11T18:00:03.511Z",
+  "updatedAt": "2026-12-01T22:01:06.373Z",
+  "publishedAt": "2026-12-01T22:01:06.394Z",
+  "locale": "es-CO",
+  "coverUrl": "https://hayexperiencia.com/media/propiedades/9980932/00.jpg",
+  "galleryUrls": [
+    "https://hayexperiencia.com/media/propiedades/9980932/00.jpg",
+    "https://hayexperiencia.com/media/propiedades/9980932/01.jpg",
+    "https://hayexperiencia.com/media/propiedades/9980932/02.jpg",
+    "https://hayexperiencia.com/media/propiedades/9980932/03.jpg",
+    "https://hayexperiencia.com/media/propiedades/9980932/04.jpg",
+    "https://hayexperiencia.com/media/propiedades/9980932/05.jpg",
+    "https://hayexperiencia.com/media/propiedades/9980932/06.jpg",
+    "https://hayexperiencia.com/media/propiedades/9980932/07.jpg",
+    "https://hayexperiencia.com/media/propiedades/9980932/08.jpg",
+    "https://hayexperiencia.com/media/propiedades/9980932/09.jpg",
+    "https://hayexperiencia.com/media/propiedades/9980932/10.jpg",
+    "https://hayexperiencia.com/media/propiedades/9980932/11.jpg",
+    "https://hayexperiencia.com/media/propiedades/9980932/12.jpg",
+    "https://hayexperiencia.com/media/propiedades/9980932/13.jpg",
+    "https://hayexperiencia.com/media/propiedades/9980932/14.jpg",
+    "https://hayexperiencia.com/media/propiedades/9980932/15.jpg",
+    "https://hayexperiencia.com/media/propiedades/9980932/16.jpg",
+    "https://hayexperiencia.com/media/propiedades/9980932/17.jpg",
+    "https://hayexperiencia.com/media/propiedades/9980932/18.jpg",
+    "https://hayexperiencia.com/media/propiedades/9980932/19.jpg",
+    "https://hayexperiencia.com/media/propiedades/9980932/20.jpg",
+    "https://hayexperiencia.com/media/propiedades/9980932/21.jpg",
+    "https://hayexperiencia.com/media/propiedades/9980932/22.jpg",
+    "https://hayexperiencia.com/media/propiedades/9980932/23.jpg",
+    "https://hayexperiencia.com/media/propiedades/9980932/24.jpg"
+  ],
+  "wasiUrl": null,
+  "address": {
+    "id": 57106,
+    "country": "Colombia",
+    "department": "Antioquia",
+    "city": "Rionegro",
+    "neighborhood": "La Laja",
+    "lat": 6.18,
+    "lng": -75.39
+  },
+  "specs": {
+    "id": 57094,
+    "areaConstruida": 100,
+    "areaLote": 4150,
+    "rooms": 3,
+    "bathrooms": 2,
+    "parking": 2,
+    "floors": null,
+    "yearBuilt": null,
+    "estrato": 2
+  },
+  "features": null,
+  "financial": {
+    "id": 57094,
+    "price": "650000000",
+    "currency": "COP",
+    "administracion": null,
+    "predial": null,
+    "valorMetroCuadrado": null
+  },
+  "cover": null,
+  "gallery": [],
+  "zone": null,
+  "project": null,
+  "seo": null,
+  "localizations": []
+}

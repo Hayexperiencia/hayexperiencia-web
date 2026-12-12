@@ -1,0 +1,113 @@
+{
+  "id": 28985,
+  "documentId": "tn97zgcv0hidf4bpfuci0n4n",
+  "title": "🏡✨Lote en Senderos de Fizebad | ¡Tu Lugar Ideal para Vivir! 🏡✨",
+  "slug": "lote-en-senderos-de-fizebad-tu-lugar-ideal-para-vivir-8511574",
+  "wasiId": "8511574",
+  "type": "lote",
+  "transaction": "venta",
+  "status": "retirado",
+  "description": "<p><strong>&iexcl;Lote en Senderos de Fizebad - Una Oportunidad &Uacute;nica! 🏡🌳</strong></p>\n\n<p>Vendo lote en la exclusiva unidad cerrada <strong>Senderos de Fizebad</strong> en El Retiro, Antioquia, con una ubicaci&oacute;n perfecta, cerca de Medell&iacute;n. Con <strong>2,160 m&sup2;</strong> y una excelente licencia de construcci&oacute;n (Mayo 2022), este terreno es ideal para quienes buscan construir su hogar en un entorno tranquilo, seguro y rodeado de naturaleza.</p>\n\n<p><strong>Precio de Venta:</strong> 1.420&#39;000.000<br />\n<strong>Cuota de Administraci&oacute;n:</strong> 1&#39;500.000</p>\n\n<p><strong>Caracter&iacute;sticas del Lote y la Unidad Cerrada:</strong></p>\n\n<ul>\n <li>🏗️ <strong>&Aacute;rea Construible</strong>: Se puede construir el 30% del lote.</li>\n <li>🚔 <strong>Seguridad 24/7</strong>: Vigilancia armada y c&aacute;maras por todo el conjunto.</li>\n <li>🛋️ <strong>Zona Social</strong>: Sal&oacute;n social y caseta de empleados.</li>\n <li>🌳 <strong>&Aacute;reas Comunes</strong>: Petard y zona verde para disfrutar.</li>\n <li>🚶&zwj;♂️ <strong>Andenes</strong>: Andenes en ambos lados del lote.</li>\n <li>💨 <strong>Gas</strong>: Tanque de gas central, esperando conexi&oacute;n.</li>\n <li>🌊 <strong>Servicios P&uacute;blicos</strong>: Agua de EPM.</li>\n <li>👥 <strong>Vecinos</strong>: Muy buenos vecinos, ambiente tranquilo y respetuoso.</li>\n</ul>\n\n<p>&iexcl;Una oportunidad ideal para vivir en un lugar seguro, con todas las comodidades y a tan solo minutos de Medell&iacute;n! 🌟 No dudes en contactarme para m&aacute;s informaci&oacute;n y hacer de este lote tu nuevo hogar.</p>\n",
+  "shortDescription": null,
+  "video": null,
+  "tour360Url": null,
+  "enrichedData": {
+    "version": 2,
+    "proximity": {
+      "narrativeShort": "17.7km de autopista, 3.6km del casco urbano, 13.6km del aeropuerto JMC",
+      "distanceToMedellinKm": 18.4,
+      "distanceToAutopistaKm": 17.7,
+      "distanceToAirportJmcKm": 13.6,
+      "distanceToCascoUrbanoKm": 3.6
+    },
+    "computedAt": "2026-12-01T22:00:42.476142+00:00",
+    "disclaimer": "Estimacion referencial calculada automaticamente desde 22,499 listings de mercado. NO constituye avaluo certificado. Para avaluos legales (escrituras, garantias, juicios) consultar profesional inscrito en RAA (Ley 1673/2013).",
+    "depreciation": {
+      "applicable": false,
+      "narrativeShort": "No aplica — es lote, no construccion"
+    },
+    "republishedIn": {
+      "count": 0,
+      "domains": [],
+      "matchType": null
+    },
+    "marketActivity": {
+      "saturationLabel": "sin_data"
+    },
+    "marketBenchmark": {
+      "level": "L4",
+      "method": "comparables_jerarquicos_v2",
+      "segment": {
+        "city": "El Retiro",
+        "family": "lote",
+        "areaBand": "1.5-3k m²",
+        "transaction": "venta",
+        "propertyType": "lote"
+      },
+      "confidence": "insufficient",
+      "comparablesCount": 0
+    },
+    "comparablesPublic": [],
+    "competitivePosition": {
+      "status": "SIN_BENCHMARK",
+      "confidence": "insufficient",
+      "narrativeLong": "Segmento muy especifico o con muestras dispersas. Mejor comparar con segmento adyacente o pricing manual con dueno.",
+      "narrativeShort": "Solo 0 comparables — sin confianza estadistica"
+    }
+  },
+  "lastSyncedAt": "2026-05-04T12:00:11.158Z",
+  "createdAt": "2026-04-30T21:04:02.884Z",
+  "updatedAt": "2026-12-01T22:00:42.636Z",
+  "publishedAt": "2026-12-01T22:00:42.663Z",
+  "locale": "es-CO",
+  "coverUrl": "https://hayexperiencia.com/media/propiedades/8511574/00.jpg",
+  "galleryUrls": [
+    "https://hayexperiencia.com/media/propiedades/8511574/00.jpg",
+    "https://hayexperiencia.com/media/propiedades/8511574/01.jpg",
+    "https://hayexperiencia.com/media/propiedades/8511574/02.jpg",
+    "https://hayexperiencia.com/media/propiedades/8511574/03.jpg",
+    "https://hayexperiencia.com/media/propiedades/8511574/04.jpg",
+    "https://hayexperiencia.com/media/propiedades/8511574/05.jpg",
+    "https://hayexperiencia.com/media/propiedades/8511574/06.jpg",
+    "https://hayexperiencia.com/media/propiedades/8511574/07.jpg",
+    "https://hayexperiencia.com/media/propiedades/8511574/08.jpg",
+    "https://hayexperiencia.com/media/propiedades/8511574/09.jpg",
+    "https://hayexperiencia.com/media/propiedades/8511574/10.jpg"
+  ],
+  "wasiUrl": null,
+  "address": {
+    "id": 57065,
+    "country": "Colombia",
+    "department": "Antioquia",
+    "city": "El Retiro",
+    "neighborhood": "Vereda Los Salados",
+    "lat": 6.09,
+    "lng": -75.52
+  },
+  "specs": {
+    "id": 57053,
+    "areaConstruida": 2160,
+    "areaLote": 2160,
+    "rooms": 0,
+    "bathrooms": 0,
+    "parking": 0,
+    "floors": null,
+    "yearBuilt": null,
+    "estrato": 5
+  },
+  "features": null,
+  "financial": {
+    "id": 57053,
+    "price": "1420000000",
+    "currency": "COP",
+    "administracion": null,
+    "predial": null,
+    "valorMetroCuadrado": null
+  },
+  "cover": null,
+  "gallery": [],
+  "zone": null,
+  "project": null,
+  "seo": null,
+  "localizations": []
+}

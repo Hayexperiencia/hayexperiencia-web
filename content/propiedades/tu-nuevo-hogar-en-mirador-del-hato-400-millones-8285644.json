@@ -1,0 +1,180 @@
+{
+  "id": 28978,
+  "documentId": "hqu0fx117tnju97mco23ubs6",
+  "title": "🏡✨ Tu Nuevo Hogar en Mirador del Hato / ¡$400 Millones! 🌟",
+  "slug": "tu-nuevo-hogar-en-mirador-del-hato-400-millones-8285644",
+  "wasiId": "8285644",
+  "type": "casa",
+  "transaction": "venta",
+  "status": "retirado",
+  "description": "<p>🏡✨ <strong>Tu Nuevo Hogar en Mirador del Hato / &iexcl;$400 Millones! 🌟</strong></p>\n\n<p>Descubre esta hermosa casa de <strong>3 pisos</strong> en el exclusivo sector de Mirador del Hato. Un espacio pensado para tu comodidad y la de tu familia:<br />\n🛏️ <strong>3 habitaciones</strong> amplias y confortables.<br />\n🛁 <strong>3 ba&ntilde;os</strong> modernos y funcionales.<br />\n🍽️ <strong>Cocina</strong> acogedora para tus mejores momentos culinarios.<br />\n🛋️ <strong>Sala comedor</strong> espaciosa, ideal para compartir en familia.<br />\n🌿 <strong>Patio</strong> perfecto para disfrutar de aire libre o jardiner&iacute;a.<br />\n📦 <strong>Bodeguita bajo las escaleras</strong> para mayor organizaci&oacute;n.</p>\n\n<p>&iexcl;Todo esto por solo <strong>$400 millones</strong>! Vive la comodidad que mereces. 🏡✨</p>\n",
+  "shortDescription": null,
+  "video": null,
+  "tour360Url": null,
+  "enrichedData": {
+    "version": 2,
+    "proximity": {
+      "narrativeShort": "1.6km de autopista, 1.6km del casco urbano, 8.2km del aeropuerto JMC",
+      "distanceToMedellinKm": 26.5,
+      "distanceToAutopistaKm": 1.6,
+      "distanceToAirportJmcKm": 8.2,
+      "distanceToCascoUrbanoKm": 1.6
+    },
+    "computedAt": "2026-12-01T22:00:38.305848+00:00",
+    "disclaimer": "Estimacion referencial calculada automaticamente desde 22,499 listings de mercado. NO constituye avaluo certificado. Para avaluos legales (escrituras, garantias, juicios) consultar profesional inscrito en RAA (Ley 1673/2013).",
+    "depreciation": {
+      "yearBuilt": null,
+      "confidence": "insufficient",
+      "narrativeLong": "Wasi no tiene building_date para esta propiedad. Verificar con dueno antes de mostrar al cliente.",
+      "narrativeShort": "Sin dato de ano de construccion"
+    },
+    "republishedIn": {
+      "count": 0,
+      "domains": [],
+      "matchType": null
+    },
+    "marketActivity": {
+      "newInLast30Days": 2,
+      "saturationLabel": "escaso",
+      "medianListingAgeMonths": 0,
+      "competitorListingsActive": 3
+    },
+    "marketBenchmark": {
+      "level": "L2-legacy",
+      "codPct": 28.3,
+      "method": "segmento_ciudad_legacy",
+      "p25PxM2": 4777777,
+      "p75PxM2": 6666666,
+      "segment": {
+        "city": "Marinilla",
+        "areaBand": "<100m²",
+        "transaction": "venta",
+        "propertyType": "casa"
+      },
+      "p25Price": 380000000,
+      "p75Price": 580000000,
+      "confidence": "low",
+      "medianPxM2": 5000000,
+      "medianPrice": 410000000,
+      "comparablesCount": 3,
+      "medianRecencyMonths": 0
+    },
+    "comparablesPublic": [
+      {
+        "pxM2": 5312500,
+        "zone": "San Juan De Dios",
+        "price": 680000000,
+        "title": "CASA EN SAN JUAN DE DIOS",
+        "areaM2": 128,
+        "distanceKm": 1.7
+      },
+      {
+        "pxM2": 3933333,
+        "zone": "Rionegro",
+        "price": 295000000,
+        "title": "Casa en Rionegro — LA INMACULADA",
+        "areaM2": 75,
+        "distanceKm": 4.2
+      },
+      {
+        "pxM2": 3833333,
+        "zone": "Rionegro",
+        "price": 460000000,
+        "title": "Casa en Rionegro — RIONEGRO",
+        "areaM2": 120,
+        "distanceKm": 4.4
+      },
+      {
+        "pxM2": 4363636,
+        "zone": "El porvenir",
+        "price": 480000000,
+        "title": "Casa en Rionegro — EL PORVENIR",
+        "areaM2": 110,
+        "distanceKm": 5.7
+      },
+      {
+        "pxM2": 12890625,
+        "zone": "Rionegro",
+        "price": 1650000000,
+        "title": "Casa en Rionegro — RIONEGRO",
+        "areaM2": 128,
+        "distanceKm": 7.8
+      }
+    ],
+    "competitivePosition": {
+      "status": "BAJO",
+      "confidence": "low",
+      "pxM2Market": 5000000,
+      "pxM2Property": 4444444,
+      "narrativeLong": "Esta propiedad esta 11.1% por debajo de la mediana del segmento (casa <100m² Marinilla, 3 comparables). Posicion: BAJO.",
+      "narrativeShort": "11.1% por debajo de mediana de Marinilla",
+      "diffVsMedianCop": -50000000,
+      "diffVsMedianPct": -11.1
+    }
+  },
+  "lastSyncedAt": "2026-05-04T12:00:11.899Z",
+  "createdAt": "2026-04-30T21:04:03.097Z",
+  "updatedAt": "2026-12-01T22:00:38.666Z",
+  "publishedAt": "2026-12-01T22:00:38.708Z",
+  "locale": "es-CO",
+  "coverUrl": "https://hayexperiencia.com/media/propiedades/8285644/00.jpg",
+  "galleryUrls": [
+    "https://hayexperiencia.com/media/propiedades/8285644/00.jpg",
+    "https://hayexperiencia.com/media/propiedades/8285644/01.jpg",
+    "https://hayexperiencia.com/media/propiedades/8285644/02.jpg",
+    "https://hayexperiencia.com/media/propiedades/8285644/03.jpg",
+    "https://hayexperiencia.com/media/propiedades/8285644/04.jpg",
+    "https://hayexperiencia.com/media/propiedades/8285644/05.jpg",
+    "https://hayexperiencia.com/media/propiedades/8285644/06.jpg",
+    "https://hayexperiencia.com/media/propiedades/8285644/07.jpg",
+    "https://hayexperiencia.com/media/propiedades/8285644/08.jpg",
+    "https://hayexperiencia.com/media/propiedades/8285644/09.jpg",
+    "https://hayexperiencia.com/media/propiedades/8285644/10.jpg",
+    "https://hayexperiencia.com/media/propiedades/8285644/11.jpg",
+    "https://hayexperiencia.com/media/propiedades/8285644/12.jpg",
+    "https://hayexperiencia.com/media/propiedades/8285644/13.jpg",
+    "https://hayexperiencia.com/media/propiedades/8285644/14.jpg",
+    "https://hayexperiencia.com/media/propiedades/8285644/15.jpg",
+    "https://hayexperiencia.com/media/propiedades/8285644/16.jpg",
+    "https://hayexperiencia.com/media/propiedades/8285644/17.jpg",
+    "https://hayexperiencia.com/media/propiedades/8285644/18.jpg",
+    "https://hayexperiencia.com/media/propiedades/8285644/19.jpg",
+    "https://hayexperiencia.com/media/propiedades/8285644/20.jpg"
+  ],
+  "wasiUrl": null,
+  "address": {
+    "id": 57058,
+    "country": "Colombia",
+    "department": "Antioquia",
+    "city": "Marinilla",
+    "neighborhood": "Mirador Del Hato",
+    "lat": 6.18,
+    "lng": -75.35
+  },
+  "specs": {
+    "id": 57046,
+    "areaConstruida": 90,
+    "areaLote": 90,
+    "rooms": 0,
+    "bathrooms": 3,
+    "parking": 1,
+    "floors": null,
+    "yearBuilt": null,
+    "estrato": 3
+  },
+  "features": null,
+  "financial": {
+    "id": 57046,
+    "price": "400000000",
+    "currency": "COP",
+    "administracion": null,
+    "predial": null,
+    "valorMetroCuadrado": null
+  },
+  "cover": null,
+  "gallery": [],
+  "zone": null,
+  "project": null,
+  "seo": null,
+  "localizations": []
+}

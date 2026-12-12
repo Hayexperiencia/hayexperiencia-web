@@ -1,0 +1,172 @@
+{
+  "id": 29019,
+  "documentId": "bj6gn41bbdleab3pl60e2t4i",
+  "title": "🏡 Casa en venta – ¡Tu nuevo hogar te espera!",
+  "slug": "casa-en-venta-tu-nuevo-hogar-te-espera-9450657",
+  "wasiId": "9450657",
+  "type": "casa",
+  "transaction": "venta",
+  "status": "retirado",
+  "description": "<div>🏡 Casa en venta &ndash; &iexcl;Tu nuevo hogar te espera!</div>\n\n<div>&nbsp;</div>\n\n<div>Descubre esta amplia y moderna casa de 197 m&sup2; construidos, dise&ntilde;ada para brindar comodidad y estilo en cada rinc&oacute;n:</div>\n\n<div>&nbsp;</div>\n\n<div>✨ Caracter&iacute;sticas principales:</div>\n\n<div>&nbsp;</div>\n\n<div>2 pisos con excelente distribuci&oacute;n</div>\n\n<div>&nbsp;</div>\n\n<div>4 habitaciones iluminadas y ventiladas 🌿</div>\n\n<div>&nbsp;</div>\n\n<div>2 ba&ntilde;os modernos</div>\n\n<div>&nbsp;</div>\n\n<div>Sala amplia perfecta para compartir en familia 🛋️</div>\n\n<div>&nbsp;</div>\n\n<div>Cocina funcional y acogedora 🍳</div>\n\n<div>&nbsp;</div>\n\n<div>Zona de ropas independiente</div>\n\n<div>&nbsp;</div>\n\n<div>2 balcones y una terraza para disfrutar del aire libre ☀️</div>\n\n<div>&nbsp;</div>\n\n<div>Garaje con capacidad para 2 veh&iacute;culos 🚗🚗</div>\n\n<div>&nbsp;</div>\n\n<div>&nbsp;</div>\n\n<div>💰 Precio: $900 millones</div>\n\n<div>&nbsp;</div>\n\n<div>Una oportunidad &uacute;nica de vivir con todo el confort que mereces en una casa dise&ntilde;ada para disfrutar cada momento, contactanos para agendar visita&nbsp;</div>\n\n<div>&nbsp;</div>\n",
+  "shortDescription": null,
+  "video": null,
+  "tour360Url": null,
+  "enrichedData": {
+    "version": 2,
+    "proximity": {
+      "narrativeShort": "Sin coordenadas — no calculable"
+    },
+    "computedAt": "2026-12-01T22:01:02.009988+00:00",
+    "disclaimer": "Estimacion referencial calculada automaticamente desde 22,499 listings de mercado. NO constituye avaluo certificado. Para avaluos legales (escrituras, garantias, juicios) consultar profesional inscrito en RAA (Ley 1673/2013).",
+    "depreciation": {
+      "yearBuilt": null,
+      "confidence": "insufficient",
+      "narrativeLong": "Wasi no tiene building_date para esta propiedad. Verificar con dueno antes de mostrar al cliente.",
+      "narrativeShort": "Sin dato de ano de construccion"
+    },
+    "republishedIn": {
+      "count": 0,
+      "domains": [],
+      "matchType": null
+    },
+    "marketActivity": {
+      "newInLast30Days": 27,
+      "saturationLabel": "moderado",
+      "medianListingAgeMonths": 0,
+      "competitorListingsActive": 27
+    },
+    "marketBenchmark": {
+      "level": "L2",
+      "codPct": 18.2,
+      "method": "comparables_jerarquicos_v2",
+      "p25PxM2": 4678362,
+      "p75PxM2": 6875000,
+      "segment": {
+        "city": "Rionegro",
+        "family": "casa",
+        "areaBand": "100-200m²",
+        "transaction": "venta",
+        "propertyType": "casa"
+      },
+      "p25Price": 770000000,
+      "p75Price": 1300000000,
+      "confidence": "low",
+      "medianPxM2": 6153846,
+      "medianPrice": 985000000,
+      "levelCriteria": "misma ciudad + area ±50%",
+      "comparablesRaw": 25,
+      "comparablesCount": 25,
+      "medianRecencyMonths": 0
+    },
+    "comparablesPublic": [
+      {
+        "pxM2": 3813494,
+        "zone": "El porvenir",
+        "price": 750000000,
+        "title": "Casa en Rionegro — EL PORVENIR",
+        "areaM2": 196.67,
+        "distanceKm": null
+      },
+      {
+        "pxM2": 4300000,
+        "zone": "Rionegro",
+        "price": 860000000,
+        "title": "Casa en Rionegro — RIONEGRO",
+        "areaM2": 200,
+        "distanceKm": null
+      },
+      {
+        "pxM2": 4277777,
+        "zone": "Rionegro",
+        "price": 770000000,
+        "title": "Casa en Rionegro — RIONEGRO",
+        "areaM2": 180,
+        "distanceKm": null
+      },
+      {
+        "pxM2": 7272727,
+        "zone": "Rionegro",
+        "price": 1280000000,
+        "title": "Casa en Rionegro — Llanogrande",
+        "areaM2": 176,
+        "distanceKm": null
+      },
+      {
+        "pxM2": 5909090,
+        "zone": "Barro blanco",
+        "price": 1300000000,
+        "title": "Casa en Rionegro — BARRO BLANCO",
+        "areaM2": 220,
+        "distanceKm": null
+      }
+    ],
+    "competitivePosition": {
+      "status": "BAJO",
+      "confidence": "low",
+      "pxM2Market": 6153846,
+      "pxM2Property": 4568527,
+      "narrativeLong": "Esta propiedad esta 25.8% por debajo de la mediana del segmento (casa 100-200m² Rionegro, 25 comparables). Posicion: BAJO.",
+      "narrativeShort": "25.8% por debajo de mediana de Rionegro",
+      "diffVsMedianCop": -312307662,
+      "diffVsMedianPct": -25.8
+    }
+  },
+  "lastSyncedAt": "2026-06-26T18:00:18.589Z",
+  "createdAt": "2026-04-30T21:04:01.646Z",
+  "updatedAt": "2026-12-01T22:01:02.379Z",
+  "publishedAt": "2026-12-01T22:01:02.443Z",
+  "locale": "es-CO",
+  "coverUrl": "https://hayexperiencia.com/media/propiedades/9450657/00.jpg",
+  "galleryUrls": [
+    "https://hayexperiencia.com/media/propiedades/9450657/00.jpg",
+    "https://hayexperiencia.com/media/propiedades/9450657/01.jpg",
+    "https://hayexperiencia.com/media/propiedades/9450657/02.jpg",
+    "https://hayexperiencia.com/media/propiedades/9450657/03.jpg",
+    "https://hayexperiencia.com/media/propiedades/9450657/04.jpg",
+    "https://hayexperiencia.com/media/propiedades/9450657/05.jpg",
+    "https://hayexperiencia.com/media/propiedades/9450657/06.jpg",
+    "https://hayexperiencia.com/media/propiedades/9450657/07.jpg",
+    "https://hayexperiencia.com/media/propiedades/9450657/08.jpg",
+    "https://hayexperiencia.com/media/propiedades/9450657/09.jpg",
+    "https://hayexperiencia.com/media/propiedades/9450657/10.jpg",
+    "https://hayexperiencia.com/media/propiedades/9450657/11.jpg",
+    "https://hayexperiencia.com/media/propiedades/9450657/12.jpg",
+    "https://hayexperiencia.com/media/propiedades/9450657/13.jpg"
+  ],
+  "wasiUrl": "https://hayexperiencia.wasi.co/inmueble/9450657",
+  "address": {
+    "id": 57099,
+    "country": "Colombia",
+    "department": "Antioquia",
+    "city": "Rionegro",
+    "neighborhood": null,
+    "lat": null,
+    "lng": null
+  },
+  "specs": {
+    "id": 57087,
+    "areaConstruida": 197,
+    "areaLote": 197,
+    "rooms": 4,
+    "bathrooms": 2,
+    "parking": 1,
+    "floors": null,
+    "yearBuilt": null,
+    "estrato": 4
+  },
+  "features": null,
+  "financial": {
+    "id": 57087,
+    "price": "900000000",
+    "currency": "COP",
+    "administracion": null,
+    "predial": null,
+    "valorMetroCuadrado": null
+  },
+  "cover": null,
+  "gallery": [],
+  "zone": null,
+  "project": null,
+  "seo": null,
+  "localizations": []
+}

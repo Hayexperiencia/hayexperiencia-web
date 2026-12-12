@@ -1,0 +1,173 @@
+{
+  "id": 28939,
+  "documentId": "bdbhbqhh8zb5hvexupsfbwbg",
+  "title": "🌟 Apto en Monte Verde | 84 mts | 2 Parqueadero 🏡 Marinilla",
+  "slug": "apto-en-monte-verde-84-mts-2-parqueadero-marinilla-6539421",
+  "wasiId": "6539421",
+  "type": "apartamento",
+  "transaction": "venta",
+  "status": "retirado",
+  "description": "<p>🌟 <strong>Oportunidad de Inversi&oacute;n: Apto en Monte Verde, Amoblado o Sin Amoblar</strong> 🌟</p>\n\n<p>Descubre este apartamento en Monte Verde, con una ubicaci&oacute;n clave en el Oriente Antioque&ntilde;o, en el piso 7 de uno de los edificios m&aacute;s innovadores de Marinilla.</p>\n\n<p><strong>Caracter&iacute;sticas del Apartamento:</strong></p>\n\n<ul>\n <li>🍽️ <strong>Cocina con Barra:</strong> Ideal para tus preparaciones y comidas diarias.</li>\n <li>🧺 <strong>Zona de Ropa:</strong> Espacio dedicado para tus necesidades de lavander&iacute;a.</li>\n <li>🛋️ <strong>Sala Amplia con Buena Iluminaci&oacute;n y Balc&oacute;n:</strong> Disfruta de un espacio acogedor y luminoso.</li>\n <li>🛏️ <strong>2 Habitaciones:</strong>\n <ul>\n  <li>Habitaci&oacute;n con Closet.</li>\n  <li>Habitaci&oacute;n Principal con Ba&ntilde;o y Vestier Amplio.</li>\n </ul>\n </li>\n <li>🛋️&nbsp;<strong>parqueadero:</strong> para dos carros</li>\n <li>🌟&nbsp;<strong>cuarto util</strong></li>\n</ul>\n\n<p><strong>Zonas Comunes:</strong></p>\n\n<ul>\n <li>🚪 <strong>Porter&iacute;a:</strong> Acceso seguro y controlado.</li>\n <li>☀️ <strong>Terraza Solarium:</strong> Espacio al aire libre para relajarte.</li>\n <li>🏊 <strong>Piscina Climatizada:</strong> Disfruta de un ba&ntilde;o relajante.</li>\n <li>🛁 <strong>Jacuzzi:</strong> Momentos de descanso y bienestar.</li>\n <li>🧖&zwj;♂️ <strong>Sauna y Turco:</strong> Para una experiencia de spa en casa.</li>\n</ul>\n\n<p>&iexcl;Esta es una oportunidad &uacute;nica para invertir en un apartamento con comodidades y servicios de calidad! Cont&aacute;ctanos para m&aacute;s detalles y agendar tu visita. 🏡✨</p>\n",
+  "shortDescription": null,
+  "video": null,
+  "tour360Url": null,
+  "enrichedData": {
+    "version": 2,
+    "proximity": {
+      "narrativeShort": "0.6km de autopista, 0.6km del casco urbano, 9.2km del aeropuerto JMC",
+      "distanceToMedellinKm": 27.9,
+      "distanceToAutopistaKm": 0.6,
+      "distanceToAirportJmcKm": 9.2,
+      "distanceToCascoUrbanoKm": 0.6
+    },
+    "computedAt": "2026-12-01T22:00:14.002450+00:00",
+    "disclaimer": "Estimacion referencial calculada automaticamente desde 22,499 listings de mercado. NO constituye avaluo certificado. Para avaluos legales (escrituras, garantias, juicios) consultar profesional inscrito en RAA (Ley 1673/2013).",
+    "depreciation": {
+      "yearBuilt": null,
+      "confidence": "insufficient",
+      "narrativeLong": "Wasi no tiene building_date para esta propiedad. Verificar con dueno antes de mostrar al cliente.",
+      "narrativeShort": "Sin dato de ano de construccion"
+    },
+    "republishedIn": {
+      "count": 1,
+      "domains": [
+        "casainmobiliariajuridica.com"
+      ],
+      "matchType": "shared_listing"
+    },
+    "marketActivity": {
+      "newInLast30Days": 25,
+      "saturationLabel": "moderado",
+      "medianListingAgeMonths": 0,
+      "competitorListingsActive": 25
+    },
+    "marketBenchmark": {
+      "level": "L2-legacy",
+      "codPct": 22.4,
+      "method": "segmento_ciudad_legacy",
+      "p25PxM2": 4347826,
+      "p75PxM2": 5842696,
+      "segment": {
+        "city": "Marinilla",
+        "areaBand": "80-120m²",
+        "transaction": "venta",
+        "propertyType": "apartamento"
+      },
+      "p25Price": 400000000,
+      "p75Price": 480000000,
+      "confidence": "low",
+      "medianPxM2": 5000000,
+      "medianPrice": 430000000,
+      "comparablesCount": 25,
+      "medianRecencyMonths": 0
+    },
+    "comparablesPublic": [
+      {
+        "pxM2": 5540805,
+        "zone": "La Dalia",
+        "price": 480000000,
+        "title": "APARTAMENTO OCTAVO PISO ED. SAUCES DE LA VEGA",
+        "areaM2": 86.63,
+        "distanceKm": 0.3
+      },
+      {
+        "pxM2": 5581395,
+        "zone": "SAUCES DE LA VEGA",
+        "price": 480000000,
+        "title": "APTO SEXTO PISO SAUCES DE LA VEGA",
+        "areaM2": 86,
+        "distanceKm": 0.7
+      },
+      {
+        "pxM2": 6666666,
+        "zone": "alcaravanes",
+        "price": 500000000,
+        "title": "Apartamento en Pomarrosa",
+        "areaM2": 75,
+        "distanceKm": 1.1
+      },
+      {
+        "pxM2": 5072463,
+        "zone": "alcaravanes",
+        "price": 350000000,
+        "title": "Unidad Residencial Aires de Alcaravanes",
+        "areaM2": 69,
+        "distanceKm": 1.1
+      },
+      {
+        "pxM2": 5753424,
+        "zone": "Alcaravanes",
+        "price": 420000000,
+        "title": "APARTAMENTO DECIMO PISO HATO VERDE",
+        "areaM2": 73,
+        "distanceKm": 1.6
+      }
+    ],
+    "competitivePosition": {
+      "status": "EN_RANGO",
+      "confidence": "low",
+      "pxM2Market": 5000000,
+      "pxM2Property": 5595238,
+      "narrativeLong": "Esta propiedad esta 11.9% sobre la mediana del segmento (apartamento 80-120m² Marinilla, 25 comparables). Posicion: EN_RANGO.",
+      "narrativeShort": "11.9% sobre mediana de Marinilla",
+      "diffVsMedianCop": 49999999,
+      "diffVsMedianPct": 11.9
+    }
+  },
+  "lastSyncedAt": "2026-05-04T12:00:15.355Z",
+  "createdAt": "2026-04-30T21:04:04.106Z",
+  "updatedAt": "2026-12-01T22:00:14.165Z",
+  "publishedAt": "2026-12-01T22:00:14.201Z",
+  "locale": "es-CO",
+  "coverUrl": "https://hayexperiencia.com/media/propiedades/6539421/00.jpg",
+  "galleryUrls": [
+    "https://hayexperiencia.com/media/propiedades/6539421/00.jpg",
+    "https://hayexperiencia.com/media/propiedades/6539421/01.jpg",
+    "https://hayexperiencia.com/media/propiedades/6539421/02.jpg",
+    "https://hayexperiencia.com/media/propiedades/6539421/03.jpg",
+    "https://hayexperiencia.com/media/propiedades/6539421/04.jpg",
+    "https://hayexperiencia.com/media/propiedades/6539421/05.jpg",
+    "https://hayexperiencia.com/media/propiedades/6539421/06.jpg",
+    "https://hayexperiencia.com/media/propiedades/6539421/07.jpg",
+    "https://hayexperiencia.com/media/propiedades/6539421/08.jpg",
+    "https://hayexperiencia.com/media/propiedades/6539421/09.jpg",
+    "https://hayexperiencia.com/media/propiedades/6539421/10.jpg",
+    "https://hayexperiencia.com/media/propiedades/6539421/11.jpg"
+  ],
+  "wasiUrl": null,
+  "address": {
+    "id": 57019,
+    "country": "Colombia",
+    "department": "Antioquia",
+    "city": "Marinilla",
+    "neighborhood": "Monteverde",
+    "lat": 6.17,
+    "lng": -75.34
+  },
+  "specs": {
+    "id": 57007,
+    "areaConstruida": 84,
+    "areaLote": 84,
+    "rooms": 2,
+    "bathrooms": 2,
+    "parking": 1,
+    "floors": null,
+    "yearBuilt": null,
+    "estrato": null
+  },
+  "features": null,
+  "financial": {
+    "id": 57007,
+    "price": "470000000",
+    "currency": "COP",
+    "administracion": null,
+    "predial": null,
+    "valorMetroCuadrado": null
+  },
+  "cover": null,
+  "gallery": [],
+  "zone": null,
+  "project": null,
+  "seo": null,
+  "localizations": []
+}

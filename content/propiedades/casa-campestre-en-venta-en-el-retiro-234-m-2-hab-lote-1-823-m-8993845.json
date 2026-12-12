@@ -1,0 +1,124 @@
+{
+  "id": 28991,
+  "documentId": "x5oli5om1dt3ljvex5ftua2m",
+  "title": "Casa campestre en venta en El Retiro – 234 m², 2 hab, lote 1.823 m²",
+  "slug": "casa-campestre-en-venta-en-el-retiro-234-m-2-hab-lote-1-823-m-8993845",
+  "wasiId": "8993845",
+  "type": "otro",
+  "transaction": "venta",
+  "status": "activo",
+  "description": "<p>Casa campestre de 234 m² construidos en venta en el Refugio Campestre Monte Sereno, El Retiro (Oriente Antioqueño), sobre un lote de 1.823 m². Tiene 2 habitaciones, 3 baños, cocina integral, estudio, chimenea y deck con balcones con vista. Solo 2 años de construida, estrato 6. Precio: $2.450.000.000.</p><p><strong>Características</strong></p><ul><li>234 m² construidos | Lote de 1.823 m²</li><li>2 habitaciones · 3 baños</li><li>Cocina integral · sala / comedor</li><li>Estudio ideal para home office</li><li>Chimenea · cuarto de ropas</li><li>1 deck + 2 balcones con vista</li><li>Garaje | Estrato 6</li><li>Administración: $560.000 (incluye recolección de basuras)</li><li>Amenidades tipo resort · 2 años de construida</li></ul><p><strong>Ubicación</strong></p><p>Refugio Campestre Monte Sereno, El Retiro, en el Oriente Antioqueño.</p><p><strong>Agenda una visita</strong></p><p>Escríbenos por WhatsApp o solicita más información. Hay Experiencia, inmobiliaria del Oriente Antioqueño.</p>",
+  "shortDescription": null,
+  "video": null,
+  "tour360Url": null,
+  "enrichedData": {
+    "version": 2,
+    "proximity": {
+      "narrativeShort": "Sin coordenadas — no calculable"
+    },
+    "computedAt": "2026-12-01T22:00:45.899102+00:00",
+    "disclaimer": "Estimacion referencial calculada automaticamente desde 22,499 listings de mercado. NO constituye avaluo certificado. Para avaluos legales (escrituras, garantias, juicios) consultar profesional inscrito en RAA (Ley 1673/2013).",
+    "depreciation": {
+      "yearBuilt": null,
+      "confidence": "insufficient",
+      "narrativeLong": "Wasi no tiene building_date para esta propiedad. Verificar con dueno antes de mostrar al cliente.",
+      "narrativeShort": "Sin dato de ano de construccion"
+    },
+    "republishedIn": {
+      "count": 2,
+      "domains": [
+        "probiservi.com",
+        "proventoinmobiliaria.com"
+      ],
+      "matchType": "shared_listing"
+    },
+    "marketActivity": {
+      "saturationLabel": "sin_data"
+    },
+    "marketBenchmark": {
+      "level": "L4",
+      "method": "comparables_jerarquicos_v2",
+      "segment": {
+        "city": "El Retiro",
+        "family": "campestre",
+        "areaBand": ">1k m²",
+        "transaction": "venta",
+        "propertyType": "casa_campestre"
+      },
+      "confidence": "insufficient",
+      "comparablesCount": 0
+    },
+    "comparablesPublic": [],
+    "competitivePosition": {
+      "status": "SIN_BENCHMARK",
+      "confidence": "insufficient",
+      "narrativeLong": "Segmento muy especifico o con muestras dispersas. Mejor comparar con segmento adyacente o pricing manual con dueno.",
+      "narrativeShort": "Solo 0 comparables — sin confianza estadistica"
+    }
+  },
+  "lastSyncedAt": "2026-08-14T12:00:21.372Z",
+  "createdAt": "2026-04-30T21:04:02.693Z",
+  "updatedAt": "2026-12-01T22:00:46.237Z",
+  "publishedAt": "2026-12-01T22:00:46.263Z",
+  "locale": "es-CO",
+  "coverUrl": "https://hayexperiencia.com/media/propiedades/8993845/00.jpg",
+  "galleryUrls": [
+    "https://hayexperiencia.com/media/propiedades/8993845/00.jpg",
+    "https://hayexperiencia.com/media/propiedades/8993845/01.jpg",
+    "https://hayexperiencia.com/media/propiedades/8993845/02.jpg",
+    "https://hayexperiencia.com/media/propiedades/8993845/03.jpg",
+    "https://hayexperiencia.com/media/propiedades/8993845/04.jpg",
+    "https://hayexperiencia.com/media/propiedades/8993845/05.jpg",
+    "https://hayexperiencia.com/media/propiedades/8993845/06.jpg",
+    "https://hayexperiencia.com/media/propiedades/8993845/07.jpg",
+    "https://hayexperiencia.com/media/propiedades/8993845/08.jpg",
+    "https://hayexperiencia.com/media/propiedades/8993845/09.jpg",
+    "https://hayexperiencia.com/media/propiedades/8993845/10.jpg",
+    "https://hayexperiencia.com/media/propiedades/8993845/11.jpg",
+    "https://hayexperiencia.com/media/propiedades/8993845/12.jpg",
+    "https://hayexperiencia.com/media/propiedades/8993845/13.jpg",
+    "https://hayexperiencia.com/media/propiedades/8993845/14.jpg",
+    "https://hayexperiencia.com/media/propiedades/8993845/15.jpg",
+    "https://hayexperiencia.com/media/propiedades/8993845/16.jpg",
+    "https://hayexperiencia.com/media/propiedades/8993845/17.jpg",
+    "https://hayexperiencia.com/media/propiedades/8993845/18.jpg",
+    "https://hayexperiencia.com/media/propiedades/8993845/19.jpg",
+    "https://hayexperiencia.com/media/propiedades/8993845/20.jpg"
+  ],
+  "wasiUrl": null,
+  "address": {
+    "id": 57071,
+    "country": "Colombia",
+    "department": "Antioquia",
+    "city": "El Retiro",
+    "neighborhood": null,
+    "lat": null,
+    "lng": null
+  },
+  "specs": {
+    "id": 57059,
+    "areaConstruida": 234,
+    "areaLote": 1823,
+    "rooms": 2,
+    "bathrooms": 3,
+    "parking": 1,
+    "floors": null,
+    "yearBuilt": null,
+    "estrato": 6
+  },
+  "features": null,
+  "financial": {
+    "id": 57059,
+    "price": "2450000000",
+    "currency": "COP",
+    "administracion": null,
+    "predial": null,
+    "valorMetroCuadrado": null
+  },
+  "cover": null,
+  "gallery": [],
+  "zone": null,
+  "project": null,
+  "seo": null,
+  "localizations": []
+}

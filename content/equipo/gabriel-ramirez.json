@@ -1,0 +1,23 @@
+{
+  "id": 2,
+  "documentId": "ita02rlmixsegm6l1ztt4tuu",
+  "name": "Gabriel Ramirez",
+  "slug": "gabriel-ramirez",
+  "role": "CEO y Fundador",
+  "bio": "Visionario del holding. Lidera la estrategia y las alianzas.",
+  "email": "gerencia@hayexperiencia.com",
+  "phone": null,
+  "whatsapp": null,
+  "linkedin": null,
+  "instagram": null,
+  "active": true,
+  "specialties": null,
+  "createdAt": "2026-04-30T02:49:39.844Z",
+  "updatedAt": "2026-04-30T02:49:39.844Z",
+  "publishedAt": "2026-04-30T02:49:39.862Z",
+  "locale": "es-CO",
+  "photo": null,
+  "assignedProperties": [],
+  "seo": null,
+  "localizations": []
+}

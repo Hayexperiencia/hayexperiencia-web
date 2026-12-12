@@ -1,0 +1,112 @@
+{
+  "id": 28949,
+  "documentId": "ce7w2vu7ispasrf3ucq5dc40",
+  "title": "🌴🌊 Vive el paraíso | El Rodadero | Santa Marta 🌊🌴",
+  "slug": "vive-el-paraiso-el-rodadero-santa-marta-7398755",
+  "wasiId": "7398755",
+  "type": "apartamento",
+  "transaction": "venta",
+  "status": "retirado",
+  "description": "<div>\n<p>🌴🌊 Sum&eacute;rgete en el para&iacute;so frente al mar en El Rodadero, Santa Marta 🌊🌴</p>\n\n<p>Este incre&iacute;ble apartamento en venta ofrece:</p>\n\n<p>🌴 <strong>Ubicaci&oacute;n privilegiada:</strong> En primera l&iacute;nea de playa.</p>\n\n<p>🛏️ <strong>Capacidad:</strong> Para 4 personas con dos amplios dormitorios.</p>\n\n<p>🚿 <strong>Ba&ntilde;os:</strong> Dos completos para comodidad y privacidad.</p>\n\n<p>🍳 <strong>Cocina equipada:</strong> Para preparar deliciosas comidas.</p>\n\n<p>👚 <strong>Closets:</strong> Para organizar tus pertenencias.</p>\n\n<p>❄️ <strong>Aire acondicionado:</strong> Para un ambiente fresco y confortable.</p>\n\n<p>🛋️ <strong>Totalmente amoblado:</strong> Listo para operar de inmediato.</p>\n\n<p>🏢 <strong>Edificio con permiso:</strong> Para renta tur&iacute;stica.</p>\n\n<p>🧺 <strong>Lavander&iacute;a disponible:</strong> Para tu comodidad.</p>\n\n<p>🎉 <strong>Sal&oacute;n social:</strong> Para reuniones y eventos.</p>\n\n<p>👩&zwj;💼 <strong>Recepci&oacute;n:</strong> Para atenci&oacute;n personalizada.</p>\n\n<p>🏊&zwj;♂️ <strong>Dos piscinas:</strong> Para disfrutar del sol y la diversi&oacute;n acu&aacute;tica.</p>\n\n<p>🌊 <strong>Salida directa al mar:</strong> Para experiencias inolvidables.</p>\n\n<p>&iexcl;No pierdas la oportunidad de vivir el sue&ntilde;o costero en Santa Marta! &iexcl;Cont&aacute;ctanos ahora para m&aacute;s detalles y reserva tu visita hoy mismo! 🔑🏠🌊</p>\n\n<p>&nbsp;</p>\n\n<p>&nbsp;</p>\n\n<p>&nbsp;</p>\n\n<p>&nbsp;</p>\n</div>\n\n<div>&nbsp;</div>\n\n<div>&nbsp;</div>\n\n<div>&iexcl;Sum&eacute;rgete en el para&iacute;so frente al mar en El Rodadero, Santa Marta! Este incre&iacute;ble apartamento en venta te ofrece:</div>\n\n<div>&nbsp;</div>\n\n<div>- Ubicaci&oacute;n privilegiada en primera l&iacute;nea de playa.</div>\n\n<div>- Capacidad para 4 personas con dos amplios dormitorios.</div>\n\n<div>- Dos ba&ntilde;os completos para comodidad y privacidad.</div>\n\n<div>- Cocina equipada para preparar deliciosas comidas.</div>\n\n<div>- Closets para organizar tus pertenencias.</div>\n\n<div>- Aire acondicionado para un ambiente fresco y confortable.</div>\n\n<div>- Totalmente amoblado y listo para operar de inmediato.</div>\n\n<div>- Edificio con permiso para renta tur&iacute;stica.</div>\n\n<div>- Lavander&iacute;a disponible para tu comodidad.</div>\n\n<div>- Sal&oacute;n social para reuniones y eventos.</div>\n\n<div>- Recepci&oacute;n para atenci&oacute;n personalizada.</div>\n\n<div>- Dos piscinas para disfrutar del sol y la diversi&oacute;n acu&aacute;tica.</div>\n\n<div>- Salida directa al mar para experiencias inolvidables.</div>\n\n<div>&nbsp;</div>\n\n<div>&iexcl;No pierdas la oportunidad de vivir el sue&ntilde;o costero en Santa Marta! Cont&aacute;ctanos ahora para m&aacute;s detalles y reserva tu visita hoy mismo. 🌴🌊🏠</div>\n",
+  "shortDescription": null,
+  "video": null,
+  "tour360Url": null,
+  "enrichedData": {
+    "version": 2,
+    "proximity": {
+      "narrativeShort": "562.9km de autopista, 575.0km del aeropuerto JMC",
+      "distanceToMedellinKm": 570.7,
+      "distanceToAutopistaKm": 562.9,
+      "distanceToAirportJmcKm": 575
+    },
+    "computedAt": "2026-12-01T22:00:20.393639+00:00",
+    "disclaimer": "Estimacion referencial calculada automaticamente desde 22,499 listings de mercado. NO constituye avaluo certificado. Para avaluos legales (escrituras, garantias, juicios) consultar profesional inscrito en RAA (Ley 1673/2013).",
+    "depreciation": {
+      "yearBuilt": null,
+      "confidence": "insufficient",
+      "narrativeLong": "Wasi no tiene building_date para esta propiedad. Verificar con dueno antes de mostrar al cliente.",
+      "narrativeShort": "Sin dato de ano de construccion"
+    },
+    "republishedIn": {
+      "count": 0,
+      "domains": [],
+      "matchType": null
+    },
+    "marketActivity": {
+      "saturationLabel": "sin_data"
+    },
+    "marketBenchmark": {
+      "level": "L4",
+      "method": "comparables_jerarquicos_v2",
+      "segment": {
+        "city": "Santa Marta",
+        "family": "apto",
+        "areaBand": "50-80m²",
+        "transaction": "venta",
+        "propertyType": "apartamento"
+      },
+      "confidence": "insufficient",
+      "comparablesCount": 0
+    },
+    "comparablesPublic": [],
+    "competitivePosition": {
+      "status": "SIN_BENCHMARK",
+      "confidence": "insufficient",
+      "narrativeLong": "Segmento muy especifico o con muestras dispersas. Mejor comparar con segmento adyacente o pricing manual con dueno.",
+      "narrativeShort": "Solo 0 comparables — sin confianza estadistica"
+    }
+  },
+  "lastSyncedAt": "2026-05-04T12:00:14.504Z",
+  "createdAt": "2026-04-30T21:04:03.861Z",
+  "updatedAt": "2026-12-01T22:00:21.146Z",
+  "publishedAt": "2026-12-01T22:00:21.182Z",
+  "locale": "es-CO",
+  "coverUrl": "https://hayexperiencia.com/media/propiedades/7398755/00.jpg",
+  "galleryUrls": [
+    "https://hayexperiencia.com/media/propiedades/7398755/00.jpg",
+    "https://hayexperiencia.com/media/propiedades/7398755/01.jpg",
+    "https://hayexperiencia.com/media/propiedades/7398755/02.jpg",
+    "https://hayexperiencia.com/media/propiedades/7398755/03.jpg",
+    "https://hayexperiencia.com/media/propiedades/7398755/04.jpg",
+    "https://hayexperiencia.com/media/propiedades/7398755/05.jpg",
+    "https://hayexperiencia.com/media/propiedades/7398755/06.jpg",
+    "https://hayexperiencia.com/media/propiedades/7398755/07.jpg",
+    "https://hayexperiencia.com/media/propiedades/7398755/08.jpg"
+  ],
+  "wasiUrl": null,
+  "address": {
+    "id": 57029,
+    "country": "Colombia",
+    "department": "Magdalena",
+    "city": "Santa Marta",
+    "neighborhood": null,
+    "lat": 11.2,
+    "lng": -74.23
+  },
+  "specs": {
+    "id": 57017,
+    "areaConstruida": 55,
+    "areaLote": null,
+    "rooms": 1,
+    "bathrooms": 2,
+    "parking": 1,
+    "floors": null,
+    "yearBuilt": null,
+    "estrato": 4
+  },
+  "features": null,
+  "financial": {
+    "id": 57017,
+    "price": "600000000",
+    "currency": "COP",
+    "administracion": null,
+    "predial": null,
+    "valorMetroCuadrado": null
+  },
+  "cover": null,
+  "gallery": [],
+  "zone": null,
+  "project": null,
+  "seo": null,
+  "localizations": []
+}

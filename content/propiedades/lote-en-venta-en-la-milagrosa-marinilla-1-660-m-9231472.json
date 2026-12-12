@@ -1,0 +1,162 @@
+{
+  "id": 29001,
+  "documentId": "fizwv6kx3y7t15miapn39kf1",
+  "title": "Lote en venta en La Milagrosa, Marinilla – 1.660 m²",
+  "slug": "lote-en-venta-en-la-milagrosa-marinilla-1-660-m-9231472",
+  "wasiId": "9231472",
+  "type": "lote",
+  "transaction": "venta",
+  "status": "activo",
+  "description": "<p>Lote campestre de 1.660 m² en venta en la parcelación abierta Brisas del Sol, vereda La Milagrosa, Marinilla (Oriente Antioqueño). Terreno con explanación incluida y escritura al 100%, ideal para construir vivienda campestre o como inversión. Estrato 3. Precio: $230.000.000.</p><p><strong>Características</strong></p><ul><li>Área del lote: 1.660 m²</li><li>Parcelación abierta Brisas del Sol</li><li>Explanación incluida</li><li>Escrituras al 100% | Matrícula inmobiliaria independiente</li><li>Zona campestre de fácil acceso</li><li>Estrato 3 | Uso: vivienda campestre / inversión</li></ul><p><strong>Ubicación y cercanías</strong></p><p>A 14,3 km del casco urbano de Marinilla, a 6,8 km de la autopista Medellín–Bogotá, a 23,6 km del Aeropuerto José María Córdova (Rionegro). Con conexión directa hacia Medellín por la autopista.</p><p><strong>Precio frente al mercado</strong></p><p>El precio está en línea con la mediana de lotes comparables en Marinilla, sustentable con datos de mercado. Estimación referencial de mercado a junio de 2026, calculada con inmuebles comparables del Oriente Antioqueño; no constituye avalúo certificado (Ley 1673/2013).</p><p><strong>Agenda una visita</strong></p><p>Escríbenos por WhatsApp o solicita más información. Hay Experiencia, inmobiliaria del Oriente Antioqueño.</p>",
+  "shortDescription": null,
+  "video": null,
+  "tour360Url": null,
+  "enrichedData": {
+    "version": 2,
+    "proximity": {
+      "narrativeShort": "6.8km de autopista, 14.3km del casco urbano, 23.6km del aeropuerto JMC",
+      "distanceToMedellinKm": 42.3,
+      "distanceToAutopistaKm": 6.8,
+      "distanceToAirportJmcKm": 23.6,
+      "distanceToCascoUrbanoKm": 14.3
+    },
+    "computedAt": "2026-12-01T22:00:52.023505+00:00",
+    "disclaimer": "Estimacion referencial calculada automaticamente desde 22,499 listings de mercado. NO constituye avaluo certificado. Para avaluos legales (escrituras, garantias, juicios) consultar profesional inscrito en RAA (Ley 1673/2013).",
+    "depreciation": {
+      "applicable": false,
+      "narrativeShort": "No aplica — es lote, no construccion"
+    },
+    "republishedIn": {
+      "count": 0,
+      "domains": [],
+      "matchType": null
+    },
+    "marketActivity": {
+      "newInLast30Days": 23,
+      "saturationLabel": "moderado",
+      "medianListingAgeMonths": 0,
+      "competitorListingsActive": 23
+    },
+    "marketBenchmark": {
+      "level": "L2",
+      "codPct": 23.3,
+      "method": "comparables_jerarquicos_v2",
+      "p25PxM2": 132447,
+      "p75PxM2": 206933,
+      "segment": {
+        "city": "Marinilla",
+        "family": "lote",
+        "areaBand": "1.5-3k m²",
+        "transaction": "venta",
+        "propertyType": "lote"
+      },
+      "p25Price": 292500000,
+      "p75Price": 415000000,
+      "confidence": "low",
+      "medianPxM2": 173500,
+      "medianPrice": 350000000,
+      "levelCriteria": "misma ciudad + area ±50%",
+      "comparablesRaw": 24,
+      "comparablesCount": 24,
+      "medianRecencyMonths": 0
+    },
+    "comparablesPublic": [
+      {
+        "pxM2": 213333,
+        "zone": "San Bosco",
+        "price": 320000000,
+        "title": "Venta lotes San Bosco",
+        "areaM2": 1500,
+        "distanceKm": null
+      },
+      {
+        "pxM2": 200000,
+        "zone": "La Aldana",
+        "price": 300000000,
+        "title": "Lotes en La Aldana",
+        "areaM2": 1500,
+        "distanceKm": null
+      },
+      {
+        "pxM2": 220000,
+        "zone": "SAN BOSCO",
+        "price": 330000000,
+        "title": "397- CONDOMINIO CAMPESTRE AQUAVERDE",
+        "areaM2": 1500,
+        "distanceKm": null
+      },
+      {
+        "pxM2": 164285,
+        "zone": "Las Mercedes",
+        "price": 230000000,
+        "title": "Venta lote Las Mercedes",
+        "areaM2": 1400,
+        "distanceKm": null
+      },
+      {
+        "pxM2": 191725,
+        "zone": "Cascajo Abajo",
+        "price": 380000000,
+        "title": "Lote con cabaña en Cascajo Abajo",
+        "areaM2": 1982,
+        "distanceKm": null
+      }
+    ],
+    "competitivePosition": {
+      "status": "EN_RANGO",
+      "confidence": "low",
+      "pxM2Market": 173500,
+      "pxM2Property": 138554,
+      "narrativeLong": "Esta propiedad esta 20.1% por debajo de la mediana del segmento (lote 1.5-3k m² Marinilla, 24 comparables). Posicion: EN_RANGO.",
+      "narrativeShort": "20.1% por debajo de mediana de Marinilla",
+      "diffVsMedianCop": -58009999,
+      "diffVsMedianPct": -20.1
+    }
+  },
+  "lastSyncedAt": "2026-08-14T12:00:20.324Z",
+  "createdAt": "2026-04-30T21:04:02.378Z",
+  "updatedAt": "2026-12-01T22:00:52.152Z",
+  "publishedAt": "2026-12-01T22:00:52.178Z",
+  "locale": "es-CO",
+  "coverUrl": "https://hayexperiencia.com/media/propiedades/9231472/00.jpg",
+  "galleryUrls": [
+    "https://hayexperiencia.com/media/propiedades/9231472/00.jpg",
+    "https://hayexperiencia.com/media/propiedades/9231472/01.jpg"
+  ],
+  "wasiUrl": "https://hayexperiencia.wasi.co/inmueble/9231472",
+  "address": {
+    "id": 57081,
+    "country": "Colombia",
+    "department": "Antioquia",
+    "city": "Marinilla",
+    "neighborhood": "La Milagrosa",
+    "lat": 6.15,
+    "lng": -75.21
+  },
+  "specs": {
+    "id": 57069,
+    "areaConstruida": null,
+    "areaLote": 1660,
+    "rooms": 0,
+    "bathrooms": 0,
+    "parking": 0,
+    "floors": null,
+    "yearBuilt": null,
+    "estrato": 3
+  },
+  "features": null,
+  "financial": {
+    "id": 57069,
+    "price": "230000000",
+    "currency": "COP",
+    "administracion": null,
+    "predial": null,
+    "valorMetroCuadrado": null
+  },
+  "cover": null,
+  "gallery": [],
+  "zone": null,
+  "project": null,
+  "seo": null,
+  "localizations": []
+}

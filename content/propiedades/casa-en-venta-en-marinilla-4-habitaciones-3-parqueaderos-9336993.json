@@ -1,0 +1,119 @@
+{
+  "id": 29014,
+  "documentId": "sms2z08n2hcb0k1s6tptm63u",
+  "title": "Casa en venta en Marinilla – 4 habitaciones, 3 parqueaderos",
+  "slug": "casa-en-venta-en-marinilla-4-habitaciones-3-parqueaderos-9336993",
+  "wasiId": "9336993",
+  "type": "otro",
+  "transaction": "venta",
+  "status": "activo",
+  "description": "<p>Casa en venta en Marinilla (Oriente Antioqueño), con 4 habitaciones, 2 baños y 3 parqueaderos, estrato 3. Precio: $2.600.000.000.</p><p><strong>Características</strong></p><ul><li>4 habitaciones · 2 baños</li><li>3 parqueaderos</li><li>Estrato 3</li></ul><p><strong>Ubicación y cercanías</strong></p><p>A 2,6 km del casco urbano de Marinilla y a 2,3 km de la autopista Medellín–Bogotá, a 7,0 km del Aeropuerto José María Córdova (Rionegro).</p><p><strong>Agenda una visita</strong></p><p>Escríbenos por WhatsApp o solicita más información. Hay Experiencia, inmobiliaria del Oriente Antioqueño.</p>",
+  "shortDescription": null,
+  "video": null,
+  "tour360Url": null,
+  "enrichedData": {
+    "version": 2,
+    "proximity": {
+      "narrativeShort": "2.3km de autopista, 2.6km del casco urbano, 7.0km del aeropuerto JMC",
+      "distanceToMedellinKm": 25.8,
+      "distanceToAutopistaKm": 2.3,
+      "distanceToAirportJmcKm": 7,
+      "distanceToCascoUrbanoKm": 2.6
+    },
+    "computedAt": "2026-12-01T22:00:58.773674+00:00",
+    "disclaimer": "Estimacion referencial calculada automaticamente desde 22,499 listings de mercado. NO constituye avaluo certificado. Para avaluos legales (escrituras, garantias, juicios) consultar profesional inscrito en RAA (Ley 1673/2013).",
+    "depreciation": {
+      "yearBuilt": null,
+      "confidence": "insufficient",
+      "narrativeLong": "Wasi no tiene building_date para esta propiedad. Verificar con dueno antes de mostrar al cliente.",
+      "narrativeShort": "Sin dato de ano de construccion"
+    },
+    "republishedIn": {
+      "count": 0,
+      "domains": [],
+      "matchType": null
+    },
+    "marketActivity": {
+      "saturationLabel": "sin_data"
+    },
+    "marketBenchmark": {
+      "level": "L4",
+      "method": "comparables_jerarquicos_v2",
+      "segment": {
+        "city": "Marinilla",
+        "family": "casa",
+        "areaBand": "sin-banda",
+        "transaction": "venta",
+        "propertyType": "casa"
+      },
+      "confidence": "insufficient",
+      "comparablesCount": 0
+    },
+    "comparablesPublic": [],
+    "competitivePosition": {
+      "status": "SIN_BENCHMARK",
+      "confidence": "insufficient",
+      "narrativeLong": "Segmento muy especifico o con muestras dispersas. Mejor comparar con segmento adyacente o pricing manual con dueno.",
+      "narrativeShort": "Solo 0 comparables — sin confianza estadistica"
+    }
+  },
+  "lastSyncedAt": "2026-08-14T12:00:17.991Z",
+  "createdAt": "2026-04-30T21:04:01.867Z",
+  "updatedAt": "2026-12-01T22:00:58.911Z",
+  "publishedAt": "2026-12-01T22:00:58.935Z",
+  "locale": "es-CO",
+  "coverUrl": "https://hayexperiencia.com/media/propiedades/9336993/00.jpg",
+  "galleryUrls": [
+    "https://hayexperiencia.com/media/propiedades/9336993/00.jpg",
+    "https://hayexperiencia.com/media/propiedades/9336993/01.jpg",
+    "https://hayexperiencia.com/media/propiedades/9336993/02.jpg",
+    "https://hayexperiencia.com/media/propiedades/9336993/03.jpg",
+    "https://hayexperiencia.com/media/propiedades/9336993/04.jpg",
+    "https://hayexperiencia.com/media/propiedades/9336993/05.jpg",
+    "https://hayexperiencia.com/media/propiedades/9336993/06.jpg",
+    "https://hayexperiencia.com/media/propiedades/9336993/07.jpg",
+    "https://hayexperiencia.com/media/propiedades/9336993/08.jpg",
+    "https://hayexperiencia.com/media/propiedades/9336993/09.jpg",
+    "https://hayexperiencia.com/media/propiedades/9336993/10.jpg",
+    "https://hayexperiencia.com/media/propiedades/9336993/11.jpg",
+    "https://hayexperiencia.com/media/propiedades/9336993/12.jpg",
+    "https://hayexperiencia.com/media/propiedades/9336993/13.jpg",
+    "https://hayexperiencia.com/media/propiedades/9336993/14.jpg"
+  ],
+  "wasiUrl": null,
+  "address": {
+    "id": 57094,
+    "country": "Colombia",
+    "department": "Antioquia",
+    "city": "Marinilla",
+    "neighborhood": null,
+    "lat": 6.17,
+    "lng": -75.36
+  },
+  "specs": {
+    "id": 57082,
+    "areaConstruida": null,
+    "areaLote": null,
+    "rooms": 4,
+    "bathrooms": 2,
+    "parking": 3,
+    "floors": null,
+    "yearBuilt": null,
+    "estrato": 3
+  },
+  "features": null,
+  "financial": {
+    "id": 57082,
+    "price": "2600000000",
+    "currency": "COP",
+    "administracion": null,
+    "predial": null,
+    "valorMetroCuadrado": null
+  },
+  "cover": null,
+  "gallery": [],
+  "zone": null,
+  "project": null,
+  "seo": null,
+  "localizations": []
+}

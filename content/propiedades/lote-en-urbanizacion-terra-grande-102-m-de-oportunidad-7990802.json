@@ -1,0 +1,160 @@
+{
+  "id": 28964,
+  "documentId": "p3h402n0uyxom75agu3sfzwx",
+  "title": "🏡 Lote en Urbanización Terra Grande 🌟 102 m² de Oportunidad 🔑",
+  "slug": "lote-en-urbanizacion-terra-grande-102-m-de-oportunidad-7990802",
+  "wasiId": "7990802",
+  "type": "otro",
+  "transaction": "venta",
+  "status": "retirado",
+  "description": "<p><strong>Descripci&oacute;n:</strong><br />\n&iexcl;Construye el hogar de tus sue&ntilde;os en Terra Grande! 🌳 Este lote de <strong>102 m&sup2;</strong> est&aacute; situado en una de las urbanizaciones m&aacute;s deseadas de la zona. Con espacio ideal para una <strong>casa de dos pisos</strong>, podr&aacute;s dise&ntilde;ar cada detalle de tu nueva vida. 🛠️ Disfruta de un entorno tranquilo y seguro, con todos los servicios a tu alcance 🚰⚡.</p>\n\n<p><strong>Caracter&iacute;sticas:</strong></p>\n\n<ul>\n <li><strong>Superficie</strong>: 102 m&sup2; 📏</li>\n <li><strong>Urbanizaci&oacute;n</strong>: Terra Grande 🌟</li>\n <li><strong>Ideal para</strong>: Casa de dos pisos 🏠</li>\n <li><strong>Entorno</strong>: Seguro y tranquilo 🌳</li>\n</ul>\n\n<p>&iexcl;No pierdas esta oportunidad! Contacta ahora para m&aacute;s informaci&oacute;n y asegura tu lugar en Terra Grande. 🌅📞</p>\n",
+  "shortDescription": null,
+  "video": null,
+  "tour360Url": null,
+  "enrichedData": {
+    "version": 2,
+    "proximity": {
+      "narrativeShort": "0.9km de autopista, 0.9km del casco urbano, 5.0km del aeropuerto JMC",
+      "distanceToMedellinKm": 24.6,
+      "distanceToAutopistaKm": 0.9,
+      "distanceToAirportJmcKm": 5,
+      "distanceToCascoUrbanoKm": 0.9
+    },
+    "computedAt": "2026-12-01T22:00:29.528226+00:00",
+    "disclaimer": "Estimacion referencial calculada automaticamente desde 22,499 listings de mercado. NO constituye avaluo certificado. Para avaluos legales (escrituras, garantias, juicios) consultar profesional inscrito en RAA (Ley 1673/2013).",
+    "depreciation": {
+      "applicable": false,
+      "narrativeShort": "No aplica — es lote, no construccion"
+    },
+    "republishedIn": {
+      "count": 0,
+      "domains": [],
+      "matchType": null
+    },
+    "marketActivity": {
+      "newInLast30Days": 8,
+      "saturationLabel": "escaso",
+      "medianListingAgeMonths": 0,
+      "competitorListingsActive": 9
+    },
+    "marketBenchmark": {
+      "level": "L3",
+      "codPct": 191.4,
+      "method": "comparables_jerarquicos_v2",
+      "p25PxM2": 222500,
+      "p75PxM2": 2500000,
+      "segment": {
+        "city": "Rionegro",
+        "family": "lote",
+        "areaBand": "<500m²",
+        "transaction": "venta",
+        "propertyType": "lote"
+      },
+      "p25Price": 380000000,
+      "p75Price": 1200000000,
+      "confidence": "insufficient",
+      "medianPxM2": 633333,
+      "medianPrice": 600000000,
+      "levelCriteria": "misma ciudad, solo familia",
+      "comparablesRaw": 25,
+      "comparablesCount": 25,
+      "medianRecencyMonths": 0
+    },
+    "comparablesPublic": [
+      {
+        "pxM2": 3877551,
+        "zone": "Rionegro",
+        "price": 380000000,
+        "title": "Lote en Rionegro — RIONEGRO",
+        "areaM2": 98,
+        "distanceKm": null
+      },
+      {
+        "pxM2": 3686635,
+        "zone": "San antonio",
+        "price": 400000000,
+        "title": "Lote en Rionegro — SAN ANTONIO DE PEREIRA",
+        "areaM2": 108.5,
+        "distanceKm": null
+      },
+      {
+        "pxM2": 4063301,
+        "zone": "Rionegro",
+        "price": 380000000,
+        "title": "Lote en Rionegro — RIONEGRO",
+        "areaM2": 93.52,
+        "distanceKm": null
+      },
+      {
+        "pxM2": 3787878,
+        "zone": "Distrito 56",
+        "price": 350000000,
+        "title": "Lote en venta en Rionegro",
+        "areaM2": 92.4,
+        "distanceKm": null
+      },
+      {
+        "pxM2": 4120726,
+        "zone": "San Antonio",
+        "price": 370000000,
+        "title": "Se vende lote",
+        "areaM2": 89.79,
+        "distanceKm": null
+      }
+    ],
+    "competitivePosition": {
+      "status": "SIN_BENCHMARK",
+      "confidence": "insufficient",
+      "narrativeLong": "Segmento muy especifico o con muestras dispersas. Mejor comparar con segmento adyacente o pricing manual con dueno.",
+      "narrativeShort": "COD alto o data antigua — sin confianza estadistica"
+    }
+  },
+  "lastSyncedAt": "2026-05-04T12:00:13.194Z",
+  "createdAt": "2026-04-30T21:04:03.499Z",
+  "updatedAt": "2026-12-01T22:00:29.828Z",
+  "publishedAt": "2026-12-01T22:00:29.853Z",
+  "locale": "es-CO",
+  "coverUrl": "https://hayexperiencia.com/media/propiedades/7990802/00.jpg",
+  "galleryUrls": [
+    "https://hayexperiencia.com/media/propiedades/7990802/00.jpg",
+    "https://hayexperiencia.com/media/propiedades/7990802/01.jpg",
+    "https://hayexperiencia.com/media/propiedades/7990802/02.jpg",
+    "https://hayexperiencia.com/media/propiedades/7990802/03.jpg"
+  ],
+  "wasiUrl": null,
+  "address": {
+    "id": 57044,
+    "country": "Colombia",
+    "department": "Antioquia",
+    "city": "Rionegro",
+    "neighborhood": "Llano Grande",
+    "lat": 6.15,
+    "lng": -75.38
+  },
+  "specs": {
+    "id": 57032,
+    "areaConstruida": 102,
+    "areaLote": 102,
+    "rooms": 0,
+    "bathrooms": 0,
+    "parking": 0,
+    "floors": null,
+    "yearBuilt": null,
+    "estrato": null
+  },
+  "features": null,
+  "financial": {
+    "id": 57032,
+    "price": "400000000",
+    "currency": "COP",
+    "administracion": null,
+    "predial": null,
+    "valorMetroCuadrado": null
+  },
+  "cover": null,
+  "gallery": [],
+  "zone": null,
+  "project": null,
+  "seo": null,
+  "localizations": []
+}

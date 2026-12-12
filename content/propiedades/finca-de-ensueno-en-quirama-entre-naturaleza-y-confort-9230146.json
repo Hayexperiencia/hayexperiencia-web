@@ -1,0 +1,169 @@
+{
+  "id": 28999,
+  "documentId": "icq75bz5ypnm4ysi3fmnofc1",
+  "title": "░▒▓ 🏡Finca de Ensueño en Quirama |Entre Naturaleza y Confort! 🌿 ▓▒░",
+  "slug": "finca-de-ensueno-en-quirama-entre-naturaleza-y-confort-9230146",
+  "wasiId": "9230146",
+  "type": "finca",
+  "transaction": "venta",
+  "status": "retirado",
+  "description": "<p>░▒▓ 🏡&nbsp;| Finca de Ensue&ntilde;o en Quirama | &iexcl;Entre Naturaleza y Confort! 🌿&nbsp;▓▒░</p>\n\n<p>&iexcl;Vive el encanto del oriente antioque&ntilde;o en esta espectacular <strong>Finca - Casa de Campo</strong>! 🌄✨ Ubicada en la <strong>vereda Quirama</strong>, perteneciente al <strong>Municipio de El Carmen de Viboral</strong>, esta propiedad lo tiene todo para disfrutar, vivir o invertir.</p>\n\n<p>📍 A tan solo:<br />\n🚗 10 min de El Carmen de Viboral<br />\n🚗 10 min de San Antonio de Pereira<br />\n🚗 15 min de Llanogrande<br />\n✈️ 20 min del Aeropuerto Jos&eacute; Mar&iacute;a C&oacute;rdova<br />\n🏙️ 60 min de Medell&iacute;n</p>\n\n<p>🏡 <strong>Casa Principal de 2 pisos:</strong><br />\n🔹 <em>Primer piso:</em></p>\n\n<ul>\n <li>\n <p>Sala, cocina y comedor integrados</p>\n </li>\n <li>\n <p>Ba&ntilde;o social</p>\n </li>\n <li>\n <p>1 habitaci&oacute;n peque&ntilde;a con cama sencilla</p>\n </li>\n <li>\n <p>1 habitaci&oacute;n grande con cama doble y ba&ntilde;o privado</p>\n </li>\n</ul>\n\n<p>🔹 <em>Segundo piso:</em></p>\n\n<ul>\n <li>\n <p>1 habitaci&oacute;n con cama doble, ba&ntilde;o y vestier</p>\n </li>\n <li>\n <p>1 habitaci&oacute;n con dos camas sencillas, ba&ntilde;o y cl&oacute;set</p>\n </li>\n <li>\n <p>1 habitaci&oacute;n adicional con dos camas sencillas</p>\n </li>\n <li>\n <p>Espacio social con sof&aacute; cama</p>\n </li>\n</ul>\n\n<p>🍸 <strong>Casa accesoria tipo sal&oacute;n social</strong> con bar y sala para reuniones o actividades</p>\n\n<p>🌳 <strong>Zona exterior:</strong></p>\n\n<ul>\n <li>\n <p>Juegos infantiles: brinca brinca, casa de ni&ntilde;os, columpios</p>\n </li>\n <li>\n <p><strong>Amplia zona verde</strong> para eventos y actividades al aire libre</p>\n </li>\n</ul>\n\n<p>📐 <strong>&Aacute;rea total del lote: 3.700 m&sup2;</strong><br />\n🏠 <strong>&Aacute;rea construida: 300 m&sup2;</strong></p>\n\n<p>💰 <strong>Precio: $1.850 millones COP</strong> &mdash; &iexcl;Una inversi&oacute;n de alto valor en una zona con gran proyecci&oacute;n! 📈</p>\n\n<p>✅ Ideal para casa de descanso, finca tur&iacute;stica, eventos o alquiler vacacional<br />\n✅ Entorno natural y tranquilo, pero cerca de todo</p>\n\n<p>📲 &iexcl;Cont&aacute;ctanos para agendar visita y conocer esta joya campestre en Quirama! 🌿🏡💫</p>\n",
+  "shortDescription": null,
+  "video": null,
+  "tour360Url": null,
+  "enrichedData": {
+    "version": 2,
+    "proximity": {
+      "narrativeShort": "5.5km de autopista, 6.8km del casco urbano, 12.6km del aeropuerto JMC",
+      "distanceToMedellinKm": 30.2,
+      "distanceToAutopistaKm": 5.5,
+      "distanceToAirportJmcKm": 12.6,
+      "distanceToCascoUrbanoKm": 6.8
+    },
+    "computedAt": "2026-12-01T22:00:50.890933+00:00",
+    "disclaimer": "Estimacion referencial calculada automaticamente desde 22,499 listings de mercado. NO constituye avaluo certificado. Para avaluos legales (escrituras, garantias, juicios) consultar profesional inscrito en RAA (Ley 1673/2013).",
+    "depreciation": {
+      "yearBuilt": null,
+      "confidence": "insufficient",
+      "narrativeLong": "Wasi no tiene building_date para esta propiedad. Verificar con dueno antes de mostrar al cliente.",
+      "narrativeShort": "Sin dato de ano de construccion"
+    },
+    "republishedIn": {
+      "count": 0,
+      "domains": [],
+      "matchType": null
+    },
+    "marketActivity": {
+      "newInLast30Days": 1,
+      "saturationLabel": "escaso",
+      "medianListingAgeMonths": 0,
+      "competitorListingsActive": 1
+    },
+    "marketBenchmark": {
+      "level": "L3",
+      "codPct": 24.4,
+      "method": "comparables_jerarquicos_v2",
+      "p25PxM2": 626666,
+      "p75PxM2": 967823,
+      "segment": {
+        "city": "La Ceja",
+        "family": "campestre",
+        "areaBand": "3-6k m²",
+        "transaction": "venta",
+        "propertyType": "finca"
+      },
+      "p25Price": 2700000000,
+      "p75Price": 3000000000,
+      "confidence": "insufficient",
+      "medianPxM2": 933333,
+      "medianPrice": 2800000000,
+      "levelCriteria": "misma ciudad, solo familia",
+      "comparablesRaw": 4,
+      "comparablesCount": 3,
+      "medianRecencyMonths": 0
+    },
+    "comparablesPublic": [
+      {
+        "pxM2": 933333,
+        "zone": "La ceja",
+        "price": 2800000000,
+        "title": "Finca en La Ceja — LA CEJA",
+        "areaM2": 3000,
+        "distanceKm": null
+      },
+      {
+        "pxM2": 1002313,
+        "zone": "La ceja",
+        "price": 2600000000,
+        "title": "Finca en La Ceja — LA CEJA",
+        "areaM2": 2594,
+        "distanceKm": null
+      },
+      {
+        "pxM2": 13200000,
+        "zone": "La ceja",
+        "price": 3300000000,
+        "title": "Finca en La Ceja — LA CEJA",
+        "areaM2": 250,
+        "distanceKm": null
+      },
+      {
+        "pxM2": 320000,
+        "zone": "La ceja",
+        "price": 3200000000,
+        "title": "Finca en La Ceja — LA CEJA",
+        "areaM2": 10000,
+        "distanceKm": null
+      }
+    ],
+    "competitivePosition": {
+      "status": "SIN_BENCHMARK",
+      "confidence": "insufficient",
+      "narrativeLong": "Segmento muy especifico o con muestras dispersas. Mejor comparar con segmento adyacente o pricing manual con dueno.",
+      "narrativeShort": "COD alto o data antigua — sin confianza estadistica"
+    }
+  },
+  "lastSyncedAt": "2026-05-04T12:00:09.677Z",
+  "createdAt": "2026-04-30T21:04:02.412Z",
+  "updatedAt": "2026-12-01T22:00:51.145Z",
+  "publishedAt": "2026-12-01T22:00:51.173Z",
+  "locale": "es-CO",
+  "coverUrl": "https://hayexperiencia.com/media/propiedades/9230146/00.jpg",
+  "galleryUrls": [
+    "https://hayexperiencia.com/media/propiedades/9230146/00.jpg",
+    "https://hayexperiencia.com/media/propiedades/9230146/01.jpg",
+    "https://hayexperiencia.com/media/propiedades/9230146/02.jpg",
+    "https://hayexperiencia.com/media/propiedades/9230146/03.jpg",
+    "https://hayexperiencia.com/media/propiedades/9230146/04.jpg",
+    "https://hayexperiencia.com/media/propiedades/9230146/05.jpg",
+    "https://hayexperiencia.com/media/propiedades/9230146/06.jpg",
+    "https://hayexperiencia.com/media/propiedades/9230146/07.jpg",
+    "https://hayexperiencia.com/media/propiedades/9230146/08.jpg",
+    "https://hayexperiencia.com/media/propiedades/9230146/09.jpg",
+    "https://hayexperiencia.com/media/propiedades/9230146/10.jpg",
+    "https://hayexperiencia.com/media/propiedades/9230146/11.jpg",
+    "https://hayexperiencia.com/media/propiedades/9230146/12.jpg",
+    "https://hayexperiencia.com/media/propiedades/9230146/13.jpg",
+    "https://hayexperiencia.com/media/propiedades/9230146/14.jpg",
+    "https://hayexperiencia.com/media/propiedades/9230146/15.jpg",
+    "https://hayexperiencia.com/media/propiedades/9230146/16.jpg",
+    "https://hayexperiencia.com/media/propiedades/9230146/17.jpg",
+    "https://hayexperiencia.com/media/propiedades/9230146/18.jpg"
+  ],
+  "wasiUrl": null,
+  "address": {
+    "id": 57079,
+    "country": "Colombia",
+    "department": "Antioquia",
+    "city": "La Ceja",
+    "neighborhood": "Quirama",
+    "lat": 6.06,
+    "lng": -75.38
+  },
+  "specs": {
+    "id": 57067,
+    "areaConstruida": 300,
+    "areaLote": 3700,
+    "rooms": 5,
+    "bathrooms": 4,
+    "parking": 0,
+    "floors": null,
+    "yearBuilt": null,
+    "estrato": 4
+  },
+  "features": null,
+  "financial": {
+    "id": 57067,
+    "price": "1850000000",
+    "currency": "COP",
+    "administracion": null,
+    "predial": null,
+    "valorMetroCuadrado": null
+  },
+  "cover": null,
+  "gallery": [],
+  "zone": null,
+  "project": null,
+  "seo": null,
+  "localizations": []
+}

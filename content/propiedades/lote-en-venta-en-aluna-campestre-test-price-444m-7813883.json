@@ -1,0 +1,169 @@
+{
+  "id": 28959,
+  "documentId": "ey3nfxuwvuyc35mep6r15zqr",
+  "title": "Lote en venta en Aluna Campestre TEST PRICE 444M",
+  "slug": "lote-en-venta-en-aluna-campestre-test-price-444m-7813883",
+  "wasiId": "7813883",
+  "type": "lote",
+  "transaction": "venta",
+  "status": "activo",
+  "description": "<p>Lote campestre de 2.500 m&sup2; en venta en Aluna Campestre, sector Campo Alegre, Marinilla (Oriente Antioque&ntilde;o). Parcelaci&oacute;n con amplias zonas comunes y entorno natural, ideal para construir vivienda campestre o invertir. Estrato 3. Precio: 44.000.000.</p>\n\n<p><strong>Caracter&iacute;sticas</strong></p>\n\n<ul>\n <li>&Aacute;rea del lote: 2.500 m&sup2;</li>\n <li>Estrato 3</li>\n <li>Porter&iacute;a 24/7</li>\n <li>Sal&oacute;n club house</li>\n <li>Sendero ecol&oacute;gico de aproximadamente 12 km con miradores</li>\n <li>Espacio de coworking</li>\n <li>V&iacute;as pavimentadas e iluminaci&oacute;n en v&iacute;as p&uacute;blicas</li>\n <li>Puente de madera y maloca (centro de meditaci&oacute;n)</li>\n</ul>\n\n<p><strong>Ubicaci&oacute;n y cercan&iacute;as</strong></p>\n\n<p>A 2,8 km del casco urbano de Marinilla, a 2,8 km de la autopista Medell&iacute;n&ndash;Bogot&aacute;, a 10,4 km del Aeropuerto Jos&eacute; Mar&iacute;a C&oacute;rdova (Rionegro). Con conexi&oacute;n directa hacia Medell&iacute;n por la autopista.</p>\n\n<p><strong>Precio frente al mercado</strong></p>\n\n<p>El precio est&aacute; en l&iacute;nea con la mediana de lotes comparables en Marinilla, sustentable con datos de mercado. Estimaci&oacute;n referencial de mercado a junio de 2026, calculada con inmuebles comparables del Oriente Antioque&ntilde;o; no constituye aval&uacute;o certificado (Ley 1673/2013).</p>\n\n<p><strong>Agenda una visita</strong></p>\n\n<p>Escr&iacute;benos por WhatsApp o solicita m&aacute;s informaci&oacute;n. Hay Experiencia, inmobiliaria del Oriente Antioque&ntilde;o.</p>\n",
+  "shortDescription": null,
+  "video": null,
+  "tour360Url": null,
+  "enrichedData": {
+    "version": 2,
+    "proximity": {
+      "narrativeShort": "2.8km de autopista, 2.8km del casco urbano, 10.4km del aeropuerto JMC",
+      "distanceToMedellinKm": 29.7,
+      "distanceToAutopistaKm": 2.8,
+      "distanceToAirportJmcKm": 10.4,
+      "distanceToCascoUrbanoKm": 2.8
+    },
+    "computedAt": "2026-12-01T22:00:26.458816+00:00",
+    "disclaimer": "Estimacion referencial calculada automaticamente desde 22,499 listings de mercado. NO constituye avaluo certificado. Para avaluos legales (escrituras, garantias, juicios) consultar profesional inscrito en RAA (Ley 1673/2013).",
+    "depreciation": {
+      "applicable": false,
+      "narrativeShort": "No aplica — es lote, no construccion"
+    },
+    "republishedIn": {
+      "count": 0,
+      "domains": [],
+      "matchType": null
+    },
+    "marketActivity": {
+      "newInLast30Days": 23,
+      "saturationLabel": "moderado",
+      "medianListingAgeMonths": 0,
+      "competitorListingsActive": 23
+    },
+    "marketBenchmark": {
+      "level": "L1",
+      "codPct": 23.9,
+      "method": "comparables_jerarquicos_v2",
+      "p25PxM2": 105086,
+      "p75PxM2": 150000,
+      "segment": {
+        "city": "Marinilla",
+        "family": "lote",
+        "areaBand": "1.5-3k m²",
+        "transaction": "venta",
+        "propertyType": "lote"
+      },
+      "p25Price": 250000000,
+      "p75Price": 400000000,
+      "confidence": "medium",
+      "medianPxM2": 118413,
+      "medianPrice": 370000000,
+      "levelCriteria": "radio 8km + area ±40%",
+      "comparablesRaw": 9,
+      "comparablesCount": 9,
+      "medianRecencyMonths": 0
+    },
+    "comparablesPublic": [
+      {
+        "pxM2": 164000,
+        "zone": "Vereda Campo Alegre",
+        "price": 410000000,
+        "title": "476 - LOTE ALUNA CAMPESTRE",
+        "areaM2": 2500,
+        "distanceKm": 1.9
+      },
+      {
+        "pxM2": 150000,
+        "zone": "Las Mercedes",
+        "price": 362550000,
+        "title": "Se venden lotes vereda las mercedes",
+        "areaM2": 2417,
+        "distanceKm": 3
+      },
+      {
+        "pxM2": 97500,
+        "zone": "Las Mercedes",
+        "price": 195000000,
+        "title": "LOTES UBICADOS EN MARINILLA, VEREDA LAS MERCEDES",
+        "areaM2": 2000,
+        "distanceKm": 3.2
+      },
+      {
+        "pxM2": 105086,
+        "zone": "Vereda Aldana",
+        "price": 250000000,
+        "title": "Venta Lote Vereda Aldana",
+        "areaM2": 2379,
+        "distanceKm": 5.1
+      },
+      {
+        "pxM2": 114011,
+        "zone": "VEREDA EL SOCORRO",
+        "price": 380000000,
+        "title": "LOTES PROYECTO EL ROBLE",
+        "areaM2": 3333,
+        "distanceKm": 3.9
+      }
+    ],
+    "competitivePosition": {
+      "status": "ALTO",
+      "confidence": "medium",
+      "pxM2Market": 118413,
+      "pxM2Property": 177600,
+      "narrativeLong": "Esta propiedad esta 50.0% sobre la mediana del segmento (lote 1.5-3k m² Marinilla, 9 comparables). Posicion: ALTO.",
+      "narrativeShort": "50.0% sobre mediana de Marinilla",
+      "diffVsMedianCop": 147967500,
+      "diffVsMedianPct": 50
+    }
+  },
+  "lastSyncedAt": "2026-08-14T12:00:27.464Z",
+  "createdAt": "2026-04-30T21:04:03.607Z",
+  "updatedAt": "2026-12-01T22:00:26.756Z",
+  "publishedAt": "2026-12-01T22:00:26.780Z",
+  "locale": "es-CO",
+  "coverUrl": "https://hayexperiencia.com/media/propiedades/7813883/00.jpg",
+  "galleryUrls": [
+    "https://hayexperiencia.com/media/propiedades/7813883/00.jpg",
+    "https://hayexperiencia.com/media/propiedades/7813883/01.jpg",
+    "https://hayexperiencia.com/media/propiedades/7813883/02.jpg",
+    "https://hayexperiencia.com/media/propiedades/7813883/03.jpg",
+    "https://hayexperiencia.com/media/propiedades/7813883/04.jpg",
+    "https://hayexperiencia.com/media/propiedades/7813883/05.jpg",
+    "https://hayexperiencia.com/media/propiedades/7813883/06.jpg",
+    "https://hayexperiencia.com/media/propiedades/7813883/07.jpg",
+    "https://hayexperiencia.com/media/propiedades/7813883/08.jpg"
+  ],
+  "wasiUrl": null,
+  "address": {
+    "id": 57039,
+    "country": "Colombia",
+    "department": "Antioquia",
+    "city": "Marinilla",
+    "neighborhood": "Campo Alegre",
+    "lat": 6.15,
+    "lng": -75.33
+  },
+  "specs": {
+    "id": 57027,
+    "areaConstruida": 2500,
+    "areaLote": 2500,
+    "rooms": 0,
+    "bathrooms": 0,
+    "parking": 0,
+    "floors": null,
+    "yearBuilt": null,
+    "estrato": 3
+  },
+  "features": null,
+  "financial": {
+    "id": 57027,
+    "price": "444000000",
+    "currency": "COP",
+    "administracion": null,
+    "predial": null,
+    "valorMetroCuadrado": null
+  },
+  "cover": null,
+  "gallery": [],
+  "zone": null,
+  "project": null,
+  "seo": null,
+  "localizations": []
+}

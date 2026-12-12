@@ -1,0 +1,169 @@
+{
+  "id": 28954,
+  "documentId": "qjp8tady6yn99q08mvbdvhlk",
+  "title": "Lote en venta en Chaparral, Guarne – 3.000 m²",
+  "slug": "lote-en-venta-en-chaparral-guarne-3-000-m-7630547",
+  "wasiId": "7630547",
+  "type": "lote",
+  "transaction": "venta",
+  "status": "activo",
+  "description": "<p>Lote de 3.000 m² en venta en la Vereda El Chaparral (sector Juan XXIII), Guarne (Oriente Antioqueño), con escrituras individuales y servicios de agua y luz disponibles. Cuenta con un galpón contiguo con capacidad para 400 gallinas, ideal para construir vivienda o desarrollar un proyecto agrícola. Precio: $300.000.000.</p><p><strong>Características</strong></p><ul><li>Área del lote: 3.000 m²</li><li>Escrituras individuales</li><li>Servicios de agua y luz disponibles</li><li>Dos fuentes de agua, con posibilidad de hacer pozo</li><li>Galpón contiguo con capacidad para 400 gallinas</li><li>Zona segura y tranquila | Tienda cercana</li><li>A 1 km de camino destapado; vía de acceso a pavimentar este año</li><li>Uso: vivienda campestre / proyecto agrícola</li></ul><p><strong>Ubicación y cercanías</strong></p><p>A 6,9 km del casco urbano de Guarne, a 6,9 km de la autopista Medellín–Bogotá, a 10,1 km del Aeropuerto José María Córdova (Rionegro). Con conexión directa hacia Medellín por la autopista.</p><p><strong>Precio frente al mercado</strong></p><p>Su precio se ubica por debajo de la mediana de lotes comparables en Guarne, lo que representa una oportunidad de compra. Estimación referencial de mercado a junio de 2026, calculada con inmuebles comparables del Oriente Antioqueño; no constituye avalúo certificado (Ley 1673/2013).</p><p><strong>Agenda una visita</strong></p><p>Escríbenos por WhatsApp o solicita más información. Hay Experiencia, inmobiliaria del Oriente Antioqueño.</p>",
+  "shortDescription": null,
+  "video": null,
+  "tour360Url": null,
+  "enrichedData": {
+    "version": 2,
+    "proximity": {
+      "narrativeShort": "6.9km de autopista, 6.9km del casco urbano, 10.1km del aeropuerto JMC",
+      "distanceToMedellinKm": 21.1,
+      "distanceToAutopistaKm": 6.9,
+      "distanceToAirportJmcKm": 10.1,
+      "distanceToCascoUrbanoKm": 6.9
+    },
+    "computedAt": "2026-12-01T22:00:23.554678+00:00",
+    "disclaimer": "Estimacion referencial calculada automaticamente desde 22,499 listings de mercado. NO constituye avaluo certificado. Para avaluos legales (escrituras, garantias, juicios) consultar profesional inscrito en RAA (Ley 1673/2013).",
+    "depreciation": {
+      "applicable": false,
+      "narrativeShort": "No aplica — es lote, no construccion"
+    },
+    "republishedIn": {
+      "count": 0,
+      "domains": [],
+      "matchType": null
+    },
+    "marketActivity": {
+      "newInLast30Days": 28,
+      "saturationLabel": "moderado",
+      "medianListingAgeMonths": 0,
+      "competitorListingsActive": 28
+    },
+    "marketBenchmark": {
+      "level": "L1",
+      "codPct": 12.7,
+      "method": "comparables_jerarquicos_v2",
+      "p25PxM2": 91638,
+      "p75PxM2": 104459,
+      "segment": {
+        "city": "Guarne",
+        "family": "lote",
+        "areaBand": "3-6k m²",
+        "transaction": "venta",
+        "propertyType": "lote"
+      },
+      "p25Price": 307500000,
+      "p75Price": 409000000,
+      "confidence": "medium",
+      "medianPxM2": 93829,
+      "medianPrice": 355000000,
+      "levelCriteria": "radio 8km + area ±40%",
+      "comparablesRaw": 9,
+      "comparablesCount": 8,
+      "medianRecencyMonths": 0
+    },
+    "comparablesPublic": [
+      {
+        "pxM2": 92537,
+        "zone": "Parcelación Porvenir",
+        "price": 310000000,
+        "title": "Se vende lote Parcelación Porvenir",
+        "areaM2": 3350,
+        "distanceKm": 3.3
+      },
+      {
+        "pxM2": 89338,
+        "zone": "La porquera",
+        "price": 300000000,
+        "title": "Venta Lote San Vicente",
+        "areaM2": 3358,
+        "distanceKm": 3.4
+      },
+      {
+        "pxM2": 92405,
+        "zone": "Parcelación Porvenir",
+        "price": 320000000,
+        "title": "Venta lote Parcelación Porvenir",
+        "areaM2": 3463,
+        "distanceKm": 3.3
+      },
+      {
+        "pxM2": 100000,
+        "zone": "VEREDA CHAPARRAL",
+        "price": 400000000,
+        "title": "LOTE EN VENTA VEREDA CHAPARRAL",
+        "areaM2": 4000,
+        "distanceKm": 2.8
+      },
+      {
+        "pxM2": 130446,
+        "zone": "Vereda La Hondita",
+        "price": 500000000,
+        "title": "LOTE EN VENTA VEREDA LA HONDITA",
+        "areaM2": 3833,
+        "distanceKm": 5.5
+      }
+    ],
+    "competitivePosition": {
+      "status": "EN_RANGO",
+      "confidence": "medium",
+      "pxM2Market": 93829,
+      "pxM2Property": 100000,
+      "narrativeLong": "Esta propiedad esta 6.6% sobre la mediana del segmento (lote 3-6k m² Guarne, 8 comparables). Posicion: EN_RANGO.",
+      "narrativeShort": "6.6% sobre mediana de Guarne",
+      "diffVsMedianCop": 18513000,
+      "diffVsMedianPct": 6.6
+    }
+  },
+  "lastSyncedAt": "2026-08-14T12:00:28.153Z",
+  "createdAt": "2026-04-30T21:04:03.749Z",
+  "updatedAt": "2026-12-01T22:00:23.825Z",
+  "publishedAt": "2026-12-01T22:00:23.865Z",
+  "locale": "es-CO",
+  "coverUrl": "https://hayexperiencia.com/media/propiedades/7630547/00.jpg",
+  "galleryUrls": [
+    "https://hayexperiencia.com/media/propiedades/7630547/00.jpg",
+    "https://hayexperiencia.com/media/propiedades/7630547/01.jpg",
+    "https://hayexperiencia.com/media/propiedades/7630547/02.jpg",
+    "https://hayexperiencia.com/media/propiedades/7630547/03.jpg",
+    "https://hayexperiencia.com/media/propiedades/7630547/04.jpg",
+    "https://hayexperiencia.com/media/propiedades/7630547/05.jpg",
+    "https://hayexperiencia.com/media/propiedades/7630547/06.jpg",
+    "https://hayexperiencia.com/media/propiedades/7630547/07.jpg",
+    "https://hayexperiencia.com/media/propiedades/7630547/08.jpg"
+  ],
+  "wasiUrl": null,
+  "address": {
+    "id": 57034,
+    "country": "Colombia",
+    "department": "Antioquia",
+    "city": "Guarne",
+    "neighborhood": "Chaparral",
+    "lat": 6.25,
+    "lng": -75.39
+  },
+  "specs": {
+    "id": 57022,
+    "areaConstruida": null,
+    "areaLote": 3000,
+    "rooms": 0,
+    "bathrooms": 0,
+    "parking": 0,
+    "floors": null,
+    "yearBuilt": null,
+    "estrato": null
+  },
+  "features": null,
+  "financial": {
+    "id": 57022,
+    "price": "300000000",
+    "currency": "COP",
+    "administracion": null,
+    "predial": null,
+    "valorMetroCuadrado": null
+  },
+  "cover": null,
+  "gallery": [],
+  "zone": null,
+  "project": null,
+  "seo": null,
+  "localizations": []
+}

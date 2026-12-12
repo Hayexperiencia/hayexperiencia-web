@@ -1,0 +1,171 @@
+{
+  "id": 28998,
+  "documentId": "m094k37ml1w9t1wa10e6pt9m",
+  "title": "░▒▓ 🌳 | Lote de 5.000 m² en La Clara | ¡A 10 min de Guarne! 🛣️ ▓▒░",
+  "slug": "lote-de-5-000-m-en-la-clara-a-10-min-de-guarne-9227047",
+  "wasiId": "9227047",
+  "type": "lote",
+  "transaction": "venta",
+  "status": "retirado",
+  "description": "<p>░▒▓ 🌳&nbsp;|&nbsp;Lote de 5.000 m&sup2; en La Clara | &iexcl;A 10 min de Guarne! 🛣️&nbsp;▓▒░</p>\n\n<p>&iexcl;Tu lugar ideal para construir en el oriente antioque&ntilde;o! 🏡🌿 Este espectacular <strong>lote de 5.000 m&sup2;</strong> se encuentra en <strong>La Clara</strong>, dentro de una <strong>unidad abierta con portada</strong>, lo que garantiza seguridad, privacidad y f&aacute;cil acceso, sin cuotas de administraci&oacute;n. 🙌🚪</p>\n\n<p>📸 <strong>Fotos recientes (23 de mayo 2025)</strong> muestran su excelente estado y entorno natural. Perfecto para proyectos residenciales, vacacionales o de inversi&oacute;n. 🌄🌱</p>\n\n<p>🚗 <strong>Ubicaci&oacute;n privilegiada</strong>:<br />\n✅ A solo <strong>10 minutos desde Guarne</strong><br />\n✅ Acceso inmediato desde la <strong>Autopista Medell&iacute;n&ndash;Bogot&aacute;</strong></p>\n\n<p>💰 <strong>Valor: $700 millones COP &mdash; negociables</strong> 💸<br />\n&iexcl;Gran oportunidad de adquirir un lote amplio y vers&aacute;til, con alto potencial de valorizaci&oacute;n! 📈</p>\n\n<p>✅ Terreno plano y aprovechable<br />\n✅ Clima fresco y zona tranquila<br />\n✅ En unidad abierta con portada (sin administraci&oacute;n)</p>\n\n<p>📌 &iexcl;Un espacio perfecto para tu casa campestre, finca de descanso o desarrollo eco-tur&iacute;stico!</p>\n\n<p>📲 Cont&aacute;ctanos para m&aacute;s detalles o agendar visita. &iexcl;Este lote lo tiene todo! 🏡💬</p>\n",
+  "shortDescription": null,
+  "video": null,
+  "tour360Url": null,
+  "enrichedData": {
+    "version": 2,
+    "proximity": {
+      "narrativeShort": "2.0km de autopista, 2.0km del casco urbano, 11.7km del aeropuerto JMC",
+      "distanceToMedellinKm": 16.9,
+      "distanceToAutopistaKm": 2,
+      "distanceToAirportJmcKm": 11.7,
+      "distanceToCascoUrbanoKm": 2
+    },
+    "computedAt": "2026-12-01T22:00:50.378400+00:00",
+    "disclaimer": "Estimacion referencial calculada automaticamente desde 22,499 listings de mercado. NO constituye avaluo certificado. Para avaluos legales (escrituras, garantias, juicios) consultar profesional inscrito en RAA (Ley 1673/2013).",
+    "depreciation": {
+      "applicable": false,
+      "narrativeShort": "No aplica — es lote, no construccion"
+    },
+    "republishedIn": {
+      "count": 1,
+      "domains": [
+        "inmodeloriente.com"
+      ],
+      "matchType": "shared_listing"
+    },
+    "marketActivity": {
+      "newInLast30Days": 28,
+      "saturationLabel": "moderado",
+      "medianListingAgeMonths": 0,
+      "competitorListingsActive": 28
+    },
+    "marketBenchmark": {
+      "level": "L2",
+      "codPct": 25.9,
+      "method": "comparables_jerarquicos_v2",
+      "p25PxM2": 85121,
+      "p75PxM2": 133333,
+      "segment": {
+        "city": "Guarne",
+        "family": "lote",
+        "areaBand": "3-6k m²",
+        "transaction": "venta",
+        "propertyType": "lote"
+      },
+      "p25Price": 405000000,
+      "p75Price": 700000000,
+      "confidence": "low",
+      "medianPxM2": 120000,
+      "medianPrice": 490000000,
+      "levelCriteria": "misma ciudad + area ±50%",
+      "comparablesRaw": 25,
+      "comparablesCount": 21,
+      "medianRecencyMonths": 0
+    },
+    "comparablesPublic": [
+      {
+        "pxM2": 78000,
+        "zone": "VEREDA GARRIDO",
+        "price": 390000000,
+        "title": "LOTE EN VENTA VEREDA GARRIDO",
+        "areaM2": 5000,
+        "distanceKm": null
+      },
+      {
+        "pxM2": 140000,
+        "zone": "  VEREDA LA CLARA",
+        "price": 700000000,
+        "title": "EN VENTA LOTE VEREDA LA CLARA",
+        "areaM2": 5000,
+        "distanceKm": null
+      },
+      {
+        "pxM2": 140000,
+        "zone": "  VEREDA LA CLARA",
+        "price": 700000000,
+        "title": "LOTE EN VENTA VEREDA LA CLARA",
+        "areaM2": 5000,
+        "distanceKm": null
+      },
+      {
+        "pxM2": 400000,
+        "zone": "Centro Plaza",
+        "price": 2000000000,
+        "title": "LOTE SEMI URBANO EN EL SECTOR DE CENTRO PLAZA",
+        "areaM2": 5000,
+        "distanceKm": null
+      },
+      {
+        "pxM2": 98000,
+        "zone": "Vereda MontaÑez",
+        "price": 490000000,
+        "title": "VENTA DE LOTE VEREDA MONTAÑEZ, GUARNE",
+        "areaM2": 5000,
+        "distanceKm": null
+      }
+    ],
+    "competitivePosition": {
+      "status": "ALTO",
+      "confidence": "low",
+      "pxM2Market": 120000,
+      "pxM2Property": 140000,
+      "narrativeLong": "Esta propiedad esta 16.7% sobre la mediana del segmento (lote 3-6k m² Guarne, 21 comparables). Posicion: ALTO.",
+      "narrativeShort": "16.7% sobre mediana de Guarne",
+      "diffVsMedianCop": 100000000,
+      "diffVsMedianPct": 16.7
+    }
+  },
+  "lastSyncedAt": "2026-05-04T12:00:09.795Z",
+  "createdAt": "2026-04-30T21:04:02.442Z",
+  "updatedAt": "2026-12-01T22:00:50.602Z",
+  "publishedAt": "2026-12-01T22:00:50.623Z",
+  "locale": "es-CO",
+  "coverUrl": "https://hayexperiencia.com/media/propiedades/9227047/00.jpg",
+  "galleryUrls": [
+    "https://hayexperiencia.com/media/propiedades/9227047/00.jpg",
+    "https://hayexperiencia.com/media/propiedades/9227047/01.jpg",
+    "https://hayexperiencia.com/media/propiedades/9227047/02.jpg",
+    "https://hayexperiencia.com/media/propiedades/9227047/03.jpg",
+    "https://hayexperiencia.com/media/propiedades/9227047/04.jpg",
+    "https://hayexperiencia.com/media/propiedades/9227047/05.jpg",
+    "https://hayexperiencia.com/media/propiedades/9227047/06.jpg",
+    "https://hayexperiencia.com/media/propiedades/9227047/07.jpg",
+    "https://hayexperiencia.com/media/propiedades/9227047/08.jpg"
+  ],
+  "wasiUrl": null,
+  "address": {
+    "id": 57078,
+    "country": "Colombia",
+    "department": "Antioquia",
+    "city": "Guarne",
+    "neighborhood": "La Clara",
+    "lat": 6.27,
+    "lng": -75.43
+  },
+  "specs": {
+    "id": 57066,
+    "areaConstruida": null,
+    "areaLote": 5000,
+    "rooms": 0,
+    "bathrooms": 0,
+    "parking": 0,
+    "floors": null,
+    "yearBuilt": null,
+    "estrato": null
+  },
+  "features": null,
+  "financial": {
+    "id": 57066,
+    "price": "700000000",
+    "currency": "COP",
+    "administracion": null,
+    "predial": null,
+    "valorMetroCuadrado": null
+  },
+  "cover": null,
+  "gallery": [],
+  "zone": null,
+  "project": null,
+  "seo": null,
+  "localizations": []
+}

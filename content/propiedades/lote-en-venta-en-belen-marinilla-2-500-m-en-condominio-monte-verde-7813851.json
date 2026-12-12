@@ -1,0 +1,165 @@
+{
+  "id": 28958,
+  "documentId": "kqls9aca5yywxdhtakzul4aa",
+  "title": "Lote en venta en Belén, Marinilla – 2.500 m² en condominio Monte Verde",
+  "slug": "lote-en-venta-en-belen-marinilla-2-500-m-en-condominio-monte-verde-7813851",
+  "wasiId": "7813851",
+  "type": "lote",
+  "transaction": "venta",
+  "status": "activo",
+  "description": "<p>Lote de 2.500 m² en venta en el sector Belén, Marinilla (Oriente Antioqueño), dentro del condominio campestre Monte Verde. Terreno en un proyecto cerrado con portería 24 horas, zonas comunes y bosque nativo, ideal para construir vivienda campestre. Estrato 4. Precio: $620.000.000.</p><p><strong>Características</strong></p><ul><li>Área del lote: 2.500 m²</li><li>Estrato 4</li><li>En condominio Monte Verde (62 lotes)</li><li>Redes de servicios subterráneas</li><li>Portería 24 horas</li><li>Gimnasio semidotado y cancha de tenis</li><li>Vías pavimentadas y acceso fácil</li><li>Bosque nativo</li></ul><p><strong>Ubicación y cercanías</strong></p><p>A 2,1 km del casco urbano de Marinilla, a 2,1 km de la autopista Medellín–Bogotá, a 8,1 km del Aeropuerto José María Córdova (Rionegro). Con conexión directa hacia Medellín por la autopista.</p><p><strong>Agenda una visita</strong></p><p>Escríbenos por WhatsApp o solicita más información. Hay Experiencia, inmobiliaria del Oriente Antioqueño.</p>",
+  "shortDescription": null,
+  "video": null,
+  "tour360Url": null,
+  "enrichedData": {
+    "version": 2,
+    "proximity": {
+      "narrativeShort": "2.1km de autopista, 2.1km del casco urbano, 8.1km del aeropuerto JMC",
+      "distanceToMedellinKm": 27.2,
+      "distanceToAutopistaKm": 2.1,
+      "distanceToAirportJmcKm": 8.1,
+      "distanceToCascoUrbanoKm": 2.1
+    },
+    "computedAt": "2026-12-01T22:00:25.895199+00:00",
+    "disclaimer": "Estimacion referencial calculada automaticamente desde 22,499 listings de mercado. NO constituye avaluo certificado. Para avaluos legales (escrituras, garantias, juicios) consultar profesional inscrito en RAA (Ley 1673/2013).",
+    "depreciation": {
+      "applicable": false,
+      "narrativeShort": "No aplica — es lote, no construccion"
+    },
+    "republishedIn": {
+      "count": 0,
+      "domains": [],
+      "matchType": null
+    },
+    "marketActivity": {
+      "newInLast30Days": 23,
+      "saturationLabel": "moderado",
+      "medianListingAgeMonths": 0,
+      "competitorListingsActive": 23
+    },
+    "marketBenchmark": {
+      "level": "L1",
+      "codPct": 17,
+      "method": "comparables_jerarquicos_v2",
+      "p25PxM2": 109548,
+      "p75PxM2": 146847,
+      "segment": {
+        "city": "Marinilla",
+        "family": "lote",
+        "areaBand": "1.5-3k m²",
+        "transaction": "venta",
+        "propertyType": "lote"
+      },
+      "p25Price": 306275000,
+      "p75Price": 405000000,
+      "confidence": "medium",
+      "medianPxM2": 118413,
+      "medianPrice": 380000000,
+      "levelCriteria": "radio 8km + area ±40%",
+      "comparablesRaw": 7,
+      "comparablesCount": 7,
+      "medianRecencyMonths": 0
+    },
+    "comparablesPublic": [
+      {
+        "pxM2": 164000,
+        "zone": "Vereda Campo Alegre",
+        "price": 410000000,
+        "title": "476 - LOTE ALUNA CAMPESTRE",
+        "areaM2": 2500,
+        "distanceKm": 1
+      },
+      {
+        "pxM2": 150000,
+        "zone": "Las Mercedes",
+        "price": 362550000,
+        "title": "Se venden lotes vereda las mercedes",
+        "areaM2": 2417,
+        "distanceKm": 2.4
+      },
+      {
+        "pxM2": 114011,
+        "zone": "VEREDA EL SOCORRO",
+        "price": 380000000,
+        "title": "LOTES PROYECTO EL ROBLE",
+        "areaM2": 3333,
+        "distanceKm": 4
+      },
+      {
+        "pxM2": 97500,
+        "zone": "Las Mercedes",
+        "price": 195000000,
+        "title": "LOTES UBICADOS EN MARINILLA, VEREDA LAS MERCEDES",
+        "areaM2": 2000,
+        "distanceKm": 5.6
+      },
+      {
+        "pxM2": 143695,
+        "zone": null,
+        "price": 490000000,
+        "title": "LOTE KM 4 VIA A GUATAPE",
+        "areaM2": 3410,
+        "distanceKm": 5.1
+      }
+    ],
+    "competitivePosition": {
+      "status": "ALTO",
+      "confidence": "medium",
+      "pxM2Market": 118413,
+      "pxM2Property": 248000,
+      "narrativeLong": "Esta propiedad esta 109.4% sobre la mediana del segmento (lote 1.5-3k m² Marinilla, 7 comparables). Posicion: ALTO.",
+      "narrativeShort": "109.4% sobre mediana de Marinilla",
+      "diffVsMedianCop": 323967500,
+      "diffVsMedianPct": 109.4
+    }
+  },
+  "lastSyncedAt": "2026-08-14T12:00:27.629Z",
+  "createdAt": "2026-04-30T21:04:03.637Z",
+  "updatedAt": "2026-12-01T22:00:26.159Z",
+  "publishedAt": "2026-12-01T22:00:26.193Z",
+  "locale": "es-CO",
+  "coverUrl": "https://hayexperiencia.com/media/propiedades/7813851/00.jpg",
+  "galleryUrls": [
+    "https://hayexperiencia.com/media/propiedades/7813851/00.jpg",
+    "https://hayexperiencia.com/media/propiedades/7813851/01.jpg",
+    "https://hayexperiencia.com/media/propiedades/7813851/02.jpg",
+    "https://hayexperiencia.com/media/propiedades/7813851/03.jpg",
+    "https://hayexperiencia.com/media/propiedades/7813851/04.jpg"
+  ],
+  "wasiUrl": null,
+  "address": {
+    "id": 57038,
+    "country": "Colombia",
+    "department": "Antioquia",
+    "city": "Marinilla",
+    "neighborhood": "Belén",
+    "lat": 6.16,
+    "lng": -75.35
+  },
+  "specs": {
+    "id": 57026,
+    "areaConstruida": 2500,
+    "areaLote": 2500,
+    "rooms": 0,
+    "bathrooms": 0,
+    "parking": 0,
+    "floors": null,
+    "yearBuilt": null,
+    "estrato": 4
+  },
+  "features": null,
+  "financial": {
+    "id": 57026,
+    "price": "620000000",
+    "currency": "COP",
+    "administracion": null,
+    "predial": null,
+    "valorMetroCuadrado": null
+  },
+  "cover": null,
+  "gallery": [],
+  "zone": null,
+  "project": null,
+  "seo": null,
+  "localizations": []
+}

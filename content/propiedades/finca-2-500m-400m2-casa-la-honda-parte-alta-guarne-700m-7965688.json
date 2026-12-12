@@ -1,0 +1,184 @@
+{
+  "id": 28960,
+  "documentId": "c3f31lg3wme3a2hvmr99qgb2",
+  "title": "🏞️ Finca 2.500m² | 400m2 casa |  La Honda parte alta | Guarne |  700M",
+  "slug": "finca-2-500m-400m2-casa-la-honda-parte-alta-guarne-700m-7965688",
+  "wasiId": "7965688",
+  "type": "finca",
+  "transaction": "venta",
+  "status": "retirado",
+  "description": "<p>🏡 Finca amoblada en vereda La Honda parte alta Guarne</p>\n\n<p>💰 Precio: 700 millones</p>\n\n<p>📐 &Aacute;rea: 2500 m&sup2;</p>\n\n<p>🐓 Hay galp&oacute;n</p>\n\n<p>🏠<strong> Casa principal de dos pisos:</strong></p>\n\n<p>🛏️ 4 habitaciones. Principal con ba&ntilde;o amplio. 🛁 Ba&ntilde;o social y ba&ntilde;o en una de las piezas.</p>\n\n<p>🍳 Cocina integral.</p>\n\n<p>🛋️ Sala comedor amplia.</p>\n\n<p>💪 Gimnasio,</p>\n\n<p>💦 Zonas h&uacute;medas: jacuzzi, turco</p>\n\n<p>🧺 Zona de ropas amplia</p>\n\n<p>🚗 Parqueadero techado para dos carros</p>\n\n<p>🍹 Zona bar</p>\n\n<p>🏗️ Apartamento en obra gris: cocina sencilla, ba&ntilde;o, habitaci&oacute;n, sala comedor, vestier.</p>\n\n<p>🚰 Agua: acueducto</p>\n\n<p>🏡 Estrato: 2</p>\n\n<p>🏠 Casa 10x20: 200m&sup2;. una planta 400m&sup2;</p>\n\n<p>💱 Recibe permuta, dependiendo de ubicaci&oacute;n y valor comercial.</p>\n\n<p>💵 Recibe d&oacute;lares en la negociaci&oacute;n y con la facilidad de tomar la tasaci&oacute;n del mercado el d&iacute;a que se haga la negociaci&oacute;n.</p>\n\n<p>&nbsp;</p>\n\n<p>&nbsp;</p>\n\n<p>&nbsp;</p>\n",
+  "shortDescription": null,
+  "video": null,
+  "tour360Url": null,
+  "enrichedData": {
+    "version": 2,
+    "proximity": {
+      "narrativeShort": "5.8km de autopista, 5.8km del casco urbano, 7.8km del aeropuerto JMC",
+      "distanceToMedellinKm": 14.6,
+      "distanceToAutopistaKm": 5.8,
+      "distanceToAirportJmcKm": 7.8,
+      "distanceToCascoUrbanoKm": 5.8
+    },
+    "computedAt": "2026-12-01T22:00:27.042025+00:00",
+    "disclaimer": "Estimacion referencial calculada automaticamente desde 22,499 listings de mercado. NO constituye avaluo certificado. Para avaluos legales (escrituras, garantias, juicios) consultar profesional inscrito en RAA (Ley 1673/2013).",
+    "depreciation": {
+      "yearBuilt": null,
+      "confidence": "insufficient",
+      "narrativeLong": "Wasi no tiene building_date para esta propiedad. Verificar con dueno antes de mostrar al cliente.",
+      "narrativeShort": "Sin dato de ano de construccion"
+    },
+    "republishedIn": {
+      "count": 0,
+      "domains": [],
+      "matchType": null
+    },
+    "marketActivity": {
+      "newInLast30Days": 23,
+      "saturationLabel": "moderado",
+      "medianListingAgeMonths": 0,
+      "competitorListingsActive": 23
+    },
+    "marketBenchmark": {
+      "level": "L1",
+      "codPct": 30.5,
+      "method": "comparables_jerarquicos_v2",
+      "p25PxM2": 340000,
+      "p75PxM2": 506805,
+      "segment": {
+        "city": "Guarne",
+        "family": "campestre",
+        "areaBand": "1.5-3k m²",
+        "transaction": "venta",
+        "propertyType": "finca"
+      },
+      "p25Price": 700000000,
+      "p75Price": 1700000000,
+      "confidence": "medium",
+      "medianPxM2": 358974,
+      "medianPrice": 750000000,
+      "levelCriteria": "radio 8km + area ±40%",
+      "comparablesRaw": 5,
+      "comparablesCount": 5,
+      "medianRecencyMonths": 0
+    },
+    "comparablesPublic": [
+      {
+        "pxM2": 340000,
+        "zone": "Vereda Chaparral",
+        "price": 680000000,
+        "title": "FINCA EN VENTA VEREDA CHAPARRAL",
+        "areaM2": 2000,
+        "distanceKm": 2.5
+      },
+      {
+        "pxM2": 226039,
+        "zone": "Vereda Hojas Anchas",
+        "price": 750000000,
+        "title": "FINCA EN VENTA VEREDA HOJAS ANCHAS",
+        "areaM2": 3318,
+        "distanceKm": 2.9
+      },
+      {
+        "pxM2": 607142,
+        "zone": "Guarne",
+        "price": 1700000000,
+        "title": "FINCA  GUARNE, VEREDA MONTANEZ",
+        "areaM2": 2800,
+        "distanceKm": 5.6
+      },
+      {
+        "pxM2": 506805,
+        "zone": "Guarne",
+        "price": 1750000000,
+        "title": "Finca en Guarne — Guarne",
+        "areaM2": 3453,
+        "distanceKm": 5.6
+      },
+      {
+        "pxM2": 358974,
+        "zone": "Vereda Yolombal",
+        "price": 700000000,
+        "title": "FINCA EN VENTA VEREDA YOLOMBAL",
+        "areaM2": 1950,
+        "distanceKm": 6.8
+      }
+    ],
+    "competitivePosition": {
+      "status": "BAJO",
+      "confidence": "medium",
+      "pxM2Market": 358974,
+      "pxM2Property": 280000,
+      "narrativeLong": "Esta propiedad esta 22.0% por debajo de la mediana del segmento (finca 1.5-3k m² Guarne, 5 comparables). Posicion: BAJO.",
+      "narrativeShort": "22.0% por debajo de mediana de Guarne",
+      "diffVsMedianCop": -197435000,
+      "diffVsMedianPct": -22
+    }
+  },
+  "lastSyncedAt": "2026-06-26T18:00:30.388Z",
+  "createdAt": "2026-04-30T21:04:03.583Z",
+  "updatedAt": "2026-12-01T22:00:27.304Z",
+  "publishedAt": "2026-12-01T22:00:27.330Z",
+  "locale": "es-CO",
+  "coverUrl": "https://hayexperiencia.com/media/propiedades/7965688/00.jpg",
+  "galleryUrls": [
+    "https://hayexperiencia.com/media/propiedades/7965688/00.jpg",
+    "https://hayexperiencia.com/media/propiedades/7965688/01.jpg",
+    "https://hayexperiencia.com/media/propiedades/7965688/02.jpg",
+    "https://hayexperiencia.com/media/propiedades/7965688/03.jpg",
+    "https://hayexperiencia.com/media/propiedades/7965688/04.jpg",
+    "https://hayexperiencia.com/media/propiedades/7965688/05.jpg",
+    "https://hayexperiencia.com/media/propiedades/7965688/06.jpg",
+    "https://hayexperiencia.com/media/propiedades/7965688/07.jpg",
+    "https://hayexperiencia.com/media/propiedades/7965688/08.jpg",
+    "https://hayexperiencia.com/media/propiedades/7965688/09.jpg",
+    "https://hayexperiencia.com/media/propiedades/7965688/10.jpg",
+    "https://hayexperiencia.com/media/propiedades/7965688/11.jpg",
+    "https://hayexperiencia.com/media/propiedades/7965688/12.jpg",
+    "https://hayexperiencia.com/media/propiedades/7965688/13.jpg",
+    "https://hayexperiencia.com/media/propiedades/7965688/14.jpg",
+    "https://hayexperiencia.com/media/propiedades/7965688/15.jpg",
+    "https://hayexperiencia.com/media/propiedades/7965688/16.jpg",
+    "https://hayexperiencia.com/media/propiedades/7965688/17.jpg",
+    "https://hayexperiencia.com/media/propiedades/7965688/18.jpg",
+    "https://hayexperiencia.com/media/propiedades/7965688/19.jpg",
+    "https://hayexperiencia.com/media/propiedades/7965688/20.jpg",
+    "https://hayexperiencia.com/media/propiedades/7965688/21.jpg"
+  ],
+  "wasiUrl": null,
+  "address": {
+    "id": 57040,
+    "country": "Colombia",
+    "department": "Antioquia",
+    "city": "Guarne",
+    "neighborhood": "La Honda Parte Alta",
+    "lat": 6.23,
+    "lng": -75.45
+  },
+  "specs": {
+    "id": 57028,
+    "areaConstruida": 400,
+    "areaLote": 2500,
+    "rooms": 4,
+    "bathrooms": 3,
+    "parking": 2,
+    "floors": null,
+    "yearBuilt": null,
+    "estrato": 2
+  },
+  "features": null,
+  "financial": {
+    "id": 57028,
+    "price": "700000000",
+    "currency": "COP",
+    "administracion": null,
+    "predial": null,
+    "valorMetroCuadrado": null
+  },
+  "cover": null,
+  "gallery": [],
+  "zone": null,
+  "project": null,
+  "seo": null,
+  "localizations": []
+}

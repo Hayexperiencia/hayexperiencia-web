@@ -1,0 +1,160 @@
+{
+  "id": 28979,
+  "documentId": "lovv1euugah2vky90tim0d33",
+  "title": "🏞️✨ Lote 13 / Parcelación La Selva / Vía Quirama 🌿",
+  "slug": "lote-13-parcelacion-la-selva-via-quirama-8297701",
+  "wasiId": "8297701",
+  "type": "lote",
+  "transaction": "venta",
+  "status": "retirado",
+  "description": "<p>🏞️✨ <strong>Lote 13 / Parcelaci&oacute;n La Selva / V&iacute;a Quirama 🌿</strong></p>\n\n<p><strong>&iexcl;Haz realidad tu sue&ntilde;o de vivir en el Oriente Antioque&ntilde;o!</strong> 🌟 Este espectacular lote de <strong>2.986 m&sup2;</strong>, ubicado a pocos metros de la <strong>Universidad de Antioquia, Sede Oriente</strong>, te ofrece una oportunidad &uacute;nica para construir el hogar que siempre has deseado.</p>\n\n<p>En la exclusiva <strong>Parcelaci&oacute;n La Selva</strong>, encontrar&aacute;s:<br />\n📍 <strong>Ubicaci&oacute;n privilegiada</strong>, cerca de servicios esenciales y rodeado de naturaleza.<br />\n🔒 <strong>Seguridad 24/7</strong> con porter&iacute;a, rondero y c&aacute;maras de vigilancia para tu tranquilidad.<br />\n🛣️ <strong>V&iacute;as completamente pavimentadas</strong> que garantizan f&aacute;cil acceso.<br />\n♻️ <strong>Manejo sostenible de residuos</strong>, promoviendo un entorno limpio y ordenado.<br />\n👥 Una comunidad consolidada con <strong>133 lotes</strong> y servicios de primera categor&iacute;a.<br />\n🌳 <strong>&Aacute;reas comunes con franjas de 1.5 m por lote</strong>, perfectas para mantener la privacidad y el ambiente natural.<br />\n💰 <strong>Costo predial:</strong> $3 millones anual. <strong>Administraci&oacute;n:</strong> $427 mil mensual.</p>\n\n<p>💵 <strong>Precio de venta:</strong> $850 millones.</p>\n\n<p>✨ <strong>Inversi&oacute;n garantizada, calidad de vida incomparable.</strong> La Parcelaci&oacute;n La Selva es el lugar ideal para quienes buscan tranquilidad, seguridad y una comunidad de alto nivel. &iexcl;No dejes pasar esta oportunidad &uacute;nica de ser parte de un entorno exclusivo y lleno de naturaleza! 🌿</p>\n",
+  "shortDescription": null,
+  "video": null,
+  "tour360Url": null,
+  "enrichedData": {
+    "version": 2,
+    "proximity": {
+      "narrativeShort": "5.2km de autopista, 6.2km del casco urbano, 8.7km del aeropuerto JMC",
+      "distanceToMedellinKm": 27.4,
+      "distanceToAutopistaKm": 5.2,
+      "distanceToAirportJmcKm": 8.7,
+      "distanceToCascoUrbanoKm": 6.2
+    },
+    "computedAt": "2026-12-01T22:00:39.034813+00:00",
+    "disclaimer": "Estimacion referencial calculada automaticamente desde 22,499 listings de mercado. NO constituye avaluo certificado. Para avaluos legales (escrituras, garantias, juicios) consultar profesional inscrito en RAA (Ley 1673/2013).",
+    "depreciation": {
+      "applicable": false,
+      "narrativeShort": "No aplica — es lote, no construccion"
+    },
+    "republishedIn": {
+      "count": 0,
+      "domains": [],
+      "matchType": null
+    },
+    "marketActivity": {
+      "newInLast30Days": 5,
+      "saturationLabel": "escaso",
+      "medianListingAgeMonths": 0,
+      "competitorListingsActive": 5
+    },
+    "marketBenchmark": {
+      "level": "L3",
+      "codPct": 191.4,
+      "method": "comparables_jerarquicos_v2",
+      "p25PxM2": 222500,
+      "p75PxM2": 2500000,
+      "segment": {
+        "city": "Rionegro",
+        "family": "lote",
+        "areaBand": "1.5-3k m²",
+        "transaction": "venta",
+        "propertyType": "lote"
+      },
+      "p25Price": 380000000,
+      "p75Price": 1200000000,
+      "confidence": "insufficient",
+      "medianPxM2": 633333,
+      "medianPrice": 600000000,
+      "levelCriteria": "misma ciudad, solo familia",
+      "comparablesRaw": 25,
+      "comparablesCount": 25,
+      "medianRecencyMonths": 0
+    },
+    "comparablesPublic": [
+      {
+        "pxM2": 633333,
+        "zone": "Rionegro",
+        "price": 1900000000,
+        "title": "Lote en Rionegro — Vereda El Tablazo",
+        "areaM2": 3000,
+        "distanceKm": null
+      },
+      {
+        "pxM2": 167388,
+        "zone": "Rionegro",
+        "price": 580000000,
+        "title": "Lote en Rionegro — RIONEGRO",
+        "areaM2": 3465,
+        "distanceKm": null
+      },
+      {
+        "pxM2": 205667,
+        "zone": "Rionegro",
+        "price": 450000000,
+        "title": "Lote en Rionegro — RIONEGRO",
+        "areaM2": 2188,
+        "distanceKm": null
+      },
+      {
+        "pxM2": 281954,
+        "zone": "Mampuesto",
+        "price": 600000000,
+        "title": "Lote en Parcelacion privada",
+        "areaM2": 2128,
+        "distanceKm": null
+      },
+      {
+        "pxM2": 222500,
+        "zone": "Ojo de agua",
+        "price": 890000000,
+        "title": "Lote en Rionegro — Ojo De Agua",
+        "areaM2": 4000,
+        "distanceKm": null
+      }
+    ],
+    "competitivePosition": {
+      "status": "SIN_BENCHMARK",
+      "confidence": "insufficient",
+      "narrativeLong": "Segmento muy especifico o con muestras dispersas. Mejor comparar con segmento adyacente o pricing manual con dueno.",
+      "narrativeShort": "COD alto o data antigua — sin confianza estadistica"
+    }
+  },
+  "lastSyncedAt": "2026-05-04T12:00:11.801Z",
+  "createdAt": "2026-04-30T21:04:03.068Z",
+  "updatedAt": "2026-12-01T22:00:39.266Z",
+  "publishedAt": "2026-12-01T22:00:39.303Z",
+  "locale": "es-CO",
+  "coverUrl": "https://hayexperiencia.com/media/propiedades/8297701/00.jpg",
+  "galleryUrls": [
+    "https://hayexperiencia.com/media/propiedades/8297701/00.jpg",
+    "https://hayexperiencia.com/media/propiedades/8297701/01.jpg",
+    "https://hayexperiencia.com/media/propiedades/8297701/02.jpg",
+    "https://hayexperiencia.com/media/propiedades/8297701/03.jpg"
+  ],
+  "wasiUrl": null,
+  "address": {
+    "id": 57059,
+    "country": "Colombia",
+    "department": "Antioquia",
+    "city": "Rionegro",
+    "neighborhood": "Via El Quirama",
+    "lat": 6.1,
+    "lng": -75.38
+  },
+  "specs": {
+    "id": 57047,
+    "areaConstruida": 2986,
+    "areaLote": 2986,
+    "rooms": 0,
+    "bathrooms": 0,
+    "parking": 0,
+    "floors": null,
+    "yearBuilt": null,
+    "estrato": 4
+  },
+  "features": null,
+  "financial": {
+    "id": 57047,
+    "price": "800000000",
+    "currency": "COP",
+    "administracion": null,
+    "predial": null,
+    "valorMetroCuadrado": null
+  },
+  "cover": null,
+  "gallery": [],
+  "zone": null,
+  "project": null,
+  "seo": null,
+  "localizations": []
+}

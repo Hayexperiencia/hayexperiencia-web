@@ -1,0 +1,125 @@
+{
+  "id": 28966,
+  "documentId": "ewg5wwhx0pkkphswyn6jyaif",
+  "title": "🏙️ ¡Proyecto Distrito Plaza Bello! Apto Tipo F | 71 m² | Bello 🌟",
+  "slug": "proyecto-distrito-plaza-bello-apto-tipo-f-71-m-bello-8054614",
+  "wasiId": "8054614",
+  "type": "apartamento",
+  "transaction": "venta",
+  "status": "retirado",
+  "description": "<p><strong>🏙️ &iexcl;Proyecto Distrito Plaza Bello! Apto Tipo F | 71 m&sup2; | Piso 10 con Vista a la Zona Com&uacute;n 🌟</strong></p>\n\n<p><strong>Descripci&oacute;n:</strong></p>\n\n<p>&iexcl;No dejes pasar esta excelente oportunidad en el <strong>Proyecto Distrito Plaza Bello</strong>! Este apartamento de <strong>71 m&sup2;</strong>, ubicado en la <strong>Torre 1</strong>, piso 10, con vista a la zona com&uacute;n, es ideal para quienes buscan comodidad, ubicaci&oacute;n y valorizaci&oacute;n. <strong>Entrega en mayo de 2025</strong> sobre planos en obra gris.</p>\n\n<p><strong>Ubicaci&oacute;n:</strong></p>\n\n<ul>\n <li><strong>Direcci&oacute;n:</strong> Cra 54 #40 - 150, Plaza Fabricato, Bello.</li>\n <li>A solo minutos del transporte p&uacute;blico y de la estaci&oacute;n del metro de Bello 🚇, garantizando f&aacute;cil acceso a toda la ciudad.</li>\n</ul>\n\n<p><strong>Caracter&iacute;sticas del Apto:</strong></p>\n\n<ul>\n <li><strong>&Aacute;rea:</strong> 71 m&sup2; 🏢</li>\n <li><strong>3 alcobas</strong> 🛏️</li>\n <li><strong>2 ba&ntilde;os completos</strong> 🚿</li>\n <li><strong>Sal&oacute;n comedor</strong> amplio 🛋️</li>\n <li><strong>Cocina integrada</strong> al comedor 🍽️</li>\n <li><strong>Zona de ropas</strong> 🧺</li>\n <li><strong>Balc&oacute;n</strong> con hermosa vista 🌅</li>\n <li>No le da el poniente ☀️</li>\n <li><strong>Parqueadero sencillo cubierto</strong> 🚗</li>\n <li><strong>Cuarto &uacute;til</strong> en el mismo piso</li>\n <li><strong>Construcci&oacute;n tradicional</strong></li>\n <li><strong>Estrato 4</strong></li>\n</ul>\n\n<p><strong>Conjunto Completo:</strong><br />\nDisfruta de una completa <strong>unidad residencial</strong> con todas las comodidades:</p>\n\n<ul>\n <li>Piscina para ni&ntilde;os y adultos 🏊&zwj;♂️</li>\n <li>Juegos infantiles 🎠</li>\n <li>Cancha de f&uacute;tbol 5 ⚽</li>\n <li>Taller creativo 🎨</li>\n <li>Playground 🏞️</li>\n <li>Cinema 🎥</li>\n <li>Sal&oacute;n social 🏢</li>\n <li>Gimnasio 💪</li>\n <li>Sal&oacute;n de hobbies 🎮</li>\n <li>Coworking 💼</li>\n</ul>\n\n<p><strong>Precio de Venta:</strong> <strong>$424.913.000</strong>&nbsp;el valor en sala de ventas es de <strong>$444.800.000</strong>.</p>\n\n<p><strong>Forma de Pago:</strong></p>\n\n<ul>\n <li><strong>$170.000.000</strong> al momento de cesi&oacute;n.</li>\n <li><strong>$18.313.000</strong> en 7 cuotas a la constructora.</li>\n <li><strong>$236.600.000</strong> restantes al momento de entrega del apartamento, financiados con cr&eacute;dito bancario o recursos propios.</li>\n</ul>\n\n<p><strong>Constructora:</strong> Bienes y Bienes<br />\n<strong>Fiducia:</strong> Bancolombia</p>\n\n<p>Este es el hogar que estabas esperando, &iexcl;cont&aacute;ctanos para m&aacute;s informaci&oacute;n y asegura tu lugar en Distrito Plaza Bello! 📞</p>\n",
+  "shortDescription": null,
+  "video": null,
+  "tour360Url": null,
+  "enrichedData": {
+    "version": 2,
+    "proximity": {
+      "narrativeShort": "Sin coordenadas — no calculable"
+    },
+    "computedAt": "2026-12-01T22:00:30.572980+00:00",
+    "disclaimer": "Estimacion referencial calculada automaticamente desde 22,499 listings de mercado. NO constituye avaluo certificado. Para avaluos legales (escrituras, garantias, juicios) consultar profesional inscrito en RAA (Ley 1673/2013).",
+    "depreciation": {
+      "yearBuilt": null,
+      "confidence": "insufficient",
+      "narrativeLong": "Wasi no tiene building_date para esta propiedad. Verificar con dueno antes de mostrar al cliente.",
+      "narrativeShort": "Sin dato de ano de construccion"
+    },
+    "republishedIn": {
+      "count": 0,
+      "domains": [],
+      "matchType": null
+    },
+    "marketActivity": {
+      "newInLast30Days": 1,
+      "saturationLabel": "escaso",
+      "medianListingAgeMonths": 0,
+      "competitorListingsActive": 1
+    },
+    "marketBenchmark": {
+      "level": "L4",
+      "method": "comparables_jerarquicos_v2",
+      "segment": {
+        "city": "Bello",
+        "family": "apto",
+        "areaBand": "50-80m²",
+        "transaction": "venta",
+        "propertyType": "apartamento"
+      },
+      "confidence": "insufficient",
+      "comparablesCount": 0
+    },
+    "comparablesPublic": [],
+    "competitivePosition": {
+      "status": "SIN_BENCHMARK",
+      "confidence": "insufficient",
+      "narrativeLong": "Segmento muy especifico o con muestras dispersas. Mejor comparar con segmento adyacente o pricing manual con dueno.",
+      "narrativeShort": "Solo 0 comparables — sin confianza estadistica"
+    }
+  },
+  "lastSyncedAt": "2026-05-04T12:00:12.991Z",
+  "createdAt": "2026-04-30T21:04:03.457Z",
+  "updatedAt": "2026-12-01T22:00:30.703Z",
+  "publishedAt": "2026-12-01T22:00:30.725Z",
+  "locale": "es-CO",
+  "coverUrl": "https://hayexperiencia.com/media/propiedades/8054614/00.jpg",
+  "galleryUrls": [
+    "https://hayexperiencia.com/media/propiedades/8054614/00.jpg",
+    "https://hayexperiencia.com/media/propiedades/8054614/01.jpg",
+    "https://hayexperiencia.com/media/propiedades/8054614/02.jpg",
+    "https://hayexperiencia.com/media/propiedades/8054614/03.jpg",
+    "https://hayexperiencia.com/media/propiedades/8054614/04.jpg",
+    "https://hayexperiencia.com/media/propiedades/8054614/05.jpg",
+    "https://hayexperiencia.com/media/propiedades/8054614/06.jpg",
+    "https://hayexperiencia.com/media/propiedades/8054614/07.jpg",
+    "https://hayexperiencia.com/media/propiedades/8054614/08.jpg",
+    "https://hayexperiencia.com/media/propiedades/8054614/09.jpg",
+    "https://hayexperiencia.com/media/propiedades/8054614/10.jpg",
+    "https://hayexperiencia.com/media/propiedades/8054614/11.jpg",
+    "https://hayexperiencia.com/media/propiedades/8054614/12.jpg",
+    "https://hayexperiencia.com/media/propiedades/8054614/13.jpg",
+    "https://hayexperiencia.com/media/propiedades/8054614/14.jpg",
+    "https://hayexperiencia.com/media/propiedades/8054614/15.jpg",
+    "https://hayexperiencia.com/media/propiedades/8054614/16.jpg",
+    "https://hayexperiencia.com/media/propiedades/8054614/17.jpg",
+    "https://hayexperiencia.com/media/propiedades/8054614/18.jpg",
+    "https://hayexperiencia.com/media/propiedades/8054614/19.jpg",
+    "https://hayexperiencia.com/media/propiedades/8054614/20.jpg",
+    "https://hayexperiencia.com/media/propiedades/8054614/21.jpg"
+  ],
+  "wasiUrl": null,
+  "address": {
+    "id": 57046,
+    "country": "Colombia",
+    "department": "Antioquia",
+    "city": "Bello",
+    "neighborhood": "Plaza Bello",
+    "lat": null,
+    "lng": null
+  },
+  "specs": {
+    "id": 57034,
+    "areaConstruida": null,
+    "areaLote": 71,
+    "rooms": 3,
+    "bathrooms": 2,
+    "parking": 1,
+    "floors": null,
+    "yearBuilt": null,
+    "estrato": 3
+  },
+  "features": null,
+  "financial": {
+    "id": 57034,
+    "price": "424000000",
+    "currency": "COP",
+    "administracion": null,
+    "predial": null,
+    "valorMetroCuadrado": null
+  },
+  "cover": null,
+  "gallery": [],
+  "zone": null,
+  "project": null,
+  "seo": null,
+  "localizations": []
+}

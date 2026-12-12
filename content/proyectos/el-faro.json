@@ -1,0 +1,159 @@
+{
+  "id": 4,
+  "documentId": "tqjd9cx5cjuwm3cotwebq0gm",
+  "name": "El Faro",
+  "slug": "el-faro",
+  "tagline": "Condominio Nautico en El Penol — Peninsula sobre la represa de Guatape",
+  "status": "construccion",
+  "partner": null,
+  "description": "**Condominio Nautico El Faro** se levanta en una peninsula privilegiada de **10 cuadras con 1.5 km de perimetro costero** sobre la represa de Guatape, en El Penol, Antioquia. A solo 1 hora y 30 minutos de Medellin, ofrece vistas de 360 grados y acceso directo al agua.\n\nEl proyecto ya esta en **dos terceras partes completado** y combina lo mejor de la vida campestre con las comodidades de un condominio moderno: sede nautica con muelles, senderos ecologicos, zona de reserva natural y vigilancia permanente. Todo sin los costos de mantener una propiedad campestre individual.\n\n**Inversion con retorno:** arrienda tu unidad cuando no la uses. La represa de Guatape es destino turistico todo el ano.",
+  "video": "https://www.youtube.com/embed/iJzwlJbupcs",
+  "totalUnits": 18,
+  "availableUnits": 12,
+  "priceFrom": null,
+  "areaFrom": null,
+  "currency": "COP",
+  "amenities": [
+    "Sede nautica con muelles",
+    "Senderos ecologicos",
+    "Zona de reserva natural",
+    "Porteria con vigilancia 24/7",
+    "Vistas 360 de la represa",
+    "1.5 km de perimetro costero"
+  ],
+  "createdAt": "2026-04-30T02:54:51.818Z",
+  "updatedAt": "2026-04-30T02:54:51.818Z",
+  "publishedAt": "2026-04-30T02:54:51.850Z",
+  "locale": "es-CO",
+  "logo": null,
+  "cover": null,
+  "gallery": [],
+  "address": {
+    "id": 5,
+    "country": "Colombia",
+    "department": "Antioquia",
+    "city": "El Penol",
+    "neighborhood": null,
+    "street": null,
+    "lat": 6.24,
+    "lng": -75.2
+  },
+  "unitTypes": [
+    {
+      "id": 6,
+      "name": "Suite Simplex",
+      "kind": "apartamento",
+      "areaDesde": null,
+      "areaHasta": null,
+      "rooms": null,
+      "bathrooms": null,
+      "priceFrom": null,
+      "currency": "COP",
+      "available": null,
+      "total": 4
+    },
+    {
+      "id": 7,
+      "name": "Suite Duplex",
+      "kind": "apartamento",
+      "areaDesde": null,
+      "areaHasta": null,
+      "rooms": null,
+      "bathrooms": null,
+      "priceFrom": null,
+      "currency": "COP",
+      "available": null,
+      "total": 4
+    },
+    {
+      "id": 8,
+      "name": "Villa 2 niveles",
+      "kind": "casa",
+      "areaDesde": null,
+      "areaHasta": null,
+      "rooms": null,
+      "bathrooms": null,
+      "priceFrom": null,
+      "currency": "COP",
+      "available": null,
+      "total": 4
+    },
+    {
+      "id": 9,
+      "name": "Villa 3 niveles",
+      "kind": "casa",
+      "areaDesde": null,
+      "areaHasta": null,
+      "rooms": null,
+      "bathrooms": null,
+      "priceFrom": null,
+      "currency": "COP",
+      "available": null,
+      "total": 3
+    },
+    {
+      "id": 10,
+      "name": "Villa en terreno plano",
+      "kind": "casa",
+      "areaDesde": null,
+      "areaHasta": null,
+      "rooms": null,
+      "bathrooms": null,
+      "priceFrom": null,
+      "currency": "COP",
+      "available": null,
+      "total": 3
+    }
+  ],
+  "timeline": [
+    {
+      "id": 12,
+      "phase": "lanzamiento",
+      "date": null,
+      "description": null,
+      "completed": true
+    },
+    {
+      "id": 13,
+      "phase": "preventa",
+      "date": null,
+      "description": null,
+      "completed": true
+    },
+    {
+      "id": 14,
+      "phase": "construccion",
+      "date": null,
+      "description": "60% completado y habitado. Pago hasta en 15 meses.",
+      "completed": false
+    }
+  ],
+  "documents": [],
+  "zone": {
+    "id": 16,
+    "documentId": "dap10pdh7jq52sm58irmldqp",
+    "name": "El Penol",
+    "slug": "el-penol",
+    "type": "municipio",
+    "description": null,
+    "summary": "Municipio nautico del Embalse El Penol-Guatape. Foco principal del proyecto El Faro 2026.",
+    "highlights": null,
+    "createdAt": "2026-04-30T02:49:40.784Z",
+    "updatedAt": "2026-04-30T02:49:40.784Z",
+    "publishedAt": "2026-04-30T02:49:40.813Z",
+    "locale": "es-CO"
+  },
+  "properties": [],
+  "testimonials": [],
+  "marketReports": [],
+  "seo": {
+    "id": 5,
+    "metaTitle": "El Faro — Condominio Nautico en El Penol",
+    "metaDescription": "Condominio Nautico El Faro en El Penol, Antioquia. Peninsula de 10 cuadras sobre la represa de Guatape. Suites, villas, sede nautica.",
+    "canonicalUrl": null,
+    "keywords": null,
+    "schemaType": "RealEstateListing",
+    "noindex": false
+  },
+  "localizations": []
+}

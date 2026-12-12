@@ -1,0 +1,179 @@
+{
+  "id": 29027,
+  "documentId": "ot12r95xqnqxig5ee29vrlbs",
+  "title": "Finca en venta en Las Mercedes, Marinilla – 3.000 m², 4 hab, 3 garajes",
+  "slug": "finca-en-venta-en-las-mercedes-marinilla-3-000-m-4-hab-3-garajes-9990574",
+  "wasiId": "9990574",
+  "type": "finca",
+  "transaction": "venta",
+  "status": "activo",
+  "description": "<p>Finca en venta en la vereda Las Mercedes, Marinilla (Oriente Antioqueño), con 3.000 m² de terreno y casa de 60 m² construidos. Tiene 4 habitaciones, 2 baños, cocina integral, habitación de servicio y balcón con vista a la montaña. Entorno natural con árboles frutales y jardín. Precio: $650.000.000.</p><p><strong>Características</strong></p><ul><li>Lote: 3.000 m² | Construido: 60 m²</li><li>4 habitaciones | 2 baños completos + baños auxiliares</li><li>Cocina integral | Habitación de servicio</li><li>3 garajes | Balcón con vista a la montaña</li><li>Estrato 2 | Árboles frutales y jardín</li></ul><p><strong>Ubicación y cercanías</strong></p><p>A 5,7 km del casco urbano de Marinilla, a 4,5 km de la autopista Medellín–Bogotá, a 13,1 km del Aeropuerto José María Córdova (Rionegro). Con conexión directa hacia Medellín por la autopista.</p><p><strong>Precio frente al mercado</strong></p><p>El precio está en línea con la mediana de fincas comparables en Marinilla, sustentable con datos de mercado. Estimación referencial de mercado a junio de 2026, calculada con inmuebles comparables del Oriente Antioqueño; no constituye avalúo certificado (Ley 1673/2013).</p><p><strong>Agenda una visita</strong></p><p>Escríbenos por WhatsApp o solicita más información. Hay Experiencia, inmobiliaria del Oriente Antioqueño.</p>",
+  "shortDescription": null,
+  "video": null,
+  "tour360Url": null,
+  "enrichedData": {
+    "version": 2,
+    "proximity": {
+      "narrativeShort": "4.5km de autopista, 5.7km del casco urbano, 13.1km del aeropuerto JMC",
+      "distanceToMedellinKm": 32.5,
+      "distanceToAutopistaKm": 4.5,
+      "distanceToAirportJmcKm": 13.1,
+      "distanceToCascoUrbanoKm": 5.7
+    },
+    "computedAt": "2026-12-01T22:01:06.687526+00:00",
+    "disclaimer": "Estimacion referencial calculada automaticamente desde 22,499 listings de mercado. NO constituye avaluo certificado. Para avaluos legales (escrituras, garantias, juicios) consultar profesional inscrito en RAA (Ley 1673/2013).",
+    "depreciation": {
+      "yearBuilt": null,
+      "confidence": "insufficient",
+      "narrativeLong": "Wasi no tiene building_date para esta propiedad. Verificar con dueno antes de mostrar al cliente.",
+      "narrativeShort": "Sin dato de ano de construccion"
+    },
+    "republishedIn": {
+      "count": 1,
+      "domains": [
+        "casainmobiliariajuridica.com"
+      ],
+      "matchType": "shared_listing"
+    },
+    "marketActivity": {
+      "newInLast30Days": 27,
+      "saturationLabel": "moderado",
+      "medianListingAgeMonths": 0,
+      "competitorListingsActive": 28
+    },
+    "marketBenchmark": {
+      "level": "L2",
+      "codPct": 51.9,
+      "method": "comparables_jerarquicos_v2",
+      "p25PxM2": 184091,
+      "p75PxM2": 342803,
+      "segment": {
+        "city": "Marinilla",
+        "family": "campestre",
+        "areaBand": "3-6k m²",
+        "transaction": "venta",
+        "propertyType": "finca"
+      },
+      "p25Price": 590000000,
+      "p75Price": 1200000000,
+      "confidence": "low",
+      "medianPxM2": 216040,
+      "medianPrice": 850000000,
+      "levelCriteria": "misma ciudad + area ±50%",
+      "comparablesRaw": 25,
+      "comparablesCount": 23,
+      "medianRecencyMonths": 0
+    },
+    "comparablesPublic": [
+      {
+        "pxM2": 600000,
+        "zone": "Vereda El Chagualo",
+        "price": 1800000000,
+        "title": "Se vende finca en el chagualo",
+        "areaM2": 3000,
+        "distanceKm": null
+      },
+      {
+        "pxM2": 274656,
+        "zone": "Cascajo Abajo",
+        "price": 880000000,
+        "title": "Hermosa finca en El Recreo",
+        "areaM2": 3204,
+        "distanceKm": null
+      },
+      {
+        "pxM2": 287878,
+        "zone": "La Esmeralda",
+        "price": 950000000,
+        "title": "Finca en La Esmeralda",
+        "areaM2": 3300,
+        "distanceKm": null
+      },
+      {
+        "pxM2": 314814,
+        "zone": "Las Mercedes",
+        "price": 850000000,
+        "title": "Finca en las mercedes",
+        "areaM2": 2700,
+        "distanceKm": null
+      },
+      {
+        "pxM2": 296969,
+        "zone": "Las Mercedes",
+        "price": 980000000,
+        "title": "Venta finca Vereda Las Mercedes Finca 267",
+        "areaM2": 3300,
+        "distanceKm": null
+      }
+    ],
+    "competitivePosition": {
+      "status": "EN_RANGO",
+      "confidence": "low",
+      "pxM2Market": 216040,
+      "pxM2Property": 216666,
+      "narrativeLong": "Esta propiedad esta 0.3% sobre la mediana del segmento (finca 3-6k m² Marinilla, 23 comparables). Posicion: EN_RANGO.",
+      "narrativeShort": "0.3% sobre mediana de Marinilla",
+      "diffVsMedianCop": 1879999,
+      "diffVsMedianPct": 0.3
+    }
+  },
+  "lastSyncedAt": "2026-08-14T12:00:15.865Z",
+  "createdAt": "2026-05-15T00:00:05.852Z",
+  "updatedAt": "2026-12-01T22:01:06.954Z",
+  "publishedAt": "2026-12-01T22:01:06.976Z",
+  "locale": "es-CO",
+  "coverUrl": "https://hayexperiencia.com/media/propiedades/9990574/00.jpg",
+  "galleryUrls": [
+    "https://hayexperiencia.com/media/propiedades/9990574/00.jpg",
+    "https://hayexperiencia.com/media/propiedades/9990574/01.jpg",
+    "https://hayexperiencia.com/media/propiedades/9990574/02.jpg",
+    "https://hayexperiencia.com/media/propiedades/9990574/03.jpg",
+    "https://hayexperiencia.com/media/propiedades/9990574/04.jpg",
+    "https://hayexperiencia.com/media/propiedades/9990574/05.jpg",
+    "https://hayexperiencia.com/media/propiedades/9990574/06.jpg",
+    "https://hayexperiencia.com/media/propiedades/9990574/07.jpg",
+    "https://hayexperiencia.com/media/propiedades/9990574/08.jpg",
+    "https://hayexperiencia.com/media/propiedades/9990574/09.jpg",
+    "https://hayexperiencia.com/media/propiedades/9990574/10.jpg",
+    "https://hayexperiencia.com/media/propiedades/9990574/11.jpg",
+    "https://hayexperiencia.com/media/propiedades/9990574/12.jpg",
+    "https://hayexperiencia.com/media/propiedades/9990574/13.jpg",
+    "https://hayexperiencia.com/media/propiedades/9990574/14.jpg"
+  ],
+  "wasiUrl": null,
+  "address": {
+    "id": 57107,
+    "country": "Colombia",
+    "department": "Antioquia",
+    "city": "Marinilla",
+    "neighborhood": "Las Mercedes",
+    "lat": 6.13,
+    "lng": -75.31
+  },
+  "specs": {
+    "id": 57095,
+    "areaConstruida": 60,
+    "areaLote": 3000,
+    "rooms": 4,
+    "bathrooms": 2,
+    "parking": 3,
+    "floors": null,
+    "yearBuilt": null,
+    "estrato": 2
+  },
+  "features": null,
+  "financial": {
+    "id": 57095,
+    "price": "650000000",
+    "currency": "COP",
+    "administracion": null,
+    "predial": null,
+    "valorMetroCuadrado": null
+  },
+  "cover": null,
+  "gallery": [],
+  "zone": null,
+  "project": null,
+  "seo": null,
+  "localizations": []
+}

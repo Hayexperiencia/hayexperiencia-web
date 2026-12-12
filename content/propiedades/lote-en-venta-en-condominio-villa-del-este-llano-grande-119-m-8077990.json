@@ -1,0 +1,161 @@
+{
+  "id": 28969,
+  "documentId": "d43nb1l5jya86wj4y7soumji",
+  "title": "Lote en venta en Condominio Villa del Este, Llano Grande – 119 m²",
+  "slug": "lote-en-venta-en-condominio-villa-del-este-llano-grande-119-m-8077990",
+  "wasiId": "8077990",
+  "type": "otro",
+  "transaction": "venta",
+  "status": "activo",
+  "description": "<p>Lote de 119 m&sup2; en venta en el Condominio Villa del Este, sector Llano Grande (Oriente Antioque&ntilde;o), en unidad cerrada con permiso de construcci&oacute;n de hasta tres pisos. Ideal para construir vivienda o invertir en una de las zonas m&aacute;s valorizadas del Oriente. Precio: $290.000.000.</p>\n\n<p><strong>Caracter&iacute;sticas</strong></p>\n\n<ul>\n <li>&Aacute;rea del lote: 119 m&sup2;</li>\n <li>Condominio cerrado (unidad con seguridad)</li>\n <li>Construcci&oacute;n permitida: hasta 3 pisos</li>\n <li>Administraci&oacute;n: $215.000</li>\n <li>Disponibles lotes 48 y 58</li>\n</ul>\n\n<p><strong>Ubicaci&oacute;n</strong></p>\n\n<p>Condominio Villa del Este, Llano Grande, Oriente Antioque&ntilde;o.</p>\n\n<p><strong>Agenda una visita</strong></p>\n\n<p>Escr&iacute;benos por WhatsApp o solicita m&aacute;s informaci&oacute;n. Hay Experiencia, inmobiliaria del Oriente Antioque&ntilde;o.</p>\n",
+  "shortDescription": null,
+  "video": null,
+  "tour360Url": null,
+  "enrichedData": {
+    "version": 2,
+    "proximity": {
+      "narrativeShort": "1.6km de autopista, 3.8km del casco urbano, 8.2km del aeropuerto JMC",
+      "distanceToMedellinKm": 26.5,
+      "distanceToAutopistaKm": 1.6,
+      "distanceToAirportJmcKm": 8.2,
+      "distanceToCascoUrbanoKm": 3.8
+    },
+    "computedAt": "2026-12-01T22:00:32.236887+00:00",
+    "disclaimer": "Estimacion referencial calculada automaticamente desde 22,499 listings de mercado. NO constituye avaluo certificado. Para avaluos legales (escrituras, garantias, juicios) consultar profesional inscrito en RAA (Ley 1673/2013).",
+    "depreciation": {
+      "applicable": false,
+      "narrativeShort": "No aplica — es lote, no construccion"
+    },
+    "republishedIn": {
+      "count": 0,
+      "domains": [],
+      "matchType": null
+    },
+    "marketActivity": {
+      "newInLast30Days": 8,
+      "saturationLabel": "escaso",
+      "medianListingAgeMonths": 0,
+      "competitorListingsActive": 9
+    },
+    "marketBenchmark": {
+      "level": "L3",
+      "codPct": 191.4,
+      "method": "comparables_jerarquicos_v2",
+      "p25PxM2": 222500,
+      "p75PxM2": 2500000,
+      "segment": {
+        "city": "Rionegro",
+        "family": "lote",
+        "areaBand": "<500m²",
+        "transaction": "venta",
+        "propertyType": "lote"
+      },
+      "p25Price": 380000000,
+      "p75Price": 1200000000,
+      "confidence": "insufficient",
+      "medianPxM2": 633333,
+      "medianPrice": 600000000,
+      "levelCriteria": "misma ciudad, solo familia",
+      "comparablesRaw": 25,
+      "comparablesCount": 25,
+      "medianRecencyMonths": 0
+    },
+    "comparablesPublic": [
+      {
+        "pxM2": 3686635,
+        "zone": "San antonio",
+        "price": 400000000,
+        "title": "Lote en Rionegro — SAN ANTONIO DE PEREIRA",
+        "areaM2": 108.5,
+        "distanceKm": null
+      },
+      {
+        "pxM2": 3877551,
+        "zone": "Rionegro",
+        "price": 380000000,
+        "title": "Lote en Rionegro — RIONEGRO",
+        "areaM2": 98,
+        "distanceKm": null
+      },
+      {
+        "pxM2": 4063301,
+        "zone": "Rionegro",
+        "price": 380000000,
+        "title": "Lote en Rionegro — RIONEGRO",
+        "areaM2": 93.52,
+        "distanceKm": null
+      },
+      {
+        "pxM2": 3787878,
+        "zone": "Distrito 56",
+        "price": 350000000,
+        "title": "Lote en venta en Rionegro",
+        "areaM2": 92.4,
+        "distanceKm": null
+      },
+      {
+        "pxM2": 4120726,
+        "zone": "San Antonio",
+        "price": 370000000,
+        "title": "Se vende lote",
+        "areaM2": 89.79,
+        "distanceKm": null
+      }
+    ],
+    "competitivePosition": {
+      "status": "SIN_BENCHMARK",
+      "confidence": "insufficient",
+      "narrativeLong": "Segmento muy especifico o con muestras dispersas. Mejor comparar con segmento adyacente o pricing manual con dueno.",
+      "narrativeShort": "COD alto o data antigua — sin confianza estadistica"
+    }
+  },
+  "lastSyncedAt": "2026-08-14T12:00:25.855Z",
+  "createdAt": "2026-04-30T21:04:03.382Z",
+  "updatedAt": "2026-12-01T22:00:32.547Z",
+  "publishedAt": "2026-12-01T22:00:32.571Z",
+  "locale": "es-CO",
+  "coverUrl": "https://hayexperiencia.com/media/propiedades/8077990/00.jpg",
+  "galleryUrls": [
+    "https://hayexperiencia.com/media/propiedades/8077990/00.jpg",
+    "https://hayexperiencia.com/media/propiedades/8077990/01.jpg",
+    "https://hayexperiencia.com/media/propiedades/8077990/02.jpg",
+    "https://hayexperiencia.com/media/propiedades/8077990/03.jpg",
+    "https://hayexperiencia.com/media/propiedades/8077990/04.jpg"
+  ],
+  "wasiUrl": null,
+  "address": {
+    "id": 57049,
+    "country": "Colombia",
+    "department": "Antioquia",
+    "city": "Rionegro",
+    "neighborhood": null,
+    "lat": 6.18,
+    "lng": -75.35
+  },
+  "specs": {
+    "id": 57037,
+    "areaConstruida": null,
+    "areaLote": 119,
+    "rooms": 0,
+    "bathrooms": 0,
+    "parking": 0,
+    "floors": null,
+    "yearBuilt": null,
+    "estrato": null
+  },
+  "features": null,
+  "financial": {
+    "id": 57037,
+    "price": "290000000",
+    "currency": "COP",
+    "administracion": null,
+    "predial": null,
+    "valorMetroCuadrado": null
+  },
+  "cover": null,
+  "gallery": [],
+  "zone": null,
+  "project": null,
+  "seo": null,
+  "localizations": []
+}

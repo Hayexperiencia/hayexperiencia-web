@@ -1,0 +1,111 @@
+{
+  "id": 28956,
+  "documentId": "s3pckb1284eo2fgnpchvcub4",
+  "title": "🏞️ Finca en El Peñol 🏞️ 220 M🏞️",
+  "slug": "finca-en-el-penol-220-m-7694197",
+  "wasiId": "7694197",
+  "type": "finca",
+  "transaction": "venta",
+  "status": "retirado",
+  "description": "<p><strong>🏞️ Finca&nbsp;en El Pe&ntilde;ol 🏞️</strong></p>\n\n<p><strong>📍 Ubicaci&oacute;n:</strong></p>\n\n<ul>\n <li>Vereda La Magdalena</li>\n <li>A solo 15 km del Pe&ntilde;ol 🚗 y 9 km de San Vicente 🏘️</li>\n</ul>\n\n<p><strong>📐 Caracter&iacute;sticas del Lote:</strong></p>\n\n<ul>\n <li>&Aacute;rea total: 1973 m&sup2;</li>\n <li>A orilla de carretera 🛣️</li>\n <li>Abundante agua 💧 y energ&iacute;a ⚡</li>\n</ul>\n\n<p><strong>🏡 Casa:</strong></p>\n\n<ul>\n <li>&Aacute;rea construida: 70 m&sup2; (reci&eacute;n remodelada 🛠️)</li>\n <li>2 habitaciones 🛏️🛏️</li>\n <li>2 ba&ntilde;os 🚿🚽</li>\n <li>Sal&oacute;n comedor con ventanales 🪟</li>\n <li>Bella panor&aacute;mica 🌄</li>\n</ul>\n\n<p><strong>🌿 Instalaciones adicionales:</strong></p>\n\n<ul>\n <li>Huerta org&aacute;nica 🌱</li>\n <li>Lote de 1000 m&sup2; para tratamiento ecol&oacute;gico ♻️</li>\n <li>Parqueadero techado para un carro 🚗</li>\n</ul>\n\n<p><strong>🚪 Accesos:</strong></p>\n\n<ul>\n <li>2 entradas</li>\n</ul>\n\n<p><strong>&iexcl;Oportunidad &Uacute;nica!</strong> 🎉 No dejes pasar la oportunidad de adquirir este hermoso lote con una casa reci&eacute;n remodelada y todas las comodidades que necesitas para disfrutar de un estilo de vida ecol&oacute;gico y tranquilo. Ideal para familias, emprendedores ecol&oacute;gicos o quienes buscan un lugar para desconectarse y disfrutar de la naturaleza.</p>\n\n<p>📞 Interesados pueden contactarme para m&aacute;s detalles o para programar una visita.</p>\n\n<p>&nbsp;</p>\n\n<p>&nbsp;</p>\n",
+  "shortDescription": null,
+  "video": null,
+  "tour360Url": null,
+  "enrichedData": {
+    "version": 2,
+    "proximity": {
+      "narrativeShort": "18.9km de autopista, 9.5km del casco urbano, 27.0km del aeropuerto JMC",
+      "distanceToMedellinKm": 40.4,
+      "distanceToAutopistaKm": 18.9,
+      "distanceToAirportJmcKm": 27,
+      "distanceToCascoUrbanoKm": 9.5
+    },
+    "computedAt": "2026-12-01T22:00:24.807402+00:00",
+    "disclaimer": "Estimacion referencial calculada automaticamente desde 22,499 listings de mercado. NO constituye avaluo certificado. Para avaluos legales (escrituras, garantias, juicios) consultar profesional inscrito en RAA (Ley 1673/2013).",
+    "depreciation": {
+      "yearBuilt": null,
+      "confidence": "insufficient",
+      "narrativeLong": "Wasi no tiene building_date para esta propiedad. Verificar con dueno antes de mostrar al cliente.",
+      "narrativeShort": "Sin dato de ano de construccion"
+    },
+    "republishedIn": {
+      "count": 0,
+      "domains": [],
+      "matchType": null
+    },
+    "marketActivity": {
+      "saturationLabel": "sin_data"
+    },
+    "marketBenchmark": {
+      "level": "L4",
+      "method": "comparables_jerarquicos_v2",
+      "segment": {
+        "city": "El Peñol",
+        "family": "campestre",
+        "areaBand": "sin-banda",
+        "transaction": "venta",
+        "propertyType": "finca"
+      },
+      "confidence": "insufficient",
+      "comparablesCount": 0
+    },
+    "comparablesPublic": [],
+    "competitivePosition": {
+      "status": "SIN_BENCHMARK",
+      "confidence": "insufficient",
+      "narrativeLong": "Segmento muy especifico o con muestras dispersas. Mejor comparar con segmento adyacente o pricing manual con dueno.",
+      "narrativeShort": "Solo 0 comparables — sin confianza estadistica"
+    }
+  },
+  "lastSyncedAt": "2026-06-26T18:00:31.070Z",
+  "createdAt": "2026-04-30T21:04:03.697Z",
+  "updatedAt": "2026-12-01T22:00:25.022Z",
+  "publishedAt": "2026-12-01T22:00:25.049Z",
+  "locale": "es-CO",
+  "coverUrl": "https://hayexperiencia.com/media/propiedades/7694197/00.jpg",
+  "galleryUrls": [
+    "https://hayexperiencia.com/media/propiedades/7694197/00.jpg",
+    "https://hayexperiencia.com/media/propiedades/7694197/01.jpg",
+    "https://hayexperiencia.com/media/propiedades/7694197/02.jpg",
+    "https://hayexperiencia.com/media/propiedades/7694197/03.jpg",
+    "https://hayexperiencia.com/media/propiedades/7694197/04.jpg",
+    "https://hayexperiencia.com/media/propiedades/7694197/05.jpg",
+    "https://hayexperiencia.com/media/propiedades/7694197/06.jpg"
+  ],
+  "wasiUrl": null,
+  "address": {
+    "id": 57036,
+    "country": "Colombia",
+    "department": "Antioquia",
+    "city": "El Peñol",
+    "neighborhood": null,
+    "lat": 6.3,
+    "lng": -75.22
+  },
+  "specs": {
+    "id": 57024,
+    "areaConstruida": null,
+    "areaLote": null,
+    "rooms": 0,
+    "bathrooms": 0,
+    "parking": 0,
+    "floors": null,
+    "yearBuilt": null,
+    "estrato": null
+  },
+  "features": null,
+  "financial": {
+    "id": 57024,
+    "price": "220000000",
+    "currency": "COP",
+    "administracion": null,
+    "predial": null,
+    "valorMetroCuadrado": null
+  },
+  "cover": null,
+  "gallery": [],
+  "zone": null,
+  "project": null,
+  "seo": null,
+  "localizations": []
+}

@@ -1,0 +1,191 @@
+{
+  "id": 28994,
+  "documentId": "p1n7rbw7kjujtribqrtj92dp",
+  "title": "🌄 Lotes campestres en La Frontera – Espacio, y naturaleza 🛣️",
+  "slug": "lotes-campestres-en-la-frontera-espacio-y-naturaleza-9068238",
+  "wasiId": "9068238",
+  "type": "lote",
+  "transaction": "venta",
+  "status": "retirado",
+  "description": "<p><strong>🌄 Lotes campestres en La Frontera &ndash; Naturaleza, comodidad y excelente acceso 🛣️</strong></p>\n\n<p>&iexcl;Vive rodeado de paisajes verdes y aire puro en un proyecto &uacute;nico! 🌿<br />\n📍 <strong>22 lotes disponibles</strong> en <strong>La Frontera</strong>, a solo <strong>15 minutos de Marinilla</strong><br />\n📐 &Aacute;reas desde <strong>1.506 m&sup2; hasta 4.309 m&sup2;</strong><br />\n💰 Valor: <strong>$190.000 por metro cuadrado</strong><br />\n🚗 <strong>Dos v&iacute;as de acceso</strong> y v&iacute;as en excelente estado</p>\n\n<p>🌳 Cada lote cuenta con <strong>cerco vivo</strong>, ideal para privacidad y armon&iacute;a con el entorno<br />\n🏀 <strong>Cancha m&uacute;ltiple</strong><br />\n🚪 <strong>Porter&iacute;a privada</strong><br />\n🎠 <strong>Zona de recreo</strong> para toda la familia<br />\n&nbsp;</p>\n\n<p>Se entrega con todas las acometidas de servicios publicos&nbsp;</p>\n\n<p><br />\nCon urbanismo y alcanterillado, acometidas agua y luz</p>\n\n<p>Un lugar ideal para construir tu casa so&ntilde;ada o invertir en una zona con alta proyecci&oacute;n 🌟</p>\n\n<p>📲 &iexcl;Cont&aacute;ctanos y agenda tu visita hoy mismo!</p>\n",
+  "shortDescription": null,
+  "video": null,
+  "tour360Url": null,
+  "enrichedData": {
+    "version": 2,
+    "proximity": {
+      "narrativeShort": "Sin coordenadas — no calculable"
+    },
+    "computedAt": "2026-12-01T22:00:47.667467+00:00",
+    "disclaimer": "Estimacion referencial calculada automaticamente desde 22,499 listings de mercado. NO constituye avaluo certificado. Para avaluos legales (escrituras, garantias, juicios) consultar profesional inscrito en RAA (Ley 1673/2013).",
+    "depreciation": {
+      "applicable": false,
+      "narrativeShort": "No aplica — es lote, no construccion"
+    },
+    "republishedIn": {
+      "count": 0,
+      "domains": [],
+      "matchType": null
+    },
+    "marketActivity": {
+      "newInLast30Days": 1,
+      "saturationLabel": "escaso",
+      "medianListingAgeMonths": 0,
+      "competitorListingsActive": 1
+    },
+    "marketBenchmark": {
+      "level": "L3",
+      "codPct": 49.3,
+      "method": "comparables_jerarquicos_v2",
+      "p25PxM2": 15000,
+      "p75PxM2": 92000,
+      "segment": {
+        "city": "El Santuario",
+        "family": "lote",
+        "areaBand": "1.5-3k m²",
+        "transaction": "venta",
+        "propertyType": "lote"
+      },
+      "p25Price": 230000000,
+      "p75Price": 2700000000,
+      "confidence": "insufficient",
+      "medianPxM2": 75000,
+      "medianPrice": 300000000,
+      "levelCriteria": "misma ciudad, solo familia",
+      "comparablesRaw": 5,
+      "comparablesCount": 5,
+      "medianRecencyMonths": 0
+    },
+    "comparablesPublic": [
+      {
+        "pxM2": 120000,
+        "zone": "El Socorro",
+        "price": 120000000,
+        "title": "Se vende Lote con pequeña finca",
+        "areaM2": 1000,
+        "distanceKm": null
+      },
+      {
+        "pxM2": 92000,
+        "zone": "El santuario",
+        "price": 230000000,
+        "title": "Lote en El Santuario — El Santuario",
+        "areaM2": 2500,
+        "distanceKm": null
+      },
+      {
+        "pxM2": 75000,
+        "zone": "Vereda Cruces",
+        "price": 300000000,
+        "title": "Venta lote Cruces El Santuario",
+        "areaM2": 4000,
+        "distanceKm": null
+      },
+      {
+        "pxM2": 15000,
+        "zone": "San Eusebio",
+        "price": 2700000000,
+        "title": "Lote grande en venta",
+        "areaM2": 180000,
+        "distanceKm": null
+      },
+      {
+        "pxM2": 12000,
+        "zone": "San Eusebio",
+        "price": 4200000000,
+        "title": "Lote de gran tamaño en venta",
+        "areaM2": 350000,
+        "distanceKm": null
+      }
+    ],
+    "competitivePosition": {
+      "status": "SIN_BENCHMARK",
+      "confidence": "insufficient",
+      "narrativeLong": "Segmento muy especifico o con muestras dispersas. Mejor comparar con segmento adyacente o pricing manual con dueno.",
+      "narrativeShort": "COD alto o data antigua — sin confianza estadistica"
+    }
+  },
+  "lastSyncedAt": "2026-05-04T12:00:10.187Z",
+  "createdAt": "2026-04-30T21:04:02.606Z",
+  "updatedAt": "2026-12-01T22:00:47.940Z",
+  "publishedAt": "2026-12-01T22:00:47.967Z",
+  "locale": "es-CO",
+  "coverUrl": "https://hayexperiencia.com/media/propiedades/9068238/00.jpg",
+  "galleryUrls": [
+    "https://hayexperiencia.com/media/propiedades/9068238/00.jpg",
+    "https://hayexperiencia.com/media/propiedades/9068238/01.jpg",
+    "https://hayexperiencia.com/media/propiedades/9068238/02.jpg",
+    "https://hayexperiencia.com/media/propiedades/9068238/03.jpg",
+    "https://hayexperiencia.com/media/propiedades/9068238/04.jpg",
+    "https://hayexperiencia.com/media/propiedades/9068238/05.jpg",
+    "https://hayexperiencia.com/media/propiedades/9068238/06.jpg",
+    "https://hayexperiencia.com/media/propiedades/9068238/07.jpg",
+    "https://hayexperiencia.com/media/propiedades/9068238/08.jpg",
+    "https://hayexperiencia.com/media/propiedades/9068238/09.jpg",
+    "https://hayexperiencia.com/media/propiedades/9068238/10.jpg",
+    "https://hayexperiencia.com/media/propiedades/9068238/11.jpg",
+    "https://hayexperiencia.com/media/propiedades/9068238/12.jpg",
+    "https://hayexperiencia.com/media/propiedades/9068238/13.jpg",
+    "https://hayexperiencia.com/media/propiedades/9068238/14.jpg",
+    "https://hayexperiencia.com/media/propiedades/9068238/15.jpg",
+    "https://hayexperiencia.com/media/propiedades/9068238/16.jpg",
+    "https://hayexperiencia.com/media/propiedades/9068238/17.jpg",
+    "https://hayexperiencia.com/media/propiedades/9068238/18.jpg",
+    "https://hayexperiencia.com/media/propiedades/9068238/19.jpg",
+    "https://hayexperiencia.com/media/propiedades/9068238/20.jpg",
+    "https://hayexperiencia.com/media/propiedades/9068238/21.jpg",
+    "https://hayexperiencia.com/media/propiedades/9068238/22.jpg",
+    "https://hayexperiencia.com/media/propiedades/9068238/23.jpg",
+    "https://hayexperiencia.com/media/propiedades/9068238/24.jpg",
+    "https://hayexperiencia.com/media/propiedades/9068238/25.jpg",
+    "https://hayexperiencia.com/media/propiedades/9068238/26.jpg",
+    "https://hayexperiencia.com/media/propiedades/9068238/27.jpg",
+    "https://hayexperiencia.com/media/propiedades/9068238/28.jpg",
+    "https://hayexperiencia.com/media/propiedades/9068238/29.jpg",
+    "https://hayexperiencia.com/media/propiedades/9068238/30.jpg",
+    "https://hayexperiencia.com/media/propiedades/9068238/31.jpg",
+    "https://hayexperiencia.com/media/propiedades/9068238/32.jpg",
+    "https://hayexperiencia.com/media/propiedades/9068238/33.jpg",
+    "https://hayexperiencia.com/media/propiedades/9068238/34.jpg",
+    "https://hayexperiencia.com/media/propiedades/9068238/35.jpg",
+    "https://hayexperiencia.com/media/propiedades/9068238/36.jpg",
+    "https://hayexperiencia.com/media/propiedades/9068238/37.jpg",
+    "https://hayexperiencia.com/media/propiedades/9068238/38.jpg"
+  ],
+  "wasiUrl": null,
+  "address": {
+    "id": 57074,
+    "country": "Colombia",
+    "department": "Antioquia",
+    "city": "Santuario",
+    "neighborhood": null,
+    "lat": null,
+    "lng": null
+  },
+  "specs": {
+    "id": 57062,
+    "areaConstruida": null,
+    "areaLote": 1506,
+    "rooms": 0,
+    "bathrooms": 0,
+    "parking": 0,
+    "floors": null,
+    "yearBuilt": null,
+    "estrato": null
+  },
+  "features": null,
+  "financial": {
+    "id": 57062,
+    "price": "286000000",
+    "currency": "COP",
+    "administracion": null,
+    "predial": null,
+    "valorMetroCuadrado": null
+  },
+  "cover": null,
+  "gallery": [],
+  "zone": null,
+  "project": null,
+  "seo": null,
+  "localizations": []
+}

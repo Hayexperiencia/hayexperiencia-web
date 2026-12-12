@@ -1,0 +1,184 @@
+{
+  "id": 29004,
+  "documentId": "m2nfr1klev70p7ugkxirnkp6",
+  "title": "🌿 ¡Lote con cabaña en madera en medio de la naturaleza! 🏕️🐾",
+  "slug": "lote-con-cabana-en-madera-en-medio-de-la-naturaleza-9275562",
+  "wasiId": "9275562",
+  "type": "lote",
+  "transaction": "venta",
+  "status": "retirado",
+  "description": "<p><strong>+</strong></p>\n\n<p>&iquest;Qui&eacute;n est&aacute; listo para vivir rodeado de naturaleza? 🦆🌲🐟<br />\n&iexcl;Esta es tu oportunidad de tener tu propio refugio campestre a solo minutos de la ciudad!</p>\n\n<p>📍<strong>Ubicaci&oacute;n privilegiada:</strong><br />\nVereda La Hondita, sector Pinares &ndash; V&iacute;a Guarne - Rionegro<br />\n✅ A solo 15 minutos del T&uacute;nel de Oriente, Aeropuerto ✈️, Hospital San Vicente 🏥 y Llanogrande ⛰️</p>\n\n<p>🏡 <strong>Incluye hermosa caba&ntilde;a de madera inmunizada:</strong><br />\n▪️ 30 m&sup2; construidos con ba&ntilde;o + cocina integral<br />\n▪️ Deck de 20 m&sup2; tambi&eacute;n en madera inmunizada<br />\n▪️ &iexcl;50 m&sup2; de encanto natural listos para disfrutar!</p>\n\n<p>🌟 <strong>Caracter&iacute;sticas del lote &ndash; 4.000 m&sup2; de pura tranquilidad:</strong><br />\n🐟 Lago con nacimiento de agua<br />\n🎋 Cerca natural<br />\n🏗️ Doble banqueo listo para construir<br />\n💧 Acueducto con contador<br />\n⚡ Energ&iacute;a con contador<br />\n💨 Gas con pipeta<br />\n🚽 Pozo s&eacute;ptico<br />\n🛣️ Rieles de acceso<br />\n🚪 Portada privada<br />\n📊 Estrato 2</p>\n\n<p>💰 <strong>Precio de oportunidad: $680.000.000</strong><br />\n🚫 <strong>No se reciben permutas</strong></p>\n\n<p>✨ <strong>&iquest;Te imaginas despertar con el sonido del agua, respirar aire puro y vivir rodeado de &aacute;rboles?</strong> Este lote no es solo un terreno: es una experiencia, un estilo de vida, un espacio listo para construir sue&ntilde;os. Ya sea como finca de descanso, inversi&oacute;n o tu hogar permanente, aqu&iacute; tienes un pedazo de para&iacute;so a solo minutos de la ciudad. &iexcl;Y lo mejor, ya cuenta con todo lo necesario para disfrutarlo desde el primer d&iacute;a! 🌳💚</p>\n\n<p>📞 <strong>Cont&aacute;ctanos ahora y ven a conocerlo. &iexcl;Te vas a enamorar!</strong> ❤️🏞️</p>\n",
+  "shortDescription": null,
+  "video": null,
+  "tour360Url": null,
+  "enrichedData": {
+    "version": 2,
+    "proximity": {
+      "narrativeShort": "Sin coordenadas — no calculable"
+    },
+    "computedAt": "2026-12-01T22:00:53.484650+00:00",
+    "disclaimer": "Estimacion referencial calculada automaticamente desde 22,499 listings de mercado. NO constituye avaluo certificado. Para avaluos legales (escrituras, garantias, juicios) consultar profesional inscrito en RAA (Ley 1673/2013).",
+    "depreciation": {
+      "applicable": false,
+      "narrativeShort": "No aplica — es lote, no construccion"
+    },
+    "republishedIn": {
+      "count": 0,
+      "domains": [],
+      "matchType": null
+    },
+    "marketActivity": {
+      "newInLast30Days": 28,
+      "saturationLabel": "moderado",
+      "medianListingAgeMonths": 0,
+      "competitorListingsActive": 28
+    },
+    "marketBenchmark": {
+      "level": "L2",
+      "codPct": 27.4,
+      "method": "comparables_jerarquicos_v2",
+      "p25PxM2": 98812,
+      "p75PxM2": 144717,
+      "segment": {
+        "city": "Guarne",
+        "family": "lote",
+        "areaBand": "3-6k m²",
+        "transaction": "venta",
+        "propertyType": "lote"
+      },
+      "p25Price": 401250000,
+      "p75Price": 650000000,
+      "confidence": "low",
+      "medianPxM2": 129612,
+      "medianPrice": 490000000,
+      "levelCriteria": "misma ciudad + area ±50%",
+      "comparablesRaw": 25,
+      "comparablesCount": 22,
+      "medianRecencyMonths": 0
+    },
+    "comparablesPublic": [
+      {
+        "pxM2": 101250,
+        "zone": "Vereda San Jose",
+        "price": 405000000,
+        "title": "LOTE EN VENTA VEREDA SAN JOSE GUARNE",
+        "areaM2": 4000,
+        "distanceKm": null
+      },
+      {
+        "pxM2": 344234,
+        "zone": "PARCELACIÓN ALTOS DE LA MOLINA",
+        "price": 1400000000,
+        "title": "LOTE EN VENTA PARCELACIÓN ALTOS DE LA MOLINA",
+        "areaM2": 4067,
+        "distanceKm": null
+      },
+      {
+        "pxM2": 85121,
+        "zone": "Ovejas",
+        "price": 349000000,
+        "title": "Lote en Guarne San Vicente",
+        "areaM2": 4100,
+        "distanceKm": null
+      },
+      {
+        "pxM2": 130446,
+        "zone": "Vereda La Hondita",
+        "price": 500000000,
+        "title": "LOTE EN VENTA VEREDA LA HONDITA",
+        "areaM2": 3833,
+        "distanceKm": null
+      },
+      {
+        "pxM2": 130666,
+        "zone": "Vereda MontaÑez",
+        "price": 490000000,
+        "title": "LOTE EN VENTA",
+        "areaM2": 3750,
+        "distanceKm": null
+      }
+    ],
+    "competitivePosition": {
+      "status": "ALTO",
+      "confidence": "low",
+      "pxM2Market": 129612,
+      "pxM2Property": 170000,
+      "narrativeLong": "Esta propiedad esta 31.2% sobre la mediana del segmento (lote 3-6k m² Guarne, 22 comparables). Posicion: ALTO.",
+      "narrativeShort": "31.2% sobre mediana de Guarne",
+      "diffVsMedianCop": 161552000,
+      "diffVsMedianPct": 31.2
+    }
+  },
+  "lastSyncedAt": "2026-06-26T18:00:20.904Z",
+  "createdAt": "2026-04-30T21:04:02.280Z",
+  "updatedAt": "2026-12-01T22:00:53.625Z",
+  "publishedAt": "2026-12-01T22:00:53.650Z",
+  "locale": "es-CO",
+  "coverUrl": "https://hayexperiencia.com/media/propiedades/9275562/00.jpg",
+  "galleryUrls": [
+    "https://hayexperiencia.com/media/propiedades/9275562/00.jpg",
+    "https://hayexperiencia.com/media/propiedades/9275562/01.jpg",
+    "https://hayexperiencia.com/media/propiedades/9275562/02.jpg",
+    "https://hayexperiencia.com/media/propiedades/9275562/03.jpg",
+    "https://hayexperiencia.com/media/propiedades/9275562/04.jpg",
+    "https://hayexperiencia.com/media/propiedades/9275562/05.jpg",
+    "https://hayexperiencia.com/media/propiedades/9275562/06.jpg",
+    "https://hayexperiencia.com/media/propiedades/9275562/07.jpg",
+    "https://hayexperiencia.com/media/propiedades/9275562/08.jpg",
+    "https://hayexperiencia.com/media/propiedades/9275562/09.jpg",
+    "https://hayexperiencia.com/media/propiedades/9275562/10.jpg",
+    "https://hayexperiencia.com/media/propiedades/9275562/11.jpg",
+    "https://hayexperiencia.com/media/propiedades/9275562/12.jpg",
+    "https://hayexperiencia.com/media/propiedades/9275562/13.jpg",
+    "https://hayexperiencia.com/media/propiedades/9275562/14.jpg",
+    "https://hayexperiencia.com/media/propiedades/9275562/15.jpg",
+    "https://hayexperiencia.com/media/propiedades/9275562/16.jpg",
+    "https://hayexperiencia.com/media/propiedades/9275562/17.jpg",
+    "https://hayexperiencia.com/media/propiedades/9275562/18.jpg",
+    "https://hayexperiencia.com/media/propiedades/9275562/19.jpg",
+    "https://hayexperiencia.com/media/propiedades/9275562/20.jpg",
+    "https://hayexperiencia.com/media/propiedades/9275562/21.jpg",
+    "https://hayexperiencia.com/media/propiedades/9275562/22.jpg",
+    "https://hayexperiencia.com/media/propiedades/9275562/23.jpg",
+    "https://hayexperiencia.com/media/propiedades/9275562/24.jpg",
+    "https://hayexperiencia.com/media/propiedades/9275562/25.jpg",
+    "https://hayexperiencia.com/media/propiedades/9275562/26.jpg",
+    "https://hayexperiencia.com/media/propiedades/9275562/27.jpg"
+  ],
+  "wasiUrl": null,
+  "address": {
+    "id": 57084,
+    "country": "Colombia",
+    "department": "Antioquia",
+    "city": "Guarne",
+    "neighborhood": "La Honda Parte Alta",
+    "lat": null,
+    "lng": null
+  },
+  "specs": {
+    "id": 57072,
+    "areaConstruida": 30,
+    "areaLote": 4000,
+    "rooms": 1,
+    "bathrooms": 0,
+    "parking": 0,
+    "floors": null,
+    "yearBuilt": null,
+    "estrato": null
+  },
+  "features": null,
+  "financial": {
+    "id": 57072,
+    "price": "680000000",
+    "currency": "COP",
+    "administracion": null,
+    "predial": null,
+    "valorMetroCuadrado": null
+  },
+  "cover": null,
+  "gallery": [],
+  "zone": null,
+  "project": null,
+  "seo": null,
+  "localizations": []
+}

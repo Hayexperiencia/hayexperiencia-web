@@ -1,0 +1,120 @@
+{
+  "id": 29022,
+  "documentId": "l8dvr2tewh3ogmwsalfhrcdt",
+  "title": "Apartamento En Venta En Laureles",
+  "slug": "apartamento-en-venta-en-laureles-9822468",
+  "wasiId": "9822468",
+  "type": "apartamento",
+  "transaction": "venta",
+  "status": "activo",
+  "description": "<p>&Aacute;rea 48m2, 2&nbsp;alcobas, principal con ba&ntilde;o y vestier, closet, 1&nbsp;ba&ntilde;o&nbsp;auxiliare, alcoba de servicio con ba&ntilde;o, cocina integral&nbsp;y&nbsp;red de gas natural, zona de ropas, sala, comedor y balc&oacute;n.<br />\n<br />\nCerca a la av san juan, estaci&oacute;n metro estadio&nbsp;y excelentes rutas de transporte.</p>\n\n<p>Wasi 9822468</p>\n",
+  "shortDescription": null,
+  "video": null,
+  "tour360Url": null,
+  "enrichedData": {
+    "version": 2,
+    "proximity": {
+      "narrativeShort": "16.6km de autopista, 20.7km del aeropuerto JMC",
+      "distanceToMedellinKm": 1.2,
+      "distanceToAutopistaKm": 16.6,
+      "distanceToAirportJmcKm": 20.7
+    },
+    "computedAt": "2026-12-01T22:01:03.763001+00:00",
+    "disclaimer": "Estimacion referencial calculada automaticamente desde 22,499 listings de mercado. NO constituye avaluo certificado. Para avaluos legales (escrituras, garantias, juicios) consultar profesional inscrito en RAA (Ley 1673/2013).",
+    "depreciation": {
+      "yearBuilt": null,
+      "confidence": "insufficient",
+      "narrativeLong": "Wasi no tiene building_date para esta propiedad. Verificar con dueno antes de mostrar al cliente.",
+      "narrativeShort": "Sin dato de ano de construccion"
+    },
+    "republishedIn": {
+      "count": 0,
+      "domains": [],
+      "matchType": null
+    },
+    "marketActivity": {
+      "saturationLabel": "sin_data"
+    },
+    "marketBenchmark": {
+      "level": "L4",
+      "method": "comparables_jerarquicos_v2",
+      "segment": {
+        "city": "Medellín",
+        "family": "apto",
+        "areaBand": "<50m²",
+        "transaction": "venta",
+        "propertyType": "apartamento"
+      },
+      "confidence": "insufficient",
+      "comparablesCount": 0
+    },
+    "comparablesPublic": [],
+    "competitivePosition": {
+      "status": "SIN_BENCHMARK",
+      "confidence": "insufficient",
+      "narrativeLong": "Segmento muy especifico o con muestras dispersas. Mejor comparar con segmento adyacente o pricing manual con dueno.",
+      "narrativeShort": "Solo 0 comparables — sin confianza estadistica"
+    }
+  },
+  "lastSyncedAt": "2026-08-12T18:00:19.423Z",
+  "createdAt": "2026-04-30T21:04:01.462Z",
+  "updatedAt": "2026-12-01T22:01:03.976Z",
+  "publishedAt": "2026-12-01T22:01:04.010Z",
+  "locale": "es-CO",
+  "coverUrl": "https://hayexperiencia.com/media/propiedades/9822468/00.jpg",
+  "galleryUrls": [
+    "https://hayexperiencia.com/media/propiedades/9822468/00.jpg",
+    "https://hayexperiencia.com/media/propiedades/9822468/01.jpg",
+    "https://hayexperiencia.com/media/propiedades/9822468/02.jpg",
+    "https://hayexperiencia.com/media/propiedades/9822468/03.jpg",
+    "https://hayexperiencia.com/media/propiedades/9822468/04.jpg",
+    "https://hayexperiencia.com/media/propiedades/9822468/05.jpg",
+    "https://hayexperiencia.com/media/propiedades/9822468/06.jpg",
+    "https://hayexperiencia.com/media/propiedades/9822468/07.jpg",
+    "https://hayexperiencia.com/media/propiedades/9822468/08.jpg",
+    "https://hayexperiencia.com/media/propiedades/9822468/09.jpg",
+    "https://hayexperiencia.com/media/propiedades/9822468/10.jpg",
+    "https://hayexperiencia.com/media/propiedades/9822468/11.jpg",
+    "https://hayexperiencia.com/media/propiedades/9822468/12.jpg",
+    "https://hayexperiencia.com/media/propiedades/9822468/13.jpg",
+    "https://hayexperiencia.com/media/propiedades/9822468/14.jpg",
+    "https://hayexperiencia.com/media/propiedades/9822468/15.jpg",
+    "https://hayexperiencia.com/media/propiedades/9822468/16.jpg"
+  ],
+  "wasiUrl": null,
+  "address": {
+    "id": 57102,
+    "country": "Colombia",
+    "department": "Antioquia",
+    "city": "Medellín",
+    "neighborhood": "Laureles",
+    "lat": 6.25,
+    "lng": -75.59
+  },
+  "specs": {
+    "id": 57090,
+    "areaConstruida": 48,
+    "areaLote": 48,
+    "rooms": 2,
+    "bathrooms": 2,
+    "parking": 0,
+    "floors": null,
+    "yearBuilt": null,
+    "estrato": 6
+  },
+  "features": null,
+  "financial": {
+    "id": 57090,
+    "price": "475000000",
+    "currency": "COP",
+    "administracion": null,
+    "predial": null,
+    "valorMetroCuadrado": null
+  },
+  "cover": null,
+  "gallery": [],
+  "zone": null,
+  "project": null,
+  "seo": null,
+  "localizations": []
+}

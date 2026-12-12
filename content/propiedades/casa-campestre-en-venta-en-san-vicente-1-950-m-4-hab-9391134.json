@@ -1,0 +1,163 @@
+{
+  "id": 29018,
+  "documentId": "zuyv4239g29a5dajzwpwqrle",
+  "title": "Casa Campestre en venta en San Vicente – 1.950 m², 4 hab",
+  "slug": "casa-campestre-en-venta-en-san-vicente-1-950-m-4-hab-9391134",
+  "wasiId": "9391134",
+  "type": "otro",
+  "transaction": "venta",
+  "status": "activo",
+  "description": "<p>Casa campestre en venta en San Vicente Ferrer (Oriente Antioqueño), con 1.950 m² construidos, 4 habitaciones y 4 baños. Residencia de diseño contemporáneo, con espacios amplios, materiales de alta gama y acabados de lujo, y excelente conexión con la autopista Medellín–Bogotá y el aeropuerto. Precio: $1.950.000.000.</p><p><strong>Características</strong></p><ul><li>Área construida: 1.950 m²</li><li>4 habitaciones | 4 baños</li><li>Diseño arquitectónico contemporáneo, espacios amplios</li><li>Materiales de alta gama y acabados de lujo</li><li>A 7 minutos de la autopista Medellín–Bogotá y a 15 minutos del Aeropuerto José María Córdova</li></ul><p><strong>Ubicación y cercanías</strong></p><p>A 11,3 km del casco urbano de San Vicente, a 1,6 km de la autopista Medellín–Bogotá, a 8,2 km del Aeropuerto José María Córdova (Rionegro). Con conexión directa hacia Medellín por la autopista.</p><p><strong>Agenda una visita</strong></p><p>Escríbenos por WhatsApp o solicita más información. Hay Experiencia, inmobiliaria del Oriente Antioqueño.</p>",
+  "shortDescription": null,
+  "video": null,
+  "tour360Url": null,
+  "enrichedData": {
+    "version": 2,
+    "proximity": {
+      "narrativeShort": "1.6km de autopista, 11.3km del casco urbano, 8.2km del aeropuerto JMC",
+      "distanceToMedellinKm": 26.5,
+      "distanceToAutopistaKm": 1.6,
+      "distanceToAirportJmcKm": 8.2,
+      "distanceToCascoUrbanoKm": 11.3
+    },
+    "computedAt": "2026-12-01T22:01:01.219230+00:00",
+    "disclaimer": "Estimacion referencial calculada automaticamente desde 22,499 listings de mercado. NO constituye avaluo certificado. Para avaluos legales (escrituras, garantias, juicios) consultar profesional inscrito en RAA (Ley 1673/2013).",
+    "depreciation": {
+      "yearBuilt": null,
+      "confidence": "insufficient",
+      "narrativeLong": "Wasi no tiene building_date para esta propiedad. Verificar con dueno antes de mostrar al cliente.",
+      "narrativeShort": "Sin dato de ano de construccion"
+    },
+    "republishedIn": {
+      "count": 0,
+      "domains": [],
+      "matchType": null
+    },
+    "marketActivity": {
+      "saturationLabel": "sin_data"
+    },
+    "marketBenchmark": {
+      "level": "L3",
+      "codPct": 59.3,
+      "method": "comparables_jerarquicos_v2",
+      "p25PxM2": 95611,
+      "p75PxM2": 214805,
+      "segment": {
+        "city": "San Vicente Ferrer",
+        "family": "campestre",
+        "areaBand": ">1k m²",
+        "transaction": "venta",
+        "propertyType": "casa_campestre"
+      },
+      "p25Price": 850000000,
+      "p75Price": 1700000000,
+      "confidence": "insufficient",
+      "medianPxM2": 126923,
+      "medianPrice": 950000000,
+      "levelCriteria": "misma ciudad, solo familia",
+      "comparablesRaw": 11,
+      "comparablesCount": 9,
+      "medianRecencyMonths": 0
+    },
+    "comparablesPublic": [
+      {
+        "pxM2": 126923,
+        "zone": "VEREDA MONTEGRANDE",
+        "price": 330000000,
+        "title": "FINCA EN VENTA VEREDA MONTE GRANDE",
+        "areaM2": 2600,
+        "distanceKm": null
+      },
+      {
+        "pxM2": 271428,
+        "zone": "VEREDA CHAPARRAL",
+        "price": 950000000,
+        "title": "FINCA EN VENTA VEREDA CHAPARRAL SAN VICENTE DE FERRER",
+        "areaM2": 3500,
+        "distanceKm": null
+      },
+      {
+        "pxM2": 4933333,
+        "zone": "San vicente ferrer",
+        "price": 1480000000,
+        "title": "Finca en San Vicente Ferrer — SAN VICENTE FERRER",
+        "areaM2": 300,
+        "distanceKm": null
+      },
+      {
+        "pxM2": 5347826,
+        "zone": "San vicente ferrer",
+        "price": 615000000,
+        "title": "Finca en San Vicente Ferrer — SAN VICENTE FERRER",
+        "areaM2": 115,
+        "distanceKm": null
+      },
+      {
+        "pxM2": 146878,
+        "zone": "VEREDA LA ENEA",
+        "price": 600000000,
+        "title": "EN VENTA FINCA SAN VICENTE DE FERRER",
+        "areaM2": 4085,
+        "distanceKm": null
+      }
+    ],
+    "competitivePosition": {
+      "status": "SIN_BENCHMARK",
+      "confidence": "insufficient",
+      "narrativeLong": "Segmento muy especifico o con muestras dispersas. Mejor comparar con segmento adyacente o pricing manual con dueno.",
+      "narrativeShort": "COD alto o data antigua — sin confianza estadistica"
+    }
+  },
+  "lastSyncedAt": "2026-08-14T12:00:17.482Z",
+  "createdAt": "2026-04-30T21:04:01.699Z",
+  "updatedAt": "2026-12-01T22:01:01.520Z",
+  "publishedAt": "2026-12-01T22:01:01.573Z",
+  "locale": "es-CO",
+  "coverUrl": "https://hayexperiencia.com/media/propiedades/9391134/00.jpg",
+  "galleryUrls": [
+    "https://hayexperiencia.com/media/propiedades/9391134/00.jpg",
+    "https://hayexperiencia.com/media/propiedades/9391134/01.jpg",
+    "https://hayexperiencia.com/media/propiedades/9391134/02.jpg",
+    "https://hayexperiencia.com/media/propiedades/9391134/03.jpg",
+    "https://hayexperiencia.com/media/propiedades/9391134/04.jpg",
+    "https://hayexperiencia.com/media/propiedades/9391134/05.jpg",
+    "https://hayexperiencia.com/media/propiedades/9391134/06.jpg",
+    "https://hayexperiencia.com/media/propiedades/9391134/07.jpg"
+  ],
+  "wasiUrl": null,
+  "address": {
+    "id": 57098,
+    "country": "Colombia",
+    "department": "Antioquia",
+    "city": "San Vicente",
+    "neighborhood": null,
+    "lat": 6.18,
+    "lng": -75.35
+  },
+  "specs": {
+    "id": 57086,
+    "areaConstruida": 320,
+    "areaLote": 1950,
+    "rooms": 4,
+    "bathrooms": 4,
+    "parking": 0,
+    "floors": null,
+    "yearBuilt": null,
+    "estrato": null
+  },
+  "features": null,
+  "financial": {
+    "id": 57086,
+    "price": "1950000000",
+    "currency": "COP",
+    "administracion": null,
+    "predial": null,
+    "valorMetroCuadrado": null
+  },
+  "cover": null,
+  "gallery": [],
+  "zone": null,
+  "project": null,
+  "seo": null,
+  "localizations": []
+}

@@ -1,0 +1,108 @@
+{
+  "id": 29002,
+  "documentId": "ptk4m266737gikp9yehmt8wv",
+  "title": "😀 La oportunidad que esperabas para tener tu apartamento en Santuario",
+  "slug": "la-oportunidad-que-esperabas-para-tener-tu-apartamento-en-santuario-9239043",
+  "wasiId": "9239043",
+  "type": "apartamento",
+  "transaction": "venta",
+  "status": "retirado",
+  "description": "<p>La oportunidad que esperabas para tener tu apartamento en el Santuario, al mejor precio con una excelente ubicacion;&nbsp;te lo entregamos listo paa que lo termines con los acabaodos que tu elijas o si lo prefieeres lo hacemos por ti y te lo entregamos totalmente terminado.</p>\n\n<p>No dejes pasar esta oportunidad de inveesion</p>\n",
+  "shortDescription": null,
+  "video": null,
+  "tour360Url": null,
+  "enrichedData": {
+    "version": 2,
+    "proximity": {
+      "narrativeShort": "0.3km de autopista, 17.1km del aeropuerto JMC",
+      "distanceToMedellinKm": 36.3,
+      "distanceToAutopistaKm": 0.3,
+      "distanceToAirportJmcKm": 17.1
+    },
+    "computedAt": "2026-12-01T22:00:52.437235+00:00",
+    "disclaimer": "Estimacion referencial calculada automaticamente desde 22,499 listings de mercado. NO constituye avaluo certificado. Para avaluos legales (escrituras, garantias, juicios) consultar profesional inscrito en RAA (Ley 1673/2013).",
+    "depreciation": {
+      "yearBuilt": null,
+      "confidence": "insufficient",
+      "narrativeLong": "Wasi no tiene building_date para esta propiedad. Verificar con dueno antes de mostrar al cliente.",
+      "narrativeShort": "Sin dato de ano de construccion"
+    },
+    "republishedIn": {
+      "count": 0,
+      "domains": [],
+      "matchType": null
+    },
+    "marketActivity": {
+      "saturationLabel": "sin_data"
+    },
+    "marketBenchmark": {
+      "level": "L4",
+      "method": "comparables_jerarquicos_v2",
+      "segment": {
+        "city": "El Santuario",
+        "family": "apto",
+        "areaBand": "sin-banda",
+        "transaction": "venta",
+        "propertyType": "apartamento"
+      },
+      "confidence": "insufficient",
+      "comparablesCount": 0
+    },
+    "comparablesPublic": [],
+    "competitivePosition": {
+      "status": "SIN_BENCHMARK",
+      "confidence": "insufficient",
+      "narrativeLong": "Segmento muy especifico o con muestras dispersas. Mejor comparar con segmento adyacente o pricing manual con dueno.",
+      "narrativeShort": "Solo 0 comparables — sin confianza estadistica"
+    }
+  },
+  "lastSyncedAt": "2026-05-06T18:00:09.315Z",
+  "createdAt": "2026-04-30T21:04:02.349Z",
+  "updatedAt": "2026-12-01T22:00:52.759Z",
+  "publishedAt": "2026-12-01T22:00:52.780Z",
+  "locale": "es-CO",
+  "coverUrl": "https://hayexperiencia.com/media/propiedades/9239043/00.jpg",
+  "galleryUrls": [
+    "https://hayexperiencia.com/media/propiedades/9239043/00.jpg",
+    "https://hayexperiencia.com/media/propiedades/9239043/01.jpg",
+    "https://hayexperiencia.com/media/propiedades/9239043/02.jpg",
+    "https://hayexperiencia.com/media/propiedades/9239043/03.jpg",
+    "https://hayexperiencia.com/media/propiedades/9239043/04.jpg"
+  ],
+  "wasiUrl": "https://hayexperiencia.wasi.co/inmueble/9239043",
+  "address": {
+    "id": 57082,
+    "country": "Colombia",
+    "department": "Antioquia",
+    "city": "Santuario",
+    "neighborhood": "Arcoiris",
+    "lat": 6.14,
+    "lng": -75.27
+  },
+  "specs": {
+    "id": 57070,
+    "areaConstruida": null,
+    "areaLote": null,
+    "rooms": 3,
+    "bathrooms": 2,
+    "parking": 0,
+    "floors": null,
+    "yearBuilt": null,
+    "estrato": 3
+  },
+  "features": null,
+  "financial": {
+    "id": 57070,
+    "price": "170000000",
+    "currency": "COP",
+    "administracion": null,
+    "predial": null,
+    "valorMetroCuadrado": null
+  },
+  "cover": null,
+  "gallery": [],
+  "zone": null,
+  "project": null,
+  "seo": null,
+  "localizations": []
+}

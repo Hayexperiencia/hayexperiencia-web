@@ -1,0 +1,176 @@
+{
+  "id": 28933,
+  "documentId": "uig3ztharxjenm97ejbpkiio",
+  "title": "Portal de Alcaravanes - Apartamentos sobre plano",
+  "slug": "portal-de-alcaravanes-apartamentos-sobre-plano-10227416",
+  "wasiId": "10227416",
+  "type": "apartamento",
+  "transaction": "venta",
+  "status": "activo",
+  "description": "<p>Si est&aacute;s en busca de un apartamento acogedor y moderno en la hermosa ciudad de Marinilla, &iexcl;has llegado al lugar indicado! Este hermoso apartamento de 43 M2 se encuentra ubicado en una zona residencial tranquila e ideal para vivir en familia. Cuenta con excelentes v&iacute;as de acceso y cercan&iacute;a a centros comerciales, colegios, universidades y zonas urbanas para garantizar una vida c&oacute;moda y pr&aacute;ctica.</p>\n\n<p>Al ingresar a este encantador apartamento, te sorprender&aacute;n sus amplios y luminosos espacios. Con 2 alcobas y 2 ba&ntilde;os, este inmueble es perfecto para una familia peque&ntilde;a o una pareja en busca de su primer hogar. La habitaci&oacute;n principal cuenta con ba&ntilde;o en suite y un bello balc&oacute;n con vista panor&aacute;mica, donde podr&aacute;s disfrutar de la brisa y la tranquilidad del entorno.</p>\n\n<p>La moderna cocina integral con barra estilo americano es perfecta para preparar tus comidas favoritas y compartir con tus seres queridos. Adem&aacute;s, cuenta con servicios de agua, electricidad y gas domiciliario para tu comodidad y seguridad.</p>\n\n<p>Entre las comodidades internas que ofrece este apartamento, se destaca un agradable piso de madera, cl&oacute;sets empotrados para un excelente aprovechamiento de espacio, turco para relajar cuerpo y mente, y un calentador para garantizar el confort y bienestar en cualquier clima.</p>\n\n<p>Este inmueble tambi&eacute;n cuenta con caracter&iacute;sticas externas que te encantar&aacute;n. Podr&aacute;s disfrutar de un acceso pavimentado en perfectas condiciones, y de &aacute;reas sociales como sal&oacute;n comunal y zona infantil, ideales para compartir con amigos y vecinos. Adem&aacute;s, cuenta con ascensor para facilitar tu movilidad y un gimnasio para mantenerte en forma sin salir de casa.</p>\n\n<p>La seguridad es una prioridad en este apartamento, por lo que cuenta con vigilancia las 24 horas y parqueadero para tus visitantes. Tambi&eacute;n podr&aacute;s disfrutar de las zonas verdes y deportivas cercanas para pasar momentos de recreaci&oacute;n y diversi&oacute;n. Si tienes alg&uacute;n familiar con discapacidad, no te preocupes, este inmueble tiene acceso para ellos.</p>\n\n<p>Pero eso no es todo, este apartamento tiene un jard&iacute;n con hermosos &aacute;rboles frutales, un lago y una hermosa vista que te har&aacute; sentir en contacto con la naturaleza en todo momento. Adem&aacute;s, su cercan&iacute;a a &aacute;reas tur&iacute;sticas garantiza que nunca te faltar&aacute;n lugares por descubrir y disfrutar. &iexcl;No pierdas la oportunidad de vivir en un lugar &uacute;nico y especial como este! Cont&aacute;ctanos y agenda una visita hoy mismo. &iexcl;Te esperamos!</p>\n",
+  "shortDescription": null,
+  "video": null,
+  "tour360Url": null,
+  "enrichedData": {
+    "version": 2,
+    "proximity": {
+      "narrativeShort": "1.6km de autopista, 1.6km del casco urbano, 8.2km del aeropuerto JMC",
+      "distanceToMedellinKm": 26.5,
+      "distanceToAutopistaKm": 1.6,
+      "distanceToAirportJmcKm": 8.2,
+      "distanceToCascoUrbanoKm": 1.6
+    },
+    "computedAt": "2026-12-01T22:00:09.757228+00:00",
+    "disclaimer": "Estimacion referencial calculada automaticamente desde 22,499 listings de mercado. NO constituye avaluo certificado. Para avaluos legales (escrituras, garantias, juicios) consultar profesional inscrito en RAA (Ley 1673/2013).",
+    "depreciation": {
+      "yearBuilt": null,
+      "confidence": "insufficient",
+      "narrativeLong": "Wasi no tiene building_date para esta propiedad. Verificar con dueno antes de mostrar al cliente.",
+      "narrativeShort": "Sin dato de ano de construccion"
+    },
+    "republishedIn": {
+      "count": 0,
+      "domains": [],
+      "matchType": null
+    },
+    "marketActivity": {
+      "newInLast30Days": 13,
+      "saturationLabel": "moderado",
+      "medianListingAgeMonths": 0,
+      "competitorListingsActive": 15
+    },
+    "marketBenchmark": {
+      "level": "L1",
+      "codPct": 7.3,
+      "method": "comparables_jerarquicos_v2",
+      "p25PxM2": 5809090,
+      "p75PxM2": 6560815,
+      "segment": {
+        "city": "Marinilla",
+        "family": "apto",
+        "areaBand": "<50m²",
+        "transaction": "venta",
+        "propertyType": "apartamento"
+      },
+      "p25Price": 312500000,
+      "p75Price": 370000000,
+      "confidence": "medium",
+      "medianPxM2": 6315789,
+      "medianPrice": 350000000,
+      "levelCriteria": "radio 8km + area ±40%",
+      "comparablesRaw": 25,
+      "comparablesCount": 23,
+      "medianRecencyMonths": 0
+    },
+    "comparablesPublic": [
+      {
+        "pxM2": 4074074,
+        "zone": "Sauces",
+        "price": 220000000,
+        "title": "APARTAMENTO QUINTO PISO LUNA VERDE",
+        "areaM2": 54,
+        "distanceKm": 0.4
+      },
+      {
+        "pxM2": 6603773,
+        "zone": "Alcaravanes",
+        "price": 350000000,
+        "title": "APARTAMENTO DECIMO PISO COLINA DE ALCARAVANES",
+        "areaM2": 53,
+        "distanceKm": 0.6
+      },
+      {
+        "pxM2": 6727272,
+        "zone": "Colina de Alcaravanes",
+        "price": 370000000,
+        "title": "Venta apartamento Colina de Alcaravanes",
+        "areaM2": 55,
+        "distanceKm": 0.5
+      },
+      {
+        "pxM2": 6375718,
+        "zone": "Marinilla",
+        "price": 355000000,
+        "title": "Apartamento en Marinilla — MARINILLA",
+        "areaM2": 55.68,
+        "distanceKm": 0.6
+      },
+      {
+        "pxM2": 6386014,
+        "zone": "Colina de Alcaravanes",
+        "price": 358000000,
+        "title": "Apartameto Venta- Unidad Cerrada Colina de Alcaravanes",
+        "areaM2": 56.06,
+        "distanceKm": 0.5
+      }
+    ],
+    "competitivePosition": {
+      "status": "ALTO",
+      "confidence": "medium",
+      "pxM2Market": 6315789,
+      "pxM2Property": 6938372,
+      "narrativeLong": "Esta propiedad esta 9.9% sobre la mediana del segmento (apartamento <50m² Marinilla, 23 comparables). Posicion: ALTO.",
+      "narrativeShort": "9.9% sobre mediana de Marinilla",
+      "diffVsMedianCop": 26771072,
+      "diffVsMedianPct": 9.9
+    }
+  },
+  "lastSyncedAt": "2026-08-14T12:00:07.111Z",
+  "createdAt": "2026-07-29T18:00:09.246Z",
+  "updatedAt": "2026-12-01T22:00:10.001Z",
+  "publishedAt": "2026-12-01T22:00:10.070Z",
+  "locale": "es-CO",
+  "coverUrl": "https://hayexperiencia.com/media/propiedades/10227416/00.jpg",
+  "galleryUrls": [
+    "https://hayexperiencia.com/media/propiedades/10227416/00.jpg",
+    "https://hayexperiencia.com/media/propiedades/10227416/01.jpg",
+    "https://hayexperiencia.com/media/propiedades/10227416/02.jpg",
+    "https://hayexperiencia.com/media/propiedades/10227416/03.jpg",
+    "https://hayexperiencia.com/media/propiedades/10227416/04.jpg",
+    "https://hayexperiencia.com/media/propiedades/10227416/05.jpg",
+    "https://hayexperiencia.com/media/propiedades/10227416/06.jpg",
+    "https://hayexperiencia.com/media/propiedades/10227416/07.jpg",
+    "https://hayexperiencia.com/media/propiedades/10227416/08.jpg",
+    "https://hayexperiencia.com/media/propiedades/10227416/09.jpg",
+    "https://hayexperiencia.com/media/propiedades/10227416/10.jpg",
+    "https://hayexperiencia.com/media/propiedades/10227416/11.jpg",
+    "https://hayexperiencia.com/media/propiedades/10227416/12.jpg",
+    "https://hayexperiencia.com/media/propiedades/10227416/13.jpg"
+  ],
+  "wasiUrl": null,
+  "address": {
+    "id": 57013,
+    "country": "Colombia",
+    "department": "Antioquia",
+    "city": "Marinilla",
+    "neighborhood": "Alcaravanes",
+    "lat": 6.18,
+    "lng": -75.35
+  },
+  "specs": {
+    "id": 57001,
+    "areaConstruida": 43,
+    "areaLote": 43,
+    "rooms": 2,
+    "bathrooms": 2,
+    "parking": 1,
+    "floors": null,
+    "yearBuilt": null,
+    "estrato": 3
+  },
+  "features": null,
+  "financial": {
+    "id": 57001,
+    "price": "298350000",
+    "currency": "COP",
+    "administracion": null,
+    "predial": null,
+    "valorMetroCuadrado": null
+  },
+  "cover": null,
+  "gallery": [],
+  "zone": null,
+  "project": null,
+  "seo": null,
+  "localizations": []
+}

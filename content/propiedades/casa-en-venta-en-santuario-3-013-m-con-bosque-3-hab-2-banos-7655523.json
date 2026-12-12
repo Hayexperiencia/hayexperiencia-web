@@ -1,0 +1,125 @@
+{
+  "id": 28955,
+  "documentId": "zj5ss5xpzalcsrjhp3q9ewpu",
+  "title": "Casa en venta en Santuario – 3.013 m² con bosque, 3 hab, 2 baños",
+  "slug": "casa-en-venta-en-santuario-3-013-m-con-bosque-3-hab-2-banos-7655523",
+  "wasiId": "7655523",
+  "type": "casa",
+  "transaction": "venta",
+  "status": "activo",
+  "description": "<p>Casa en venta en Santuario (Oriente Antioqueño), sobre un terreno de 3.013 m² con bosque reforestado y árboles frutales. Tiene 3 alcobas, 2 baños y agua propia; la casa principal es de 100 m² y cuenta con un cuarto de herramientas de 16 m². Estrato 1. Precio: $540.000.000.</p><p><strong>Características</strong></p><ul><li>Terreno: 3.013 m² | Casa principal: 100 m² + cuarto de herramientas: 16 m²</li><li>3 alcobas | 2 baños</li><li>Agua propia</li><li>Árboles frutales: limón, mango, mandarina y naranja</li><li>Bosque reforestado con arrayán, pino y guayacán</li><li>Lote cerrado con cerco vivo (eugenio y pino) y portón</li><li>Explanación de 600 m² lista para construir</li><li>Accesos: 4 min al Santuario, 15 min a Granada, 30 min a Guatapé (vía pavimentada)</li><li>Estrato 1 | Predial aprox. $30.000/año</li><li>Sin restricciones para licencias de construcción</li><li>Actualmente en proindiviso (33%); propietarios dispuestos a iniciar escrituración</li></ul><p><strong>Ubicación y cercanías</strong></p><p>A 3,4 km de la autopista Medellín–Bogotá, a 20,6 km del Aeropuerto José María Córdova (Rionegro). Con conexión directa hacia Medellín por la autopista.</p><p><strong>Agenda una visita</strong></p><p>Escríbenos por WhatsApp o solicita más información. Hay Experiencia, inmobiliaria del Oriente Antioqueño.</p>",
+  "shortDescription": null,
+  "video": null,
+  "tour360Url": null,
+  "enrichedData": {
+    "version": 2,
+    "proximity": {
+      "narrativeShort": "3.4km de autopista, 20.6km del aeropuerto JMC",
+      "distanceToMedellinKm": 39.8,
+      "distanceToAutopistaKm": 3.4,
+      "distanceToAirportJmcKm": 20.6
+    },
+    "computedAt": "2026-12-01T22:00:24.194333+00:00",
+    "disclaimer": "Estimacion referencial calculada automaticamente desde 22,499 listings de mercado. NO constituye avaluo certificado. Para avaluos legales (escrituras, garantias, juicios) consultar profesional inscrito en RAA (Ley 1673/2013).",
+    "depreciation": {
+      "yearBuilt": null,
+      "confidence": "insufficient",
+      "narrativeLong": "Wasi no tiene building_date para esta propiedad. Verificar con dueno antes de mostrar al cliente.",
+      "narrativeShort": "Sin dato de ano de construccion"
+    },
+    "republishedIn": {
+      "count": 0,
+      "domains": [],
+      "matchType": null
+    },
+    "marketActivity": {
+      "saturationLabel": "sin_data"
+    },
+    "marketBenchmark": {
+      "level": "L4",
+      "method": "comparables_jerarquicos_v2",
+      "segment": {
+        "city": "El Santuario",
+        "family": "casa",
+        "areaBand": ">1k m²",
+        "transaction": "venta",
+        "propertyType": "casa"
+      },
+      "confidence": "insufficient",
+      "comparablesCount": 0
+    },
+    "comparablesPublic": [],
+    "competitivePosition": {
+      "status": "SIN_BENCHMARK",
+      "confidence": "insufficient",
+      "narrativeLong": "Segmento muy especifico o con muestras dispersas. Mejor comparar con segmento adyacente o pricing manual con dueno.",
+      "narrativeShort": "Solo 0 comparables — sin confianza estadistica"
+    }
+  },
+  "lastSyncedAt": "2026-08-14T12:00:27.954Z",
+  "createdAt": "2026-04-30T21:04:03.719Z",
+  "updatedAt": "2026-12-01T22:00:24.525Z",
+  "publishedAt": "2026-12-01T22:00:24.558Z",
+  "locale": "es-CO",
+  "coverUrl": "https://hayexperiencia.com/media/propiedades/7655523/00.jpg",
+  "galleryUrls": [
+    "https://hayexperiencia.com/media/propiedades/7655523/00.jpg",
+    "https://hayexperiencia.com/media/propiedades/7655523/01.jpg",
+    "https://hayexperiencia.com/media/propiedades/7655523/02.jpg",
+    "https://hayexperiencia.com/media/propiedades/7655523/03.jpg",
+    "https://hayexperiencia.com/media/propiedades/7655523/04.jpg",
+    "https://hayexperiencia.com/media/propiedades/7655523/05.jpg",
+    "https://hayexperiencia.com/media/propiedades/7655523/06.jpg",
+    "https://hayexperiencia.com/media/propiedades/7655523/07.jpg",
+    "https://hayexperiencia.com/media/propiedades/7655523/08.jpg",
+    "https://hayexperiencia.com/media/propiedades/7655523/09.jpg",
+    "https://hayexperiencia.com/media/propiedades/7655523/10.jpg",
+    "https://hayexperiencia.com/media/propiedades/7655523/11.jpg",
+    "https://hayexperiencia.com/media/propiedades/7655523/12.jpg",
+    "https://hayexperiencia.com/media/propiedades/7655523/13.jpg",
+    "https://hayexperiencia.com/media/propiedades/7655523/14.jpg",
+    "https://hayexperiencia.com/media/propiedades/7655523/15.jpg",
+    "https://hayexperiencia.com/media/propiedades/7655523/16.jpg",
+    "https://hayexperiencia.com/media/propiedades/7655523/17.jpg",
+    "https://hayexperiencia.com/media/propiedades/7655523/18.jpg",
+    "https://hayexperiencia.com/media/propiedades/7655523/19.jpg",
+    "https://hayexperiencia.com/media/propiedades/7655523/20.jpg",
+    "https://hayexperiencia.com/media/propiedades/7655523/21.jpg"
+  ],
+  "wasiUrl": null,
+  "address": {
+    "id": 57035,
+    "country": "Colombia",
+    "department": "Antioquia",
+    "city": "Santuario",
+    "neighborhood": null,
+    "lat": 6.13,
+    "lng": -75.24
+  },
+  "specs": {
+    "id": 57023,
+    "areaConstruida": null,
+    "areaLote": 3013,
+    "rooms": 3,
+    "bathrooms": 2,
+    "parking": 0,
+    "floors": null,
+    "yearBuilt": null,
+    "estrato": 1
+  },
+  "features": null,
+  "financial": {
+    "id": 57023,
+    "price": "540000000",
+    "currency": "COP",
+    "administracion": null,
+    "predial": null,
+    "valorMetroCuadrado": null
+  },
+  "cover": null,
+  "gallery": [],
+  "zone": null,
+  "project": null,
+  "seo": null,
+  "localizations": []
+}

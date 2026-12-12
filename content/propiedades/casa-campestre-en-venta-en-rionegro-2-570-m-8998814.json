@@ -1,0 +1,175 @@
+{
+  "id": 28992,
+  "documentId": "kc3vu95ilzyyeiiz7yuw3n99",
+  "title": "Casa Campestre en venta en Rionegro – 2.570 m²",
+  "slug": "casa-campestre-en-venta-en-rionegro-2-570-m-8998814",
+  "wasiId": "8998814",
+  "type": "otro",
+  "transaction": "venta",
+  "status": "activo",
+  "description": "<p>Lote de 2.570 m² en venta en una parcelación campestre sobre la vía San Antonio–La Ceja, vereda Guamito (Oriente Antioqueño), cerca de la entrada hacia El Carmen de Viboral. Entorno natural y tranquilo, ideal para construir vivienda campestre o invertir. Precio: $650.000.000.</p><p><strong>Características</strong></p><ul><li>Área total: 2.570 m²</li><li>Portería con vigilancia 24/7</li><li>Cuartos de plantas de agua</li><li>Parqueaderos para visitantes</li><li>Administración: $619.000 | Impuesto predial: $524.000</li></ul><p><strong>Ubicación</strong></p><p>Vía San Antonio–La Ceja, vereda Guamito, cerca de la entrada hacia El Carmen de Viboral.</p><p><strong>Agenda una visita</strong></p><p>Escríbenos por WhatsApp o solicita más información. Hay Experiencia, inmobiliaria del Oriente Antioqueño.</p>",
+  "shortDescription": null,
+  "video": null,
+  "tour360Url": null,
+  "enrichedData": {
+    "version": 2,
+    "proximity": {
+      "narrativeShort": "11.4km de autopista, 14.2km del casco urbano, 13.9km del aeropuerto JMC",
+      "distanceToMedellinKm": 28.2,
+      "distanceToAutopistaKm": 11.4,
+      "distanceToAirportJmcKm": 13.9,
+      "distanceToCascoUrbanoKm": 14.2
+    },
+    "computedAt": "2026-12-01T22:00:46.582051+00:00",
+    "disclaimer": "Estimacion referencial calculada automaticamente desde 22,499 listings de mercado. NO constituye avaluo certificado. Para avaluos legales (escrituras, garantias, juicios) consultar profesional inscrito en RAA (Ley 1673/2013).",
+    "depreciation": {
+      "yearBuilt": null,
+      "confidence": "insufficient",
+      "narrativeLong": "Wasi no tiene building_date para esta propiedad. Verificar con dueno antes de mostrar al cliente.",
+      "narrativeShort": "Sin dato de ano de construccion"
+    },
+    "republishedIn": {
+      "count": 2,
+      "domains": [
+        "probiservi.com",
+        "proventoinmobiliaria.com"
+      ],
+      "matchType": "shared_listing"
+    },
+    "marketActivity": {
+      "saturationLabel": "sin_data"
+    },
+    "marketBenchmark": {
+      "level": "L3",
+      "codPct": 279.2,
+      "method": "comparables_jerarquicos_v2",
+      "p25PxM2": 190000,
+      "p75PxM2": 895638,
+      "segment": {
+        "city": "Rionegro",
+        "family": "campestre",
+        "areaBand": ">1k m²",
+        "transaction": "venta",
+        "propertyType": "casa_campestre"
+      },
+      "p25Price": 1050000000,
+      "p75Price": 2700000000,
+      "confidence": "insufficient",
+      "medianPxM2": 300000,
+      "medianPrice": 1800000000,
+      "levelCriteria": "misma ciudad, solo familia",
+      "comparablesRaw": 20,
+      "comparablesCount": 17,
+      "medianRecencyMonths": 0
+    },
+    "comparablesPublic": [
+      {
+        "pxM2": 895638,
+        "zone": "Rionegro",
+        "price": 2300000000,
+        "title": "Finca en Rionegro — Vereda El Capiro",
+        "areaM2": 2568,
+        "distanceKm": null
+      },
+      {
+        "pxM2": 326315,
+        "zone": "Rionegro",
+        "price": 930000000,
+        "title": "Finca en Rionegro — RIONEGRO",
+        "areaM2": 2850,
+        "distanceKm": null
+      },
+      {
+        "pxM2": 690069,
+        "zone": "Rionegro",
+        "price": 2300000000,
+        "title": "Finca en Rionegro — RIONEGRO",
+        "areaM2": 3333,
+        "distanceKm": null
+      },
+      {
+        "pxM2": 226500,
+        "zone": "VEREDA LA PLAYA",
+        "price": 800000000,
+        "title": "FINCA EN VENTA LA PLAYA RIONEGRO",
+        "areaM2": 3532,
+        "distanceKm": null
+      },
+      {
+        "pxM2": 1803563,
+        "zone": "VEREDA LA PLAYA",
+        "price": 8300000000,
+        "title": "FINCA HOTEL EN VENTA VEREDA LA PLAYA",
+        "areaM2": 4602,
+        "distanceKm": null
+      }
+    ],
+    "competitivePosition": {
+      "status": "SIN_BENCHMARK",
+      "confidence": "insufficient",
+      "narrativeLong": "Segmento muy especifico o con muestras dispersas. Mejor comparar con segmento adyacente o pricing manual con dueno.",
+      "narrativeShort": "COD alto o data antigua — sin confianza estadistica"
+    }
+  },
+  "lastSyncedAt": "2026-08-14T12:00:20.969Z",
+  "createdAt": "2026-04-30T21:04:02.656Z",
+  "updatedAt": "2026-12-01T22:00:46.919Z",
+  "publishedAt": "2026-12-01T22:00:46.951Z",
+  "locale": "es-CO",
+  "coverUrl": "https://hayexperiencia.com/media/propiedades/8998814/00.jpg",
+  "galleryUrls": [
+    "https://hayexperiencia.com/media/propiedades/8998814/00.jpg",
+    "https://hayexperiencia.com/media/propiedades/8998814/01.jpg",
+    "https://hayexperiencia.com/media/propiedades/8998814/02.jpg",
+    "https://hayexperiencia.com/media/propiedades/8998814/03.jpg",
+    "https://hayexperiencia.com/media/propiedades/8998814/04.jpg",
+    "https://hayexperiencia.com/media/propiedades/8998814/05.jpg",
+    "https://hayexperiencia.com/media/propiedades/8998814/06.jpg",
+    "https://hayexperiencia.com/media/propiedades/8998814/07.jpg",
+    "https://hayexperiencia.com/media/propiedades/8998814/08.jpg",
+    "https://hayexperiencia.com/media/propiedades/8998814/09.jpg",
+    "https://hayexperiencia.com/media/propiedades/8998814/10.jpg",
+    "https://hayexperiencia.com/media/propiedades/8998814/11.jpg",
+    "https://hayexperiencia.com/media/propiedades/8998814/12.jpg",
+    "https://hayexperiencia.com/media/propiedades/8998814/13.jpg",
+    "https://hayexperiencia.com/media/propiedades/8998814/14.jpg",
+    "https://hayexperiencia.com/media/propiedades/8998814/15.jpg",
+    "https://hayexperiencia.com/media/propiedades/8998814/16.jpg"
+  ],
+  "wasiUrl": null,
+  "address": {
+    "id": 57072,
+    "country": "Colombia",
+    "department": "Antioquia",
+    "city": "Rionegro",
+    "neighborhood": null,
+    "lat": 6.04,
+    "lng": -75.43
+  },
+  "specs": {
+    "id": 57060,
+    "areaConstruida": null,
+    "areaLote": 2570,
+    "rooms": 0,
+    "bathrooms": 0,
+    "parking": 0,
+    "floors": null,
+    "yearBuilt": null,
+    "estrato": null
+  },
+  "features": null,
+  "financial": {
+    "id": 57060,
+    "price": "650000000",
+    "currency": "COP",
+    "administracion": null,
+    "predial": null,
+    "valorMetroCuadrado": null
+  },
+  "cover": null,
+  "gallery": [],
+  "zone": null,
+  "project": null,
+  "seo": null,
+  "localizations": []
+}

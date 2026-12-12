@@ -1,0 +1,192 @@
+{
+  "id": 29009,
+  "documentId": "tum7sadis05quoqjq87e41ks",
+  "title": "🏡✨ ¡VIVE EN LA CASA CAMPESTRE QUE SIEMPRE SOÑASTE! 🌄🌿",
+  "slug": "vive-en-la-casa-campestre-que-siempre-sonaste-9319828",
+  "wasiId": "9319828",
+  "type": "finca",
+  "transaction": "venta",
+  "status": "retirado",
+  "description": "<p>🏡✨ <strong>&iexcl;TU REFUGIO CAMPESTRE SO&Ntilde;ADO TE EST&Aacute; ESPERANDO!</strong> 🌿🌞<br />\n&iquest;Buscas paz, naturaleza y una vista inigualable sin alejarte de la ciudad? 💫 Esta propiedad lo tiene TODO: espacio, comodidad, privacidad y una <strong>vista m&aacute;gica a la Piedra del Pe&ntilde;ol</strong> 🪨🌄</p>\n\n<p>📍 <strong>Ubicada en la Vereda La Pe&ntilde;a</strong>, a solo <strong>30 minutos de la autopista Medell&iacute;n&ndash;Bogot&aacute;</strong> o de <strong>Marinilla</strong>, con acceso por <strong>El Pe&ntilde;ol (Alto del Chocho)</strong> o <strong>Chorro Hondo</strong> 🚗🗺️ &iexcl;Descon&eacute;ctate del estr&eacute;s sin perder conexi&oacute;n con lo esencial! 🌳</p>\n\n<p>🏠 <strong>Doble vivienda independiente en un terreno de 2.900 m&sup2;</strong> 🌿<br />\nCada piso tiene <strong>120 m&sup2; terminados</strong>, con entrada vehicular, ideal para vivir, invertir o alquilar. &iexcl;Dos casas en una! 🏘️✨</p>\n\n<p>🔹 <strong>Primer Piso</strong>:</p>\n\n<ul>\n <li>\n <p>4 habitaciones c&oacute;modas 🛏️</p>\n </li>\n <li>\n <p>Sala comedor amplia 🛋️🍽️</p>\n </li>\n <li>\n <p>2 ba&ntilde;os 🚿</p>\n </li>\n <li>\n <p>Zona de lavado 🧺</p>\n </li>\n <li>\n <p>Cuarto &uacute;til 🧰</p>\n </li>\n <li>\n <p>Patio 🌸</p>\n </li>\n <li>\n <p>Zona BBQ 🍖🔥</p>\n </li>\n</ul>\n\n<p>🔹 <strong>Segundo Piso</strong>:</p>\n\n<ul>\n <li>\n <p>3 habitaciones + <strong>1 habitaci&oacute;n tipo mansarda con ba&ntilde;o privado</strong> 🛌🛁 &iexcl;tu propio espacio especial! 🌙</p>\n </li>\n <li>\n <p>3 ba&ntilde;os en total 🚿</p>\n </li>\n <li>\n <p>Cocina equipada 🍳</p>\n </li>\n <li>\n <p>Sala comedor acogedora 🛋️</p>\n </li>\n <li>\n <p>Cuarto &uacute;til 🧱</p>\n </li>\n</ul>\n\n<p>🚗 <strong>Acceso vehicular privado</strong> con un <strong>parqueadero cubierto tipo kiosco</strong> 🅿️🛖 &iexcl;Perfecto para proteger tu veh&iacute;culo del sol y la lluvia!</p>\n\n<p>🌄 <strong>Y lo m&aacute;s incre&iacute;ble...</strong><br />\nDisfruta de una <strong>vista directa y privilegiada a la imponente Piedra del Pe&ntilde;ol</strong> 🪨💖 &iexcl;Una postal natural todos los d&iacute;as!</p>\n\n<p>🎯 <strong>Ideal para</strong>:<br />\n✅ Inversi&oacute;n en turismo rural<br />\n✅ Renta a corto o largo plazo<br />\n✅ Casa familiar con independencia entre pisos<br />\n✅ Vida tranquila rodeada de naturaleza</p>\n\n<p>📞 <strong>Agenda tu visita hoy mismo y enam&oacute;rate en persona</strong><br />\n&iexcl;No dejes pasar esta oportunidad &uacute;nica! 🏡✨<br />\n📲 &iexcl;Cont&aacute;ctanos ya!</p>\n",
+  "shortDescription": null,
+  "video": null,
+  "tour360Url": null,
+  "enrichedData": {
+    "version": 2,
+    "proximity": {
+      "narrativeShort": "6.5km de autopista, 6.5km del casco urbano, 14.9km del aeropuerto JMC",
+      "distanceToMedellinKm": 31.2,
+      "distanceToAutopistaKm": 6.5,
+      "distanceToAirportJmcKm": 14.9,
+      "distanceToCascoUrbanoKm": 6.5
+    },
+    "computedAt": "2026-12-01T22:00:55.960376+00:00",
+    "disclaimer": "Estimacion referencial calculada automaticamente desde 22,499 listings de mercado. NO constituye avaluo certificado. Para avaluos legales (escrituras, garantias, juicios) consultar profesional inscrito en RAA (Ley 1673/2013).",
+    "depreciation": {
+      "yearBuilt": null,
+      "confidence": "insufficient",
+      "narrativeLong": "Wasi no tiene building_date para esta propiedad. Verificar con dueno antes de mostrar al cliente.",
+      "narrativeShort": "Sin dato de ano de construccion"
+    },
+    "republishedIn": {
+      "count": 0,
+      "domains": [],
+      "matchType": null
+    },
+    "marketActivity": {
+      "newInLast30Days": 9,
+      "saturationLabel": "moderado",
+      "medianListingAgeMonths": 0,
+      "competitorListingsActive": 10
+    },
+    "marketBenchmark": {
+      "level": "L2",
+      "codPct": 51,
+      "method": "comparables_jerarquicos_v2",
+      "p25PxM2": 184091,
+      "p75PxM2": 324074,
+      "segment": {
+        "city": "Marinilla",
+        "family": "campestre",
+        "areaBand": "1.5-3k m²",
+        "transaction": "venta",
+        "propertyType": "finca"
+      },
+      "p25Price": 590000000,
+      "p75Price": 1175000000,
+      "confidence": "low",
+      "medianPxM2": 216040,
+      "medianPrice": 850000000,
+      "levelCriteria": "misma ciudad + area ±50%",
+      "comparablesRaw": 25,
+      "comparablesCount": 23,
+      "medianRecencyMonths": 0
+    },
+    "comparablesPublic": [
+      {
+        "pxM2": 600000,
+        "zone": "Vereda El Chagualo",
+        "price": 1800000000,
+        "title": "Se vende finca en el chagualo",
+        "areaM2": 3000,
+        "distanceKm": null
+      },
+      {
+        "pxM2": 314814,
+        "zone": "Las Mercedes",
+        "price": 850000000,
+        "title": "Finca en las mercedes",
+        "areaM2": 2700,
+        "distanceKm": null
+      },
+      {
+        "pxM2": 200000,
+        "zone": "La Inmaculada",
+        "price": 520000000,
+        "title": "Finca en La Inmaculada",
+        "areaM2": 2600,
+        "distanceKm": null
+      },
+      {
+        "pxM2": 274656,
+        "zone": "Cascajo Abajo",
+        "price": 880000000,
+        "title": "Hermosa finca en El Recreo",
+        "areaM2": 3204,
+        "distanceKm": null
+      },
+      {
+        "pxM2": 287878,
+        "zone": "La Esmeralda",
+        "price": 950000000,
+        "title": "Finca en La Esmeralda",
+        "areaM2": 3300,
+        "distanceKm": null
+      }
+    ],
+    "competitivePosition": {
+      "status": "EN_RANGO",
+      "confidence": "low",
+      "pxM2Market": 216040,
+      "pxM2Property": 275862,
+      "narrativeLong": "Esta propiedad esta 27.7% sobre la mediana del segmento (finca 1.5-3k m² Marinilla, 23 comparables). Posicion: EN_RANGO.",
+      "narrativeShort": "27.7% sobre mediana de Marinilla",
+      "diffVsMedianCop": 173483999,
+      "diffVsMedianPct": 27.7
+    }
+  },
+  "lastSyncedAt": "2026-05-04T12:00:08.735Z",
+  "createdAt": "2026-04-30T21:04:02.084Z",
+  "updatedAt": "2026-12-01T22:00:56.102Z",
+  "publishedAt": "2026-12-01T22:00:56.135Z",
+  "locale": "es-CO",
+  "coverUrl": "https://hayexperiencia.com/media/propiedades/9319828/00.jpg",
+  "galleryUrls": [
+    "https://hayexperiencia.com/media/propiedades/9319828/00.jpg",
+    "https://hayexperiencia.com/media/propiedades/9319828/01.jpg",
+    "https://hayexperiencia.com/media/propiedades/9319828/02.jpg",
+    "https://hayexperiencia.com/media/propiedades/9319828/03.jpg",
+    "https://hayexperiencia.com/media/propiedades/9319828/04.jpg",
+    "https://hayexperiencia.com/media/propiedades/9319828/05.jpg",
+    "https://hayexperiencia.com/media/propiedades/9319828/06.jpg",
+    "https://hayexperiencia.com/media/propiedades/9319828/07.jpg",
+    "https://hayexperiencia.com/media/propiedades/9319828/08.jpg",
+    "https://hayexperiencia.com/media/propiedades/9319828/09.jpg",
+    "https://hayexperiencia.com/media/propiedades/9319828/10.jpg",
+    "https://hayexperiencia.com/media/propiedades/9319828/11.jpg",
+    "https://hayexperiencia.com/media/propiedades/9319828/12.jpg",
+    "https://hayexperiencia.com/media/propiedades/9319828/13.jpg",
+    "https://hayexperiencia.com/media/propiedades/9319828/14.jpg",
+    "https://hayexperiencia.com/media/propiedades/9319828/15.jpg",
+    "https://hayexperiencia.com/media/propiedades/9319828/16.jpg",
+    "https://hayexperiencia.com/media/propiedades/9319828/17.jpg",
+    "https://hayexperiencia.com/media/propiedades/9319828/18.jpg",
+    "https://hayexperiencia.com/media/propiedades/9319828/19.jpg",
+    "https://hayexperiencia.com/media/propiedades/9319828/20.jpg",
+    "https://hayexperiencia.com/media/propiedades/9319828/21.jpg",
+    "https://hayexperiencia.com/media/propiedades/9319828/22.jpg",
+    "https://hayexperiencia.com/media/propiedades/9319828/23.jpg",
+    "https://hayexperiencia.com/media/propiedades/9319828/24.jpg",
+    "https://hayexperiencia.com/media/propiedades/9319828/25.jpg",
+    "https://hayexperiencia.com/media/propiedades/9319828/26.jpg",
+    "https://hayexperiencia.com/media/propiedades/9319828/27.jpg",
+    "https://hayexperiencia.com/media/propiedades/9319828/28.jpg",
+    "https://hayexperiencia.com/media/propiedades/9319828/29.jpg"
+  ],
+  "wasiUrl": null,
+  "address": {
+    "id": 57089,
+    "country": "Colombia",
+    "department": "Antioquia",
+    "city": "Marinilla",
+    "neighborhood": "La Peña",
+    "lat": 6.22,
+    "lng": -75.3
+  },
+  "specs": {
+    "id": 57077,
+    "areaConstruida": 220,
+    "areaLote": 2900,
+    "rooms": 8,
+    "bathrooms": 5,
+    "parking": 1,
+    "floors": null,
+    "yearBuilt": null,
+    "estrato": 3
+  },
+  "features": null,
+  "financial": {
+    "id": 57077,
+    "price": "800000000",
+    "currency": "COP",
+    "administracion": null,
+    "predial": null,
+    "valorMetroCuadrado": null
+  },
+  "cover": null,
+  "gallery": [],
+  "zone": null,
+  "project": null,
+  "seo": null,
+  "localizations": []
+}

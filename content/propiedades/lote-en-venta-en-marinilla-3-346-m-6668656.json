@@ -1,0 +1,162 @@
+{
+  "id": 28942,
+  "documentId": "vcnw42h86w77obfkld94781q",
+  "title": "Lote en venta en Marinilla – 3.346 m²",
+  "slug": "lote-en-venta-en-marinilla-3-346-m-6668656",
+  "wasiId": "6668656",
+  "type": "lote",
+  "transaction": "venta",
+  "status": "activo",
+  "description": "<p>Lote de 3.346 m² en venta en Marinilla (Oriente Antioqueño), dentro del proyecto Lotes La Camelia. Terreno en entorno natural, privado y tranquilo, ideal para construir vivienda campestre, a unos 20 minutos del Alto del Chocho. Precio: $180.000.000.</p><p><strong>Características</strong></p><ul><li>Área del lote: 3.346 m²</li><li>Proyecto Lotes La Camelia</li><li>Entorno natural, privado y tranquilo</li><li>Vista panorámica</li><li>A unos 20 minutos del Alto del Chocho</li><li>Uso: vivienda campestre o inversión</li></ul><p><strong>Ubicación y cercanías</strong></p><p>A 8,4 km del casco urbano de Marinilla, a 8,4 km de la autopista Medellín–Bogotá, a 16,0 km del Aeropuerto José María Córdova (Rionegro). Con conexión directa hacia Medellín por la autopista.</p><p><strong>Precio frente al mercado</strong></p><p>Su precio se ubica por debajo de la mediana de lotes comparables en Marinilla, lo que representa una oportunidad de compra. Estimación referencial de mercado a junio de 2026, calculada con inmuebles comparables del Oriente Antioqueño; no constituye avalúo certificado (Ley 1673/2013).</p><p><strong>Agenda una visita</strong></p><p>Escríbenos por WhatsApp o solicita más información. Hay Experiencia, inmobiliaria del Oriente Antioqueño.</p>",
+  "shortDescription": null,
+  "video": null,
+  "tour360Url": null,
+  "enrichedData": {
+    "version": 2,
+    "proximity": {
+      "narrativeShort": "8.4km de autopista, 8.4km del casco urbano, 16.0km del aeropuerto JMC",
+      "distanceToMedellinKm": 31.1,
+      "distanceToAutopistaKm": 8.4,
+      "distanceToAirportJmcKm": 16,
+      "distanceToCascoUrbanoKm": 8.4
+    },
+    "computedAt": "2026-12-01T22:00:16.085564+00:00",
+    "disclaimer": "Estimacion referencial calculada automaticamente desde 22,499 listings de mercado. NO constituye avaluo certificado. Para avaluos legales (escrituras, garantias, juicios) consultar profesional inscrito en RAA (Ley 1673/2013).",
+    "depreciation": {
+      "applicable": false,
+      "narrativeShort": "No aplica — es lote, no construccion"
+    },
+    "republishedIn": {
+      "count": 0,
+      "domains": [],
+      "matchType": null
+    },
+    "marketActivity": {
+      "newInLast30Days": 28,
+      "saturationLabel": "moderado",
+      "medianListingAgeMonths": 0,
+      "competitorListingsActive": 28
+    },
+    "marketBenchmark": {
+      "level": "L1",
+      "codPct": 21.8,
+      "method": "comparables_jerarquicos_v2",
+      "p25PxM2": 73485,
+      "p75PxM2": 114011,
+      "segment": {
+        "city": "Marinilla",
+        "family": "lote",
+        "areaBand": "3-6k m²",
+        "transaction": "venta",
+        "propertyType": "lote"
+      },
+      "p25Price": 280000000,
+      "p75Price": 436000000,
+      "confidence": "medium",
+      "medianPxM2": 95121,
+      "medianPrice": 380000000,
+      "levelCriteria": "radio 8km + area ±40%",
+      "comparablesRaw": 10,
+      "comparablesCount": 9,
+      "medianRecencyMonths": 0
+    },
+    "comparablesPublic": [
+      {
+        "pxM2": 73485,
+        "zone": "San vicente ferrer",
+        "price": 245000000,
+        "title": "Lote en San Vicente Ferrer — SAN VICENTE FERRER",
+        "areaM2": 3334,
+        "distanceKm": 5.8
+      },
+      {
+        "pxM2": 68595,
+        "zone": "el marial",
+        "price": 230000000,
+        "title": "Se venden lotes con acceso a la represa",
+        "areaM2": 3353,
+        "distanceKm": 6
+      },
+      {
+        "pxM2": 114011,
+        "zone": "VEREDA EL SOCORRO",
+        "price": 380000000,
+        "title": "LOTES PROYECTO EL ROBLE",
+        "areaM2": 3333,
+        "distanceKm": 6.7
+      },
+      {
+        "pxM2": 89338,
+        "zone": "La porquera",
+        "price": 300000000,
+        "title": "Venta Lote San Vicente",
+        "areaM2": 3358,
+        "distanceKm": 6.9
+      },
+      {
+        "pxM2": 143695,
+        "zone": null,
+        "price": 490000000,
+        "title": "LOTE KM 4 VIA A GUATAPE",
+        "areaM2": 3410,
+        "distanceKm": 7
+      }
+    ],
+    "competitivePosition": {
+      "status": "BAJO",
+      "confidence": "medium",
+      "pxM2Market": 95121,
+      "pxM2Property": 53795,
+      "narrativeLong": "Esta propiedad esta 43.4% por debajo de la mediana del segmento (lote 3-6k m² Marinilla, 9 comparables). Posicion: BAJO.",
+      "narrativeShort": "43.4% por debajo de mediana de Marinilla",
+      "diffVsMedianCop": -138274866,
+      "diffVsMedianPct": -43.4
+    }
+  },
+  "lastSyncedAt": "2026-08-14T12:00:30.105Z",
+  "createdAt": "2026-04-30T21:04:04.047Z",
+  "updatedAt": "2026-12-01T22:00:16.439Z",
+  "publishedAt": "2026-12-01T22:00:16.496Z",
+  "locale": "es-CO",
+  "coverUrl": "https://hayexperiencia.com/media/propiedades/6668656/00.jpg",
+  "galleryUrls": [
+    "https://hayexperiencia.com/media/propiedades/6668656/00.jpg",
+    "https://hayexperiencia.com/media/propiedades/6668656/01.jpg"
+  ],
+  "wasiUrl": null,
+  "address": {
+    "id": 57022,
+    "country": "Colombia",
+    "department": "Antioquia",
+    "city": "Marinilla",
+    "neighborhood": null,
+    "lat": 6.24,
+    "lng": -75.3
+  },
+  "specs": {
+    "id": 57010,
+    "areaConstruida": 3346,
+    "areaLote": 3346,
+    "rooms": 0,
+    "bathrooms": 0,
+    "parking": 0,
+    "floors": null,
+    "yearBuilt": null,
+    "estrato": null
+  },
+  "features": null,
+  "financial": {
+    "id": 57010,
+    "price": "180000000",
+    "currency": "COP",
+    "administracion": null,
+    "predial": null,
+    "valorMetroCuadrado": null
+  },
+  "cover": null,
+  "gallery": [],
+  "zone": null,
+  "project": null,
+  "seo": null,
+  "localizations": []
+}

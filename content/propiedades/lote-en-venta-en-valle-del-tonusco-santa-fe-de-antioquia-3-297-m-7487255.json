@@ -1,0 +1,105 @@
+{
+  "id": 28951,
+  "documentId": "f2ghlyy7sioipa9kgzsi571s",
+  "title": "Lote en venta en Valle del Tonusco, Santa Fe de Antioquia – 3.297 m²",
+  "slug": "lote-en-venta-en-valle-del-tonusco-santa-fe-de-antioquia-3-297-m-7487255",
+  "wasiId": "7487255",
+  "type": "lote",
+  "transaction": "venta",
+  "status": "activo",
+  "description": "<p>Lote campestre de 3.297 m² en venta en la parcelación Valle del Tonusco, Santa Fe de Antioquia. Terreno rodeado de árboles y fincas de lujo, con vista al río Cauca y a la nueva vía al Pacífico, ideal para construir casa de descanso. Estrato 3. Precio: $295.000.000.</p><p><strong>Características</strong></p><ul><li>Área del lote: 3.297 m²</li><li>Estrato 3</li><li>Parcelación Valle del Tonusco</li><li>Vista al río Cauca y a la nueva vía al Pacífico</li><li>Entorno de árboles y fincas de lujo</li><li>Uso: casa de descanso o inversión</li></ul><p><strong>Ubicación y cercanías</strong></p><p>A 51,2 km de la autopista Medellín–Bogotá, a 60,7 km del Aeropuerto José María Córdova (Rionegro). Con conexión directa hacia Medellín por la autopista.</p><p><strong>Agenda una visita</strong></p><p>Escríbenos por WhatsApp o solicita más información. Hay Experiencia, inmobiliaria del Oriente Antioqueño.</p>",
+  "shortDescription": null,
+  "video": null,
+  "tour360Url": null,
+  "enrichedData": {
+    "version": 2,
+    "proximity": {
+      "narrativeShort": "51.2km de autopista, 60.7km del aeropuerto JMC",
+      "distanceToMedellinKm": 42,
+      "distanceToAutopistaKm": 51.2,
+      "distanceToAirportJmcKm": 60.7
+    },
+    "computedAt": "2026-12-01T22:00:21.984244+00:00",
+    "disclaimer": "Estimacion referencial calculada automaticamente desde 22,499 listings de mercado. NO constituye avaluo certificado. Para avaluos legales (escrituras, garantias, juicios) consultar profesional inscrito en RAA (Ley 1673/2013).",
+    "depreciation": {
+      "applicable": false,
+      "narrativeShort": "No aplica — es lote, no construccion"
+    },
+    "republishedIn": {
+      "count": 0,
+      "domains": [],
+      "matchType": null
+    },
+    "marketActivity": {
+      "saturationLabel": "sin_data"
+    },
+    "marketBenchmark": {
+      "level": "L4",
+      "method": "comparables_jerarquicos_v2",
+      "segment": {
+        "city": "Santa Fe de Antioquia",
+        "family": "lote",
+        "areaBand": "3-6k m²",
+        "transaction": "venta",
+        "propertyType": "lote"
+      },
+      "confidence": "insufficient",
+      "comparablesCount": 0
+    },
+    "comparablesPublic": [],
+    "competitivePosition": {
+      "status": "SIN_BENCHMARK",
+      "confidence": "insufficient",
+      "narrativeLong": "Segmento muy especifico o con muestras dispersas. Mejor comparar con segmento adyacente o pricing manual con dueno.",
+      "narrativeShort": "Solo 0 comparables — sin confianza estadistica"
+    }
+  },
+  "lastSyncedAt": "2026-08-14T12:00:28.713Z",
+  "createdAt": "2026-04-30T21:04:03.821Z",
+  "updatedAt": "2026-12-01T22:00:22.117Z",
+  "publishedAt": "2026-12-01T22:00:22.146Z",
+  "locale": "es-CO",
+  "coverUrl": "https://hayexperiencia.com/media/propiedades/7487255/00.jpg",
+  "galleryUrls": [
+    "https://hayexperiencia.com/media/propiedades/7487255/00.jpg",
+    "https://hayexperiencia.com/media/propiedades/7487255/01.jpg",
+    "https://hayexperiencia.com/media/propiedades/7487255/02.jpg",
+    "https://hayexperiencia.com/media/propiedades/7487255/03.jpg"
+  ],
+  "wasiUrl": null,
+  "address": {
+    "id": 57031,
+    "country": "Colombia",
+    "department": "Antioquia",
+    "city": "Santa Fe de Antioquia",
+    "neighborhood": null,
+    "lat": 6.52,
+    "lng": -75.84
+  },
+  "specs": {
+    "id": 57019,
+    "areaConstruida": 3297,
+    "areaLote": 3297,
+    "rooms": 0,
+    "bathrooms": 0,
+    "parking": 0,
+    "floors": null,
+    "yearBuilt": null,
+    "estrato": 3
+  },
+  "features": null,
+  "financial": {
+    "id": 57019,
+    "price": "295000000",
+    "currency": "COP",
+    "administracion": null,
+    "predial": null,
+    "valorMetroCuadrado": null
+  },
+  "cover": null,
+  "gallery": [],
+  "zone": null,
+  "project": null,
+  "seo": null,
+  "localizations": []
+}

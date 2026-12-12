@@ -1,0 +1,166 @@
+{
+  "id": 29016,
+  "documentId": "ooqy338j18m5bjbg7sbgsucb",
+  "title": "Lote en parcelación 1215m (Guarne) a 5 minutos de la autopista.",
+  "slug": "lote-en-parcelacion-1215m-guarne-a-5-minutos-de-la-autopista-9352898",
+  "wasiId": "9352898",
+  "type": "lote",
+  "transaction": "venta",
+  "status": "retirado",
+  "description": "<p>Aqui esta lo que buscas, a tan solo 30 minutos de Medellin lo que te permite disfrutar de la ciudad y sus servicios sin estar en el bullicio constante.</p>\n\n<p>A 15 minutso del aeropuerto internacional Jose Maria Cordoba ideal para cumplir el sue&ntilde;o de viajar como tanto te gusta.</p>\n\n<p>A5 minutos de la autopista Medellin Bogota lo que te da facil acceso a la ciudad y otras ciudades importantes.&nbsp;</p>\n\n<p>El ingreso al lote cuenta vias de facil acceso&nbsp;</p>\n\n<p>Entorno tranqulio, paisaje natural con vistas privilegiadas, seguro; es lo que tanto has buscado y lo encontramos para ti.</p>\n",
+  "shortDescription": null,
+  "video": null,
+  "tour360Url": null,
+  "enrichedData": {
+    "version": 2,
+    "proximity": {
+      "narrativeShort": "7.8km de autopista, 8.4km del casco urbano, 6.6km del aeropuerto JMC",
+      "distanceToMedellinKm": 20.2,
+      "distanceToAutopistaKm": 7.8,
+      "distanceToAirportJmcKm": 6.6,
+      "distanceToCascoUrbanoKm": 8.4
+    },
+    "computedAt": "2026-12-01T22:00:59.788287+00:00",
+    "disclaimer": "Estimacion referencial calculada automaticamente desde 22,499 listings de mercado. NO constituye avaluo certificado. Para avaluos legales (escrituras, garantias, juicios) consultar profesional inscrito en RAA (Ley 1673/2013).",
+    "depreciation": {
+      "applicable": false,
+      "narrativeShort": "No aplica — es lote, no construccion"
+    },
+    "republishedIn": {
+      "count": 0,
+      "domains": [],
+      "matchType": null
+    },
+    "marketActivity": {
+      "newInLast30Days": 17,
+      "saturationLabel": "moderado",
+      "medianListingAgeMonths": 0,
+      "competitorListingsActive": 17
+    },
+    "marketBenchmark": {
+      "level": "L2",
+      "codPct": 24.9,
+      "method": "comparables_jerarquicos_v2",
+      "p25PxM2": 130314,
+      "p75PxM2": 245988,
+      "segment": {
+        "city": "Guarne",
+        "family": "lote",
+        "areaBand": "500-1.5k m²",
+        "transaction": "venta",
+        "propertyType": "lote"
+      },
+      "p25Price": 209737500,
+      "p75Price": 320000000,
+      "confidence": "low",
+      "medianPxM2": 218433,
+      "medianPrice": 295000000,
+      "levelCriteria": "misma ciudad + area ±50%",
+      "comparablesRaw": 19,
+      "comparablesCount": 16,
+      "medianRecencyMonths": 0
+    },
+    "comparablesPublic": [
+      {
+        "pxM2": 222405,
+        "zone": "VEREDA LA CLARITA",
+        "price": 270000000,
+        "title": "LOTE EN VENTA",
+        "areaM2": 1214,
+        "distanceKm": null
+      },
+      {
+        "pxM2": 240265,
+        "zone": "VEREDA MONTAÑUELA",
+        "price": 290000000,
+        "title": "LOTE EN VENTA VEREDA MONTAÑUELA",
+        "areaM2": 1207,
+        "distanceKm": null
+      },
+      {
+        "pxM2": 129166,
+        "zone": "Vereda Yolombal",
+        "price": 155000000,
+        "title": "LOTE VEREDA YOLOMBAL A 25 MINUTOS DE LA ZONA URBANA, GUARNE",
+        "areaM2": 1200,
+        "distanceKm": null
+      },
+      {
+        "pxM2": 1400000,
+        "zone": "Vereda Toldas",
+        "price": 1778000000,
+        "title": "EN VENTA LOTE INDRUSTRIAL PARQUE INDRUSTRIAL LOGIN, GUARNE",
+        "areaM2": 1270,
+        "distanceKm": null
+      },
+      {
+        "pxM2": 239906,
+        "zone": "Berracal",
+        "price": 309000000,
+        "title": "Lote en excelente sector en Guarne",
+        "areaM2": 1288,
+        "distanceKm": null
+      }
+    ],
+    "competitivePosition": {
+      "status": "EN_RANGO",
+      "confidence": "low",
+      "pxM2Market": 218433,
+      "pxM2Property": 205761,
+      "narrativeLong": "Esta propiedad esta 5.8% por debajo de la mediana del segmento (lote 500-1.5k m² Guarne, 16 comparables). Posicion: EN_RANGO.",
+      "narrativeShort": "5.8% por debajo de mediana de Guarne",
+      "diffVsMedianCop": -15396094,
+      "diffVsMedianPct": -5.8
+    }
+  },
+  "lastSyncedAt": "2026-05-04T12:00:08.012Z",
+  "createdAt": "2026-04-30T21:04:01.780Z",
+  "updatedAt": "2026-12-01T22:01:00.040Z",
+  "publishedAt": "2026-12-01T22:01:00.162Z",
+  "locale": "es-CO",
+  "coverUrl": "https://hayexperiencia.com/media/propiedades/9352898/00.jpg",
+  "galleryUrls": [
+    "https://hayexperiencia.com/media/propiedades/9352898/00.jpg",
+    "https://hayexperiencia.com/media/propiedades/9352898/01.jpg",
+    "https://hayexperiencia.com/media/propiedades/9352898/02.jpg",
+    "https://hayexperiencia.com/media/propiedades/9352898/03.jpg",
+    "https://hayexperiencia.com/media/propiedades/9352898/04.jpg",
+    "https://hayexperiencia.com/media/propiedades/9352898/05.jpg"
+  ],
+  "wasiUrl": null,
+  "address": {
+    "id": 57096,
+    "country": "Colombia",
+    "department": "Antioquia",
+    "city": "Guarne",
+    "neighborhood": null,
+    "lat": 6.22,
+    "lng": -75.4
+  },
+  "specs": {
+    "id": 57084,
+    "areaConstruida": 1215,
+    "areaLote": null,
+    "rooms": 0,
+    "bathrooms": 0,
+    "parking": 0,
+    "floors": null,
+    "yearBuilt": null,
+    "estrato": null
+  },
+  "features": null,
+  "financial": {
+    "id": 57084,
+    "price": "250000000",
+    "currency": "COP",
+    "administracion": null,
+    "predial": null,
+    "valorMetroCuadrado": null
+  },
+  "cover": null,
+  "gallery": [],
+  "zone": null,
+  "project": null,
+  "seo": null,
+  "localizations": []
+}

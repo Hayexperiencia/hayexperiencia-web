@@ -1,0 +1,162 @@
+{
+  "id": 28936,
+  "documentId": "hpyuvgdeo7x6xiddgslujpby",
+  "title": "Lote en venta en Barro Blanco, Rionegro – 93,8 m², estrato 5 urbano",
+  "slug": "lote-en-venta-en-barro-blanco-rionegro-93-8-m-estrato-5-urbano-3858573",
+  "wasiId": "3858573",
+  "type": "lote",
+  "transaction": "venta",
+  "status": "activo",
+  "description": "<p>Lote urbano de 93,8 m² en venta en Barro Blanco, Rionegro (Oriente Antioqueño), dentro del proyecto Lotes Nattura. Terreno residencial estrato 5 en zona urbana consolidada, ideal para construir vivienda o invertir. Precio: $330.000.000.</p><p><strong>Características</strong></p><ul><li>Área del lote: 93,8 m²</li><li>Estrato 5 (uso residencial urbano)</li><li>Proyecto Lotes Nattura, con 7 lotes disponibles</li><li>Zona de vigilancia, parqueaderos de visitantes y zonas verdes</li><li>Cerca del Túnel de Oriente y del Aeropuerto José María Córdova</li><li>Cerca de transporte masivo, ciclorrutas, centros comerciales, supermercados y colegios</li></ul><p><strong>Ubicación y cercanías</strong></p><p>A 2,9 km del casco urbano de Rionegro, a 2,9 km de la autopista Medellín–Bogotá, a 3,0 km del Aeropuerto José María Córdova (Rionegro). Con conexión directa hacia Medellín por la autopista.</p><p><strong>Precio frente al mercado</strong></p><p>El precio está en línea con la mediana de lotes comparables en Rionegro, sustentable con datos de mercado. Estimación referencial de mercado a junio de 2026, calculada con inmuebles comparables del Oriente Antioqueño; no constituye avalúo certificado (Ley 1673/2013).</p><p><strong>Agenda una visita</strong></p><p>Escríbenos por WhatsApp o solicita más información. Hay Experiencia, inmobiliaria del Oriente Antioqueño.</p>",
+  "shortDescription": null,
+  "video": null,
+  "tour360Url": null,
+  "enrichedData": {
+    "version": 2,
+    "proximity": {
+      "narrativeShort": "2.9km de autopista, 2.9km del casco urbano, 3.0km del aeropuerto JMC",
+      "distanceToMedellinKm": 22.6,
+      "distanceToAutopistaKm": 2.9,
+      "distanceToAirportJmcKm": 3,
+      "distanceToCascoUrbanoKm": 2.9
+    },
+    "computedAt": "2026-12-01T22:00:11.800829+00:00",
+    "disclaimer": "Estimacion referencial calculada automaticamente desde 22,499 listings de mercado. NO constituye avaluo certificado. Para avaluos legales (escrituras, garantias, juicios) consultar profesional inscrito en RAA (Ley 1673/2013).",
+    "depreciation": {
+      "applicable": false,
+      "narrativeShort": "No aplica — es lote, no construccion"
+    },
+    "republishedIn": {
+      "count": 0,
+      "domains": [],
+      "matchType": null
+    },
+    "marketActivity": {
+      "newInLast30Days": 8,
+      "saturationLabel": "escaso",
+      "medianListingAgeMonths": 0,
+      "competitorListingsActive": 9
+    },
+    "marketBenchmark": {
+      "level": "L3",
+      "codPct": 191.4,
+      "method": "comparables_jerarquicos_v2",
+      "p25PxM2": 222500,
+      "p75PxM2": 2500000,
+      "segment": {
+        "city": "Rionegro",
+        "family": "lote",
+        "areaBand": "<500m²",
+        "transaction": "venta",
+        "propertyType": "lote"
+      },
+      "p25Price": 380000000,
+      "p75Price": 1200000000,
+      "confidence": "insufficient",
+      "medianPxM2": 633333,
+      "medianPrice": 600000000,
+      "levelCriteria": "misma ciudad, solo familia",
+      "comparablesRaw": 25,
+      "comparablesCount": 25,
+      "medianRecencyMonths": 0
+    },
+    "comparablesPublic": [
+      {
+        "pxM2": 4063301,
+        "zone": "Rionegro",
+        "price": 380000000,
+        "title": "Lote en Rionegro — RIONEGRO",
+        "areaM2": 93.52,
+        "distanceKm": null
+      },
+      {
+        "pxM2": 3787878,
+        "zone": "Distrito 56",
+        "price": 350000000,
+        "title": "Lote en venta en Rionegro",
+        "areaM2": 92.4,
+        "distanceKm": null
+      },
+      {
+        "pxM2": 4120726,
+        "zone": "San Antonio",
+        "price": 370000000,
+        "title": "Se vende lote",
+        "areaM2": 89.79,
+        "distanceKm": null
+      },
+      {
+        "pxM2": 3877551,
+        "zone": "Rionegro",
+        "price": 380000000,
+        "title": "Lote en Rionegro — RIONEGRO",
+        "areaM2": 98,
+        "distanceKm": null
+      },
+      {
+        "pxM2": 3686635,
+        "zone": "San antonio",
+        "price": 400000000,
+        "title": "Lote en Rionegro — SAN ANTONIO DE PEREIRA",
+        "areaM2": 108.5,
+        "distanceKm": null
+      }
+    ],
+    "competitivePosition": {
+      "status": "SIN_BENCHMARK",
+      "confidence": "insufficient",
+      "narrativeLong": "Segmento muy especifico o con muestras dispersas. Mejor comparar con segmento adyacente o pricing manual con dueno.",
+      "narrativeShort": "COD alto o data antigua — sin confianza estadistica"
+    }
+  },
+  "lastSyncedAt": "2026-08-14T12:00:31.114Z",
+  "createdAt": "2026-04-30T21:04:04.169Z",
+  "updatedAt": "2026-12-01T22:00:12.122Z",
+  "publishedAt": "2026-12-01T22:00:12.156Z",
+  "locale": "es-CO",
+  "coverUrl": "https://hayexperiencia.com/media/propiedades/3858573/00.jpg",
+  "galleryUrls": [
+    "https://hayexperiencia.com/media/propiedades/3858573/00.jpg",
+    "https://hayexperiencia.com/media/propiedades/3858573/01.jpg",
+    "https://hayexperiencia.com/media/propiedades/3858573/02.jpg",
+    "https://hayexperiencia.com/media/propiedades/3858573/03.jpg",
+    "https://hayexperiencia.com/media/propiedades/3858573/04.jpg",
+    "https://hayexperiencia.com/media/propiedades/3858573/05.jpg"
+  ],
+  "wasiUrl": null,
+  "address": {
+    "id": 57016,
+    "country": "Colombia",
+    "department": "Antioquia",
+    "city": "Rionegro",
+    "neighborhood": "Barro Blanco",
+    "lat": 6.15,
+    "lng": -75.4
+  },
+  "specs": {
+    "id": 57004,
+    "areaConstruida": 93.8,
+    "areaLote": 93.8,
+    "rooms": 3,
+    "bathrooms": 2,
+    "parking": 0,
+    "floors": null,
+    "yearBuilt": null,
+    "estrato": 5
+  },
+  "features": null,
+  "financial": {
+    "id": 57004,
+    "price": "330000000",
+    "currency": "COP",
+    "administracion": null,
+    "predial": null,
+    "valorMetroCuadrado": null
+  },
+  "cover": null,
+  "gallery": [],
+  "zone": null,
+  "project": null,
+  "seo": null,
+  "localizations": []
+}

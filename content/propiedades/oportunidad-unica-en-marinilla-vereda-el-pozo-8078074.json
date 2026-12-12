@@ -1,0 +1,160 @@
+{
+  "id": 28970,
+  "documentId": "mrsb7smzlilrymay4y1yks1w",
+  "title": "🌳🏞️ ¡Oportunidad Única en Marinilla, vereda el pozo! 🌟✨",
+  "slug": "oportunidad-unica-en-marinilla-vereda-el-pozo-8078074",
+  "wasiId": "8078074",
+  "type": "lote",
+  "transaction": "venta",
+  "status": "retirado",
+  "description": "<p>🌳🏞️ <strong>&iexcl;Oportunidad &Uacute;nica en Marinilla, Antioquia!</strong> 🌟✨</p>\n\n<p>&iexcl;Descubre este impresionante terreno en la <strong>Vereda El Pozo</strong>, Marinilla! Perfecto para quienes buscan una excelente ubicaci&oacute;n con acceso f&aacute;cil y vistas panor&aacute;micas.</p>\n\n<p>📍 <strong>Detalles del Terreno:</strong></p>\n\n<ul>\n <li><strong>Ubicaci&oacute;n:</strong> Vereda El Pozo, Marinilla, Antioquia 🌄</li>\n <li><strong>&Aacute;rea Total:</strong> 6,400 m&sup2; 📏</li>\n <li><strong>L&iacute;mites:</strong> Linda con la v&iacute;a Vereda Marinilla - Pe&ntilde;ol 🚗</li>\n <li><strong>V&iacute;as:</strong> Pavimentadas para f&aacute;cil acceso 🚧</li>\n <li><strong>Precio:</strong> 💰 $410,000,000 (Negociable)</li>\n <li><strong>Acceso:</strong>\n <ul>\n  <li>Entrada a solo 15 minutos antes de llegar al Pe&ntilde;ol ⏱️</li>\n  <li>A 5 minutos desde la v&iacute;a principal 🚗</li>\n  <li><strong>Entrada:</strong> Sin complicaciones, apta para cualquier tipo de veh&iacute;culo 🚙</li>\n </ul>\n </li>\n</ul>\n\n<p>🌟 <strong>Caracter&iacute;sticas Destacadas:</strong></p>\n\n<ul>\n <li><strong>Excelente Ubicaci&oacute;n:</strong> Ideal para desarrollar proyectos residenciales o agr&iacute;colas en un entorno tranquilo con vistas impresionantes 🌿</li>\n <li><strong>Acceso R&aacute;pido y C&oacute;modo:</strong> V&iacute;as pavimentadas y entrada accesible que facilitan el transporte y la conexi&oacute;n con &aacute;reas cercanas 🚗</li>\n</ul>\n\n<p>🌿 <strong>&iexcl;Aprovecha Esta Oportunidad de Inversi&oacute;n!</strong></p>\n\n<p>Este terreno ofrece el equilibrio perfecto entre tranquilidad y accesibilidad, con un entorno natural que invita a la construcci&oacute;n de tu hogar ideal o proyecto.</p>\n\n<p><strong>Cont&aacute;ctanos para m&aacute;s informaci&oacute;n y para agendar tu visita. &iexcl;No dejes pasar esta oportunidad de adquirir un terreno en una ubicaci&oacute;n envidiable!</strong> 📞🏡✨</p>\n",
+  "shortDescription": null,
+  "video": null,
+  "tour360Url": null,
+  "enrichedData": {
+    "version": 2,
+    "proximity": {
+      "narrativeShort": "Sin coordenadas — no calculable"
+    },
+    "computedAt": "2026-12-01T22:00:32.858541+00:00",
+    "disclaimer": "Estimacion referencial calculada automaticamente desde 22,499 listings de mercado. NO constituye avaluo certificado. Para avaluos legales (escrituras, garantias, juicios) consultar profesional inscrito en RAA (Ley 1673/2013).",
+    "depreciation": {
+      "applicable": false,
+      "narrativeShort": "No aplica — es lote, no construccion"
+    },
+    "republishedIn": {
+      "count": 0,
+      "domains": [],
+      "matchType": null
+    },
+    "marketActivity": {
+      "newInLast30Days": 12,
+      "saturationLabel": "moderado",
+      "medianListingAgeMonths": 0,
+      "competitorListingsActive": 12
+    },
+    "marketBenchmark": {
+      "level": "L2",
+      "codPct": 25.6,
+      "method": "comparables_jerarquicos_v2",
+      "p25PxM2": 66181,
+      "p75PxM2": 115593,
+      "segment": {
+        "city": "Marinilla",
+        "family": "lote",
+        "areaBand": "6-12k m²",
+        "transaction": "venta",
+        "propertyType": "lote"
+      },
+      "p25Price": 422500000,
+      "p75Price": 755000000,
+      "confidence": "low",
+      "medianPxM2": 88133,
+      "medianPrice": 575000000,
+      "levelCriteria": "misma ciudad + area ±50%",
+      "comparablesRaw": 16,
+      "comparablesCount": 14,
+      "medianRecencyMonths": 0
+    },
+    "comparablesPublic": [
+      {
+        "pxM2": 125000,
+        "zone": "Gaviria",
+        "price": 800000000,
+        "title": "Lote en bosques de gaviria",
+        "areaM2": 6400,
+        "distanceKm": null
+      },
+      {
+        "pxM2": 121875,
+        "zone": "Alto del Chocho",
+        "price": 780000000,
+        "title": "Gran oportunidad de lotes planos en venta",
+        "areaM2": 6400,
+        "distanceKm": null
+      },
+      {
+        "pxM2": 85937,
+        "zone": "Alto del Mercado",
+        "price": 550000000,
+        "title": "Gran oportunidad de lotes planos en venta",
+        "areaM2": 6400,
+        "distanceKm": null
+      },
+      {
+        "pxM2": 59337,
+        "zone": "El Rosario",
+        "price": 380000000,
+        "title": "Lote en el rosario",
+        "areaM2": 6404,
+        "distanceKm": null
+      },
+      {
+        "pxM2": 827067,
+        "zone": "Alto de San José",
+        "price": 5500000000,
+        "title": "Lote urbano en Alto de San José",
+        "areaM2": 6650,
+        "distanceKm": null
+      }
+    ],
+    "competitivePosition": {
+      "status": "EN_RANGO",
+      "confidence": "low",
+      "pxM2Market": 88133,
+      "pxM2Property": 67187,
+      "narrativeLong": "Esta propiedad esta 23.8% por debajo de la mediana del segmento (lote 6-12k m² Marinilla, 14 comparables). Posicion: EN_RANGO.",
+      "narrativeShort": "23.8% por debajo de mediana de Marinilla",
+      "diffVsMedianCop": -134051200,
+      "diffVsMedianPct": -23.8
+    }
+  },
+  "lastSyncedAt": "2026-05-04T12:00:12.603Z",
+  "createdAt": "2026-04-30T21:04:03.358Z",
+  "updatedAt": "2026-12-01T22:00:33.064Z",
+  "publishedAt": "2026-12-01T22:00:33.095Z",
+  "locale": "es-CO",
+  "coverUrl": "https://hayexperiencia.com/media/propiedades/8078074/00.jpg",
+  "galleryUrls": [
+    "https://hayexperiencia.com/media/propiedades/8078074/00.jpg",
+    "https://hayexperiencia.com/media/propiedades/8078074/01.jpg",
+    "https://hayexperiencia.com/media/propiedades/8078074/02.jpg",
+    "https://hayexperiencia.com/media/propiedades/8078074/03.jpg"
+  ],
+  "wasiUrl": null,
+  "address": {
+    "id": 57050,
+    "country": "Colombia",
+    "department": "Antioquia",
+    "city": "Marinilla",
+    "neighborhood": "El Pozzo",
+    "lat": null,
+    "lng": null
+  },
+  "specs": {
+    "id": 57038,
+    "areaConstruida": null,
+    "areaLote": 6400,
+    "rooms": 0,
+    "bathrooms": 0,
+    "parking": 0,
+    "floors": null,
+    "yearBuilt": null,
+    "estrato": null
+  },
+  "features": null,
+  "financial": {
+    "id": 57038,
+    "price": "430000000",
+    "currency": "COP",
+    "administracion": null,
+    "predial": null,
+    "valorMetroCuadrado": null
+  },
+  "cover": null,
+  "gallery": [],
+  "zone": null,
+  "project": null,
+  "seo": null,
+  "localizations": []
+}

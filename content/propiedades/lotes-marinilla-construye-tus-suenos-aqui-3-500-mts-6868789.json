@@ -1,0 +1,166 @@
+{
+  "id": 28944,
+  "documentId": "fxgps8yqtq2hccs7s3ghcivo",
+  "title": "🏡 Lotes | Marinilla | Construye tus Sueños Aquí | 3.500 mts 🌳⭐",
+  "slug": "lotes-marinilla-construye-tus-suenos-aqui-3-500-mts-6868789",
+  "wasiId": "6868789",
+  "type": "lote",
+  "transaction": "venta",
+  "status": "retirado",
+  "description": "<p>🏡 <strong>Lotes en Marinilla: &iexcl;Construye tus Sue&ntilde;os Aqu&iacute;!</strong> 🏡</p>\n\n<p>Descubre la oportunidad de adquirir hermosos lotes en la pintoresca vereda de Marinilla. A solo 15 minutos de la autopista Medell&iacute;n-Bogot&aacute;, 10 minutos del pueblo este lugar ofrece:</p>\n\n<ul>\n <li>🌳 <strong>Buena Ubicaci&oacute;n:</strong> En una vereda tranquila, disfruta de la serenidad a pocos minutos de la autopista.&nbsp;</li>\n <li>🏞️ <strong>Explanaci&oacute;n Lista:</strong> 4 lotes con explanaci&oacute;n lista para construir la casa de tus sue&ntilde;os.</li>\n <li>🚗 <strong>Entrada Semiprivada:</strong> Acceso conveniente con entrada semiprivada para mayor privacidad.</li>\n <li>🌅 <strong>Hermoso Paisaje:</strong> Disfruta de hermosos paisajes que te ofrecen atardeceres inolvidables.</li>\n <li>🗺️ <strong>Delimitaci&oacute;n con Eigenios:</strong> Lotes delimitados con cercas y eigenios para mayor seguridad y demarcaci&oacute;n.</li>\n <li>🚀 <strong>Servicios Completos:</strong> Los 3 servicios (agua, luz, gas) disponibles hasta el lote para tu comodidad.</li>\n</ul>\n\n<p>Construye la casa que siempre has so&ntilde;ado en este entorno encantador. &iexcl;Aprovecha esta oportunidad &uacute;nica para tener tu propio pedazo de para&iacute;so en Marinilla! Cont&aacute;ctanos para m&aacute;s informaci&oacute;n y &iexcl;haz de este lugar el inicio de tu pr&oacute;ximo cap&iacute;tulo!</p>\n\n<p>&nbsp;</p>\n\n<p>&nbsp;</p>\n\n<p>&nbsp;</p>\n\n<p>&nbsp;</p>\n",
+  "shortDescription": null,
+  "video": null,
+  "tour360Url": null,
+  "enrichedData": {
+    "version": 2,
+    "proximity": {
+      "narrativeShort": "2.8km de autopista, 2.8km del casco urbano, 10.4km del aeropuerto JMC",
+      "distanceToMedellinKm": 29.7,
+      "distanceToAutopistaKm": 2.8,
+      "distanceToAirportJmcKm": 10.4,
+      "distanceToCascoUrbanoKm": 2.8
+    },
+    "computedAt": "2026-12-01T22:00:17.454503+00:00",
+    "disclaimer": "Estimacion referencial calculada automaticamente desde 22,499 listings de mercado. NO constituye avaluo certificado. Para avaluos legales (escrituras, garantias, juicios) consultar profesional inscrito en RAA (Ley 1673/2013).",
+    "depreciation": {
+      "applicable": false,
+      "narrativeShort": "No aplica — es lote, no construccion"
+    },
+    "republishedIn": {
+      "count": 0,
+      "domains": [],
+      "matchType": null
+    },
+    "marketActivity": {
+      "newInLast30Days": 28,
+      "saturationLabel": "moderado",
+      "medianListingAgeMonths": 0,
+      "competitorListingsActive": 28
+    },
+    "marketBenchmark": {
+      "level": "L1",
+      "codPct": 14.6,
+      "method": "comparables_jerarquicos_v2",
+      "p25PxM2": 115111,
+      "p75PxM2": 138176,
+      "segment": {
+        "city": "Marinilla",
+        "family": "lote",
+        "areaBand": "3-6k m²",
+        "transaction": "venta",
+        "propertyType": "lote"
+      },
+      "p25Price": 385000000,
+      "p75Price": 440000000,
+      "confidence": "medium",
+      "medianPxM2": 120017,
+      "medianPrice": 405000000,
+      "levelCriteria": "radio 8km + area ±40%",
+      "comparablesRaw": 6,
+      "comparablesCount": 6,
+      "medianRecencyMonths": 0
+    },
+    "comparablesPublic": [
+      {
+        "pxM2": 121621,
+        "zone": "Las Mercedes",
+        "price": 450000000,
+        "title": "455 - LOTE EN PARCELACION CERRO AZUL, LAS MERCEDES",
+        "areaM2": 3700,
+        "distanceKm": 2.9
+      },
+      {
+        "pxM2": 164000,
+        "zone": "Vereda Campo Alegre",
+        "price": 410000000,
+        "title": "476 - LOTE ALUNA CAMPESTRE",
+        "areaM2": 2500,
+        "distanceKm": 1.9
+      },
+      {
+        "pxM2": 143695,
+        "zone": null,
+        "price": 490000000,
+        "title": "LOTE KM 4 VIA A GUATAPE",
+        "areaM2": 3410,
+        "distanceKm": 4
+      },
+      {
+        "pxM2": 114011,
+        "zone": "VEREDA EL SOCORRO",
+        "price": 380000000,
+        "title": "LOTES PROYECTO EL ROBLE",
+        "areaM2": 3333,
+        "distanceKm": 3.9
+      },
+      {
+        "pxM2": 118413,
+        "zone": null,
+        "price": 400000000,
+        "title": "LOTE EN PARAISO DE LA RIVERA, CASCAJO ARRIBA",
+        "areaM2": 3378,
+        "distanceKm": 5.5
+      }
+    ],
+    "competitivePosition": {
+      "status": "BAJO",
+      "confidence": "medium",
+      "pxM2Market": 120017,
+      "pxM2Property": 108571,
+      "narrativeLong": "Esta propiedad esta 9.5% por debajo de la mediana del segmento (lote 3-6k m² Marinilla, 6 comparables). Posicion: BAJO.",
+      "narrativeShort": "9.5% por debajo de mediana de Marinilla",
+      "diffVsMedianCop": -40059500,
+      "diffVsMedianPct": -9.5
+    }
+  },
+  "lastSyncedAt": "2026-05-04T12:00:14.860Z",
+  "createdAt": "2026-04-30T21:04:03.981Z",
+  "updatedAt": "2026-12-01T22:00:17.738Z",
+  "publishedAt": "2026-12-01T22:00:17.764Z",
+  "locale": "es-CO",
+  "coverUrl": "https://hayexperiencia.com/media/propiedades/6868789/00.jpg",
+  "galleryUrls": [
+    "https://hayexperiencia.com/media/propiedades/6868789/00.jpg",
+    "https://hayexperiencia.com/media/propiedades/6868789/01.jpg",
+    "https://hayexperiencia.com/media/propiedades/6868789/02.jpg",
+    "https://hayexperiencia.com/media/propiedades/6868789/03.jpg",
+    "https://hayexperiencia.com/media/propiedades/6868789/04.jpg",
+    "https://hayexperiencia.com/media/propiedades/6868789/05.jpg"
+  ],
+  "wasiUrl": null,
+  "address": {
+    "id": 57024,
+    "country": "Colombia",
+    "department": "Antioquia",
+    "city": "Marinilla",
+    "neighborhood": "La Esperanza",
+    "lat": 6.15,
+    "lng": -75.33
+  },
+  "specs": {
+    "id": 57012,
+    "areaConstruida": 3500,
+    "areaLote": 3500,
+    "rooms": 0,
+    "bathrooms": 0,
+    "parking": 0,
+    "floors": null,
+    "yearBuilt": null,
+    "estrato": 3
+  },
+  "features": null,
+  "financial": {
+    "id": 57012,
+    "price": "380000000",
+    "currency": "COP",
+    "administracion": null,
+    "predial": null,
+    "valorMetroCuadrado": null
+  },
+  "cover": null,
+  "gallery": [],
+  "zone": null,
+  "project": null,
+  "seo": null,
+  "localizations": []
+}

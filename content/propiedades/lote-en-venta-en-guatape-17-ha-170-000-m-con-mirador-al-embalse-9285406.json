@@ -1,0 +1,122 @@
+{
+  "id": 29006,
+  "documentId": "vfhark4mxh0tprmu75yee0v8",
+  "title": "Lote en venta en Guatapé – 17 ha (170.000 m²) con mirador al embalse",
+  "slug": "lote-en-venta-en-guatape-17-ha-170-000-m-con-mirador-al-embalse-9285406",
+  "wasiId": "9285406",
+  "type": "lote",
+  "transaction": "venta",
+  "status": "activo",
+  "description": "<p>Lote campestre de 170.000 m² (17 hectáreas) en venta en la vereda El Roble, vía a San Rafael, Guatapé (Oriente Antioqueño), a 7 km de la cabecera municipal. Gran extensión con dos construcciones existentes, cascadas y mirador con vista a los embalses y a la Piedra del Peñol, apta para desarrollo turístico, inmobiliario o ecoturístico. Precio: $4.000.000.000.</p><p><strong>Características</strong></p><ul><li>Área del lote: 170.000 m² (17 hectáreas)</li><li>Vereda El Roble, parte alta, vía a San Rafael, a 7 km de la cabecera de Guatapé</li><li>Mirador con vista a los embalses, la Piedra del Peñol y el pueblo de Guatapé</li><li>Dos cascadas y fuentes de agua naturales</li><li>Dos construcciones existentes</li><li>Sendero ecológico y avistamiento de aves</li><li>Posibilidad de dividir en dos lotes con matrícula independiente</li><li>Norma de suelo que permite parcelación: vivienda campestre desde 3.300 m², desarrollo hotelero desde 5.500 m² y construcción hasta tres pisos</li><li>Uso: desarrollo turístico, inmobiliario o ecoturístico</li></ul><p><strong>Precio frente al mercado</strong></p><p>Su precio se ubica por debajo de la mediana de lotes comparables en Guatapé, lo que representa una oportunidad de compra. Estimación referencial de mercado a junio de 2026, calculada con inmuebles comparables del Oriente Antioqueño; no constituye avalúo certificado (Ley 1673/2013).</p><p><strong>Agenda una visita</strong></p><p>Escríbenos por WhatsApp o solicita más información. Hay Experiencia, inmobiliaria del Oriente Antioqueño.</p>",
+  "shortDescription": null,
+  "video": null,
+  "tour360Url": null,
+  "enrichedData": {
+    "version": 2,
+    "proximity": {
+      "narrativeShort": "Sin coordenadas — no calculable"
+    },
+    "computedAt": "2026-12-01T22:00:54.352029+00:00",
+    "disclaimer": "Estimacion referencial calculada automaticamente desde 22,499 listings de mercado. NO constituye avaluo certificado. Para avaluos legales (escrituras, garantias, juicios) consultar profesional inscrito en RAA (Ley 1673/2013).",
+    "depreciation": {
+      "applicable": false,
+      "narrativeShort": "No aplica — es lote, no construccion"
+    },
+    "republishedIn": {
+      "count": 0,
+      "domains": [],
+      "matchType": null
+    },
+    "marketActivity": {
+      "saturationLabel": "sin_data"
+    },
+    "marketBenchmark": {
+      "level": "L4",
+      "method": "comparables_jerarquicos_v2",
+      "segment": {
+        "city": "Guatape",
+        "family": "lote",
+        "areaBand": ">12k m²",
+        "transaction": "venta",
+        "propertyType": "lote"
+      },
+      "confidence": "insufficient",
+      "comparablesCount": 0
+    },
+    "comparablesPublic": [],
+    "competitivePosition": {
+      "status": "SIN_BENCHMARK",
+      "confidence": "insufficient",
+      "narrativeLong": "Segmento muy especifico o con muestras dispersas. Mejor comparar con segmento adyacente o pricing manual con dueno.",
+      "narrativeShort": "Solo 0 comparables — sin confianza estadistica"
+    }
+  },
+  "lastSyncedAt": "2026-08-14T12:00:19.102Z",
+  "createdAt": "2026-04-30T21:04:02.196Z",
+  "updatedAt": "2026-12-01T22:00:54.642Z",
+  "publishedAt": "2026-12-01T22:00:54.676Z",
+  "locale": "es-CO",
+  "coverUrl": "https://hayexperiencia.com/media/propiedades/9285406/00.jpg",
+  "galleryUrls": [
+    "https://hayexperiencia.com/media/propiedades/9285406/00.jpg",
+    "https://hayexperiencia.com/media/propiedades/9285406/01.jpg",
+    "https://hayexperiencia.com/media/propiedades/9285406/02.jpg",
+    "https://hayexperiencia.com/media/propiedades/9285406/03.jpg",
+    "https://hayexperiencia.com/media/propiedades/9285406/04.jpg",
+    "https://hayexperiencia.com/media/propiedades/9285406/05.jpg",
+    "https://hayexperiencia.com/media/propiedades/9285406/06.jpg",
+    "https://hayexperiencia.com/media/propiedades/9285406/07.jpg",
+    "https://hayexperiencia.com/media/propiedades/9285406/08.jpg",
+    "https://hayexperiencia.com/media/propiedades/9285406/09.jpg",
+    "https://hayexperiencia.com/media/propiedades/9285406/10.jpg",
+    "https://hayexperiencia.com/media/propiedades/9285406/11.jpg",
+    "https://hayexperiencia.com/media/propiedades/9285406/12.jpg",
+    "https://hayexperiencia.com/media/propiedades/9285406/13.jpg",
+    "https://hayexperiencia.com/media/propiedades/9285406/14.jpg",
+    "https://hayexperiencia.com/media/propiedades/9285406/15.jpg",
+    "https://hayexperiencia.com/media/propiedades/9285406/16.jpg",
+    "https://hayexperiencia.com/media/propiedades/9285406/17.jpg",
+    "https://hayexperiencia.com/media/propiedades/9285406/18.jpg",
+    "https://hayexperiencia.com/media/propiedades/9285406/19.jpg",
+    "https://hayexperiencia.com/media/propiedades/9285406/20.jpg",
+    "https://hayexperiencia.com/media/propiedades/9285406/21.jpg",
+    "https://hayexperiencia.com/media/propiedades/9285406/22.jpg",
+    "https://hayexperiencia.com/media/propiedades/9285406/23.jpg"
+  ],
+  "wasiUrl": null,
+  "address": {
+    "id": 57086,
+    "country": "Colombia",
+    "department": "Antioquia",
+    "city": "Guatapé",
+    "neighborhood": null,
+    "lat": null,
+    "lng": null
+  },
+  "specs": {
+    "id": 57074,
+    "areaConstruida": 400,
+    "areaLote": 170000,
+    "rooms": 0,
+    "bathrooms": 0,
+    "parking": 0,
+    "floors": null,
+    "yearBuilt": null,
+    "estrato": null
+  },
+  "features": null,
+  "financial": {
+    "id": 57074,
+    "price": "4000000000",
+    "currency": "COP",
+    "administracion": null,
+    "predial": null,
+    "valorMetroCuadrado": null
+  },
+  "cover": null,
+  "gallery": [],
+  "zone": null,
+  "project": null,
+  "seo": null,
+  "localizations": []
+}

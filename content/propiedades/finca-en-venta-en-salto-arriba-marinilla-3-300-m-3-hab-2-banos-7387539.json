@@ -1,0 +1,166 @@
+{
+  "id": 28947,
+  "documentId": "z7gx3q5b7nmyax3khi1vouwz",
+  "title": "Finca en venta en Salto Arriba, Marinilla – 3.300 m², 3 hab, 2 baños",
+  "slug": "finca-en-venta-en-salto-arriba-marinilla-3-300-m-3-hab-2-banos-7387539",
+  "wasiId": "7387539",
+  "type": "finca",
+  "transaction": "venta",
+  "status": "activo",
+  "description": "<p>Finca de 3.300 m² en venta en la vereda Salto Arriba, Marinilla (Oriente Antioqueño), con casa prefabricada de unos 70 m²: 3 habitaciones, 2 baños, sala-comedor, cocina y patio exterior. Hace parte de la parcelación abierta La Camelia (18 lotes), con bosques nativos y humedales privados. Precio: $280.000.000.</p><p><strong>Características</strong></p><ul><li>Área del lote: 3.300 m²</li><li>Casa prefabricada de aprox. 70 m²</li><li>3 habitaciones | 2 baños</li><li>Sala-comedor | Cocina | Patio exterior</li><li>3 parqueaderos</li><li>Lote con entrada independiente, bosque nativo y humedal privados</li><li>Parcelación abierta La Camelia (18 lotes), vías con mantenimiento constante</li><li>Cerca del PIA (Parque Internacional del Arte)</li></ul><p><strong>Ubicación y cercanías</strong></p><p>A 8,4 km del casco urbano de Marinilla, a 8,4 km de la autopista Medellín–Bogotá, a 16,0 km del Aeropuerto José María Córdova (Rionegro). Con conexión directa hacia Medellín por la autopista.</p><p><strong>Precio frente al mercado</strong></p><p>Su precio se ubica por debajo de la mediana de fincas comparables en Marinilla, lo que representa una oportunidad de compra. Estimación referencial de mercado a junio de 2026, calculada con inmuebles comparables del Oriente Antioqueño; no constituye avalúo certificado (Ley 1673/2013).</p><p><strong>Agenda una visita</strong></p><p>Escríbenos por WhatsApp o solicita más información. Hay Experiencia, inmobiliaria del Oriente Antioqueño.</p>",
+  "shortDescription": null,
+  "video": null,
+  "tour360Url": null,
+  "enrichedData": {
+    "version": 2,
+    "proximity": {
+      "narrativeShort": "8.4km de autopista, 8.4km del casco urbano, 16.0km del aeropuerto JMC",
+      "distanceToMedellinKm": 31.1,
+      "distanceToAutopistaKm": 8.4,
+      "distanceToAirportJmcKm": 16,
+      "distanceToCascoUrbanoKm": 8.4
+    },
+    "computedAt": "2026-12-01T22:00:19.025872+00:00",
+    "disclaimer": "Estimacion referencial calculada automaticamente desde 22,499 listings de mercado. NO constituye avaluo certificado. Para avaluos legales (escrituras, garantias, juicios) consultar profesional inscrito en RAA (Ley 1673/2013).",
+    "depreciation": {
+      "yearBuilt": null,
+      "confidence": "insufficient",
+      "narrativeLong": "Wasi no tiene building_date para esta propiedad. Verificar con dueno antes de mostrar al cliente.",
+      "narrativeShort": "Sin dato de ano de construccion"
+    },
+    "republishedIn": {
+      "count": 0,
+      "domains": [],
+      "matchType": null
+    },
+    "marketActivity": {
+      "newInLast30Days": 27,
+      "saturationLabel": "moderado",
+      "medianListingAgeMonths": 0,
+      "competitorListingsActive": 28
+    },
+    "marketBenchmark": {
+      "level": "L2",
+      "codPct": 46,
+      "method": "comparables_jerarquicos_v2",
+      "p25PxM2": 184091,
+      "p75PxM2": 324074,
+      "segment": {
+        "city": "Marinilla",
+        "family": "campestre",
+        "areaBand": "3-6k m²",
+        "transaction": "venta",
+        "propertyType": "finca"
+      },
+      "p25Price": 590000000,
+      "p75Price": 1175000000,
+      "confidence": "low",
+      "medianPxM2": 216040,
+      "medianPrice": 850000000,
+      "levelCriteria": "misma ciudad + area ±50%",
+      "comparablesRaw": 25,
+      "comparablesCount": 23,
+      "medianRecencyMonths": 0
+    },
+    "comparablesPublic": [
+      {
+        "pxM2": 296969,
+        "zone": "Las Mercedes",
+        "price": 980000000,
+        "title": "Venta finca Vereda Las Mercedes Finca 267",
+        "areaM2": 3300,
+        "distanceKm": null
+      },
+      {
+        "pxM2": 287878,
+        "zone": "La Esmeralda",
+        "price": 950000000,
+        "title": "Finca en La Esmeralda",
+        "areaM2": 3300,
+        "distanceKm": null
+      },
+      {
+        "pxM2": 165016,
+        "zone": "El Socorro",
+        "price": 550000000,
+        "title": "Se vende finca en El Socorro",
+        "areaM2": 3333,
+        "distanceKm": null
+      },
+      {
+        "pxM2": 561194,
+        "zone": "Las Mercedes",
+        "price": 1880000000,
+        "title": "Hermosa finca en venta en Las Mercedes",
+        "areaM2": 3350,
+        "distanceKm": null
+      },
+      {
+        "pxM2": 216040,
+        "zone": "Campo Alegre",
+        "price": 730000000,
+        "title": "Finca en Campo Alegre",
+        "areaM2": 3379,
+        "distanceKm": null
+      }
+    ],
+    "competitivePosition": {
+      "status": "BAJO",
+      "confidence": "low",
+      "pxM2Market": 216040,
+      "pxM2Property": 84848,
+      "narrativeLong": "Esta propiedad esta 60.7% por debajo de la mediana del segmento (finca 3-6k m² Marinilla, 23 comparables). Posicion: BAJO.",
+      "narrativeShort": "60.7% por debajo de mediana de Marinilla",
+      "diffVsMedianCop": -432931999,
+      "diffVsMedianPct": -60.7
+    }
+  },
+  "lastSyncedAt": "2026-08-14T12:00:29.513Z",
+  "createdAt": "2026-04-30T21:04:03.899Z",
+  "updatedAt": "2026-12-01T22:00:19.296Z",
+  "publishedAt": "2026-12-01T22:00:19.318Z",
+  "locale": "es-CO",
+  "coverUrl": "https://hayexperiencia.com/media/propiedades/7387539/00.jpg",
+  "galleryUrls": [
+    "https://hayexperiencia.com/media/propiedades/7387539/00.jpg",
+    "https://hayexperiencia.com/media/propiedades/7387539/01.jpg",
+    "https://hayexperiencia.com/media/propiedades/7387539/02.jpg",
+    "https://hayexperiencia.com/media/propiedades/7387539/03.jpg"
+  ],
+  "wasiUrl": null,
+  "address": {
+    "id": 57027,
+    "country": "Colombia",
+    "department": "Antioquia",
+    "city": "Marinilla",
+    "neighborhood": "Vereda Salto Arriba",
+    "lat": 6.24,
+    "lng": -75.3
+  },
+  "specs": {
+    "id": 57015,
+    "areaConstruida": 70,
+    "areaLote": 3300,
+    "rooms": 3,
+    "bathrooms": 2,
+    "parking": 3,
+    "floors": null,
+    "yearBuilt": null,
+    "estrato": null
+  },
+  "features": null,
+  "financial": {
+    "id": 57015,
+    "price": "280000000",
+    "currency": "COP",
+    "administracion": null,
+    "predial": null,
+    "valorMetroCuadrado": null
+  },
+  "cover": null,
+  "gallery": [],
+  "zone": null,
+  "project": null,
+  "seo": null,
+  "localizations": []
+}

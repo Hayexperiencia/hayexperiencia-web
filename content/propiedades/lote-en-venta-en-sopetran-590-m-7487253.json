@@ -1,0 +1,148 @@
+{
+  "id": 28950,
+  "documentId": "jjhqh8c0ccjrgckw5ucq4emf",
+  "title": "Lote en venta en Sopetran – 590 m²",
+  "slug": "lote-en-venta-en-sopetran-590-m-7487253",
+  "wasiId": "7487253",
+  "type": "lote",
+  "transaction": "venta",
+  "status": "activo",
+  "description": "<p>Lote campestre de 590 m² en venta en el condominio Fuente Clara, Sopetrán (Antioquia), a cinco cuadras del parque principal. Terreno con vista panorámica, sombreado por árboles y con todos los servicios listos para construir. Precio: $300.000.000.</p><p><strong>Características</strong></p><ul><li>Área del lote: 590 m²</li><li>Administración: $120.000</li><li>En condominio campestre Fuente Clara</li><li>Vista panorámica, entorno fresco y arborizado</li><li>Todos los servicios disponibles para construir</li><li>A cinco cuadras del parque principal de Sopetrán</li><li>Uso: casa campestre o renta corta</li></ul><p><strong>Ubicación y cercanías</strong></p><p>A 40,8 km de la autopista Medellín–Bogotá, a 51,1 km del Aeropuerto José María Córdova (Rionegro). Con conexión directa hacia Medellín por la autopista.</p><p><strong>Agenda una visita</strong></p><p>Escríbenos por WhatsApp o solicita más información. Hay Experiencia, inmobiliaria del Oriente Antioqueño.</p>",
+  "shortDescription": null,
+  "video": null,
+  "tour360Url": null,
+  "enrichedData": {
+    "version": 2,
+    "proximity": {
+      "narrativeShort": "40.8km de autopista, 51.1km del aeropuerto JMC",
+      "distanceToMedellinKm": 33.5,
+      "distanceToAutopistaKm": 40.8,
+      "distanceToAirportJmcKm": 51.1
+    },
+    "computedAt": "2026-12-01T22:00:21.501684+00:00",
+    "disclaimer": "Estimacion referencial calculada automaticamente desde 22,499 listings de mercado. NO constituye avaluo certificado. Para avaluos legales (escrituras, garantias, juicios) consultar profesional inscrito en RAA (Ley 1673/2013).",
+    "depreciation": {
+      "applicable": false,
+      "narrativeShort": "No aplica — es lote, no construccion"
+    },
+    "republishedIn": {
+      "count": 0,
+      "domains": [],
+      "matchType": null
+    },
+    "marketActivity": {
+      "saturationLabel": "sin_data"
+    },
+    "marketBenchmark": {
+      "level": "L3",
+      "codPct": 14.3,
+      "method": "comparables_jerarquicos_v2",
+      "p25PxM2": 994882,
+      "p75PxM2": 1211208,
+      "segment": {
+        "city": "Sopetran",
+        "family": "lote",
+        "areaBand": "500-1.5k m²",
+        "transaction": "venta",
+        "propertyType": "lote"
+      },
+      "p25Price": 115000000,
+      "p75Price": 205000000,
+      "confidence": "insufficient",
+      "medianPxM2": 1009372,
+      "medianPrice": 130000000,
+      "levelCriteria": "misma ciudad, solo familia",
+      "comparablesRaw": 3,
+      "comparablesCount": 3,
+      "medianRecencyMonths": 0
+    },
+    "comparablesPublic": [
+      {
+        "pxM2": 1009372,
+        "zone": "Conjunto Residencial Praga",
+        "price": 280000000,
+        "title": "Lote Sopetrán - Conjunto Residencial Praga",
+        "areaM2": 277.4,
+        "distanceKm": null
+      },
+      {
+        "pxM2": 980392,
+        "zone": "Selva Nativa Condominio Turistico",
+        "price": 100000000,
+        "title": "Lotes en Sopetran",
+        "areaM2": 102,
+        "distanceKm": null
+      },
+      {
+        "pxM2": 1413043,
+        "zone": "Conjunto Residencial Praga",
+        "price": 130000000,
+        "title": "Lote en condominio campestre Praga",
+        "areaM2": 92,
+        "distanceKm": null
+      }
+    ],
+    "competitivePosition": {
+      "status": "SIN_BENCHMARK",
+      "confidence": "insufficient",
+      "narrativeLong": "Segmento muy especifico o con muestras dispersas. Mejor comparar con segmento adyacente o pricing manual con dueno.",
+      "narrativeShort": "COD alto o data antigua — sin confianza estadistica"
+    }
+  },
+  "lastSyncedAt": "2026-08-14T12:00:29.088Z",
+  "createdAt": "2026-04-30T21:04:03.842Z",
+  "updatedAt": "2026-12-01T22:00:21.687Z",
+  "publishedAt": "2026-12-01T22:00:21.711Z",
+  "locale": "es-CO",
+  "coverUrl": "https://hayexperiencia.com/media/propiedades/7487253/00.jpg",
+  "galleryUrls": [
+    "https://hayexperiencia.com/media/propiedades/7487253/00.jpg",
+    "https://hayexperiencia.com/media/propiedades/7487253/01.jpg",
+    "https://hayexperiencia.com/media/propiedades/7487253/02.jpg",
+    "https://hayexperiencia.com/media/propiedades/7487253/03.jpg",
+    "https://hayexperiencia.com/media/propiedades/7487253/04.jpg",
+    "https://hayexperiencia.com/media/propiedades/7487253/05.jpg",
+    "https://hayexperiencia.com/media/propiedades/7487253/06.jpg",
+    "https://hayexperiencia.com/media/propiedades/7487253/07.jpg",
+    "https://hayexperiencia.com/media/propiedades/7487253/08.jpg",
+    "https://hayexperiencia.com/media/propiedades/7487253/09.jpg",
+    "https://hayexperiencia.com/media/propiedades/7487253/10.jpg",
+    "https://hayexperiencia.com/media/propiedades/7487253/11.jpg"
+  ],
+  "wasiUrl": null,
+  "address": {
+    "id": 57030,
+    "country": "Colombia",
+    "department": "Antioquia",
+    "city": "Sopetran",
+    "neighborhood": null,
+    "lat": 6.5,
+    "lng": -75.74
+  },
+  "specs": {
+    "id": 57018,
+    "areaConstruida": null,
+    "areaLote": 590,
+    "rooms": 0,
+    "bathrooms": 0,
+    "parking": 0,
+    "floors": null,
+    "yearBuilt": null,
+    "estrato": null
+  },
+  "features": null,
+  "financial": {
+    "id": 57018,
+    "price": "300000000",
+    "currency": "COP",
+    "administracion": null,
+    "predial": null,
+    "valorMetroCuadrado": null
+  },
+  "cover": null,
+  "gallery": [],
+  "zone": null,
+  "project": null,
+  "seo": null,
+  "localizations": []
+}

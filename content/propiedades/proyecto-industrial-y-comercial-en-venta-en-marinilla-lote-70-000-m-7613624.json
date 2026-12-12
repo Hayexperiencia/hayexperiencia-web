@@ -1,0 +1,111 @@
+{
+  "id": 28953,
+  "documentId": "qbzcjkaiu2c6004eqq2l98d7",
+  "title": "Proyecto industrial y comercial en venta en Marinilla – lote 70.000 m²",
+  "slug": "proyecto-industrial-y-comercial-en-venta-en-marinilla-lote-70-000-m-7613624",
+  "wasiId": "7613624",
+  "type": "otro",
+  "transaction": "venta",
+  "status": "activo",
+  "description": "<p>Proyecto industrial y comercial en venta en Marinilla (Oriente Antioque&ntilde;o), sobre un lote de 70.000 m&sup2; frente a la Central Ganadera de Oriente, cerca de la zona industrial de Rionegro&ndash;Guarne. Desarrollo de lotes para bodegas y &aacute;rea comercial con urbanismo completo. Valor: $1.700.000 por m&sup2;.</p>\n\n<p><strong>Caracter&iacute;sticas</strong></p>\n\n<ul>\n <li>Lote total: 70.000 m&sup2;</li>\n <li>27.800 m&sup2; para lotes de bodegas | 3.731 m&sup2; de &aacute;rea comercial</li>\n <li>V&iacute;as en concreto / pavimento de alto tr&aacute;fico</li>\n <li>Planta de tratamiento (PTAR)</li>\n <li>Iluminaci&oacute;n en v&iacute;as</li>\n <li>Acometidas de acueducto, energ&iacute;a y telecomunicaciones a punto cero</li>\n <li>CCTV perimetral y control de acceso</li>\n <li>Valor: $1.700.000 por m&sup2;</li>\n</ul>\n\n<p><strong>Ubicaci&oacute;n y cercan&iacute;as</strong></p>\n\n<p>A 2,3 km del casco urbano de Marinilla, frente a la Central Ganadera de Oriente, con conexi&oacute;n a la autopista Medell&iacute;n&ndash;Bogot&aacute; y cerca de la zona industrial de Rionegro&ndash;Guarne.</p>\n\n<p><strong>Agenda una visita</strong></p>\n\n<p>Escr&iacute;benos por WhatsApp o solicita m&aacute;s informaci&oacute;n. Hay Experiencia, inmobiliaria del Oriente Antioque&ntilde;o.</p>\n",
+  "shortDescription": null,
+  "video": null,
+  "tour360Url": null,
+  "enrichedData": {
+    "version": 2,
+    "proximity": {
+      "narrativeShort": "2.4km de autopista, 2.4km del casco urbano, 11.4km del aeropuerto JMC",
+      "distanceToMedellinKm": 30.3,
+      "distanceToAutopistaKm": 2.4,
+      "distanceToAirportJmcKm": 11.4,
+      "distanceToCascoUrbanoKm": 2.4
+    },
+    "computedAt": "2026-12-01T22:00:22.891956+00:00",
+    "disclaimer": "Estimacion referencial calculada automaticamente desde 22,499 listings de mercado. NO constituye avaluo certificado. Para avaluos legales (escrituras, garantias, juicios) consultar profesional inscrito en RAA (Ley 1673/2013).",
+    "depreciation": {
+      "applicable": false,
+      "narrativeShort": "No aplica — es lote, no construccion"
+    },
+    "republishedIn": {
+      "count": 0,
+      "domains": [],
+      "matchType": null
+    },
+    "marketActivity": {
+      "saturationLabel": "sin_data"
+    },
+    "marketBenchmark": {
+      "level": "L4",
+      "method": "comparables_jerarquicos_v2",
+      "segment": {
+        "city": "Marinilla",
+        "family": "lote",
+        "areaBand": "sin-banda",
+        "transaction": "venta",
+        "propertyType": "lote"
+      },
+      "confidence": "insufficient",
+      "comparablesCount": 0
+    },
+    "comparablesPublic": [],
+    "competitivePosition": {
+      "status": "SIN_BENCHMARK",
+      "confidence": "insufficient",
+      "narrativeLong": "Segmento muy especifico o con muestras dispersas. Mejor comparar con segmento adyacente o pricing manual con dueno.",
+      "narrativeShort": "Solo 0 comparables — sin confianza estadistica"
+    }
+  },
+  "lastSyncedAt": "2026-08-14T12:00:28.406Z",
+  "createdAt": "2026-04-30T21:04:03.770Z",
+  "updatedAt": "2026-12-01T22:00:23.213Z",
+  "publishedAt": "2026-12-01T22:00:23.248Z",
+  "locale": "es-CO",
+  "coverUrl": "https://hayexperiencia.com/media/propiedades/7613624/00.jpg",
+  "galleryUrls": [
+    "https://hayexperiencia.com/media/propiedades/7613624/00.jpg",
+    "https://hayexperiencia.com/media/propiedades/7613624/01.jpg",
+    "https://hayexperiencia.com/media/propiedades/7613624/02.jpg",
+    "https://hayexperiencia.com/media/propiedades/7613624/03.jpg",
+    "https://hayexperiencia.com/media/propiedades/7613624/04.jpg",
+    "https://hayexperiencia.com/media/propiedades/7613624/05.jpg",
+    "https://hayexperiencia.com/media/propiedades/7613624/06.jpg",
+    "https://hayexperiencia.com/media/propiedades/7613624/07.jpg",
+    "https://hayexperiencia.com/media/propiedades/7613624/08.jpg"
+  ],
+  "wasiUrl": null,
+  "address": {
+    "id": 57033,
+    "country": "Colombia",
+    "department": "Antioquia",
+    "city": "Marinilla",
+    "neighborhood": null,
+    "lat": 6.16,
+    "lng": -75.32
+  },
+  "specs": {
+    "id": 57021,
+    "areaConstruida": null,
+    "areaLote": null,
+    "rooms": 0,
+    "bathrooms": 0,
+    "parking": 0,
+    "floors": null,
+    "yearBuilt": null,
+    "estrato": null
+  },
+  "features": null,
+  "financial": {
+    "id": 57021,
+    "price": "1700000",
+    "currency": "COP",
+    "administracion": null,
+    "predial": null,
+    "valorMetroCuadrado": null
+  },
+  "cover": null,
+  "gallery": [],
+  "zone": null,
+  "project": null,
+  "seo": null,
+  "localizations": []
+}

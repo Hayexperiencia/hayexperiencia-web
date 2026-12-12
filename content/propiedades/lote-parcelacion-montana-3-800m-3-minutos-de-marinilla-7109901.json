@@ -1,0 +1,163 @@
+{
+  "id": 28945,
+  "documentId": "mgva8g2yr7rubsszd1rxgyeo",
+  "title": "🏞️ Lote Parcelación Montana | 3,800m² | 3 Minutos de Marinilla\" 🌿⭐",
+  "slug": "lote-parcelacion-montana-3-800m-3-minutos-de-marinilla-7109901",
+  "wasiId": "7109901",
+  "type": "lote",
+  "transaction": "venta",
+  "status": "retirado",
+  "description": "<p>🏞️ <strong>&quot;Lote en Parcelaci&oacute;n Montana: 3,800m&sup2;, 3 Minutos de Marinilla&quot;</strong></p>\n\n<p><strong>Detalles del Lote:</strong></p>\n\n<ul>\n <li>📍 <strong>Ubicaci&oacute;n:</strong> Vereda La Primavera, Sector Alto Bonito</li>\n <li>🏡 <strong>3 Minutos del Municipio de Marinilla</strong></li>\n <li>🌄 <strong>&Aacute;rea del Lote: 3,800 m&sup2;</strong></li>\n <li>🛣️ <strong>Parcelaci&oacute;n Exclusiva &quot;Montana&quot;</strong></li>\n <li>🚗 <strong>V&iacute;as 100% Pavimentadas y Enrrieladas hasta el Lote</strong></li>\n</ul>\n\n<p><strong>Caracter&iacute;sticas y Beneficios:</strong></p>\n\n<ul>\n <li>🏡 <strong>Listo para Construir el Hogar de Tus Sue&ntilde;os</strong></li>\n <li>🌳 <strong>Hermosa Vista Panor&aacute;mica de Marinilla</strong></li>\n <li>🌿 <strong>Tranquilidad del Campo y Exclusividad</strong></li>\n <li>🚗 <strong>A 3 Minutos del Centro de Marinilla</strong></li>\n</ul>\n\n<p><strong>Infraestructura y Servicios:</strong></p>\n\n<ul>\n <li>🛣️ <strong>V&iacute;as de Acceso Pavimentadas y Enrrieladas</strong></li>\n <li>🚰 <strong>Factibilidad de Servicios Disponible</strong></li>\n</ul>\n\n<p><strong>&iexcl;Construye tu Sueño en la Tranquilidad de Montana!</strong></p>\n\n<p>Este lote de 3,800m&sup2; en la parcelaci&oacute;n exclusiva &quot;Montana&quot; ofrece la oportunidad de construir el hogar que siempre has deseado. Con v&iacute;as accesibles, servicios disponibles y una vista panor&aacute;mica &uacute;nica, es el lugar perfecto para tu pr&oacute;ximo proyecto.</p>\n\n<p><strong>&iexcl;Cont&aacute;ctanos para Explorar esta Oportunidad &Uacute;nica en Montana!</strong> 🏡🌳</p>\n",
+  "shortDescription": null,
+  "video": null,
+  "tour360Url": null,
+  "enrichedData": {
+    "version": 2,
+    "proximity": {
+      "narrativeShort": "0.7km de autopista, 0.7km del casco urbano, 9.3km del aeropuerto JMC",
+      "distanceToMedellinKm": 27.6,
+      "distanceToAutopistaKm": 0.7,
+      "distanceToAirportJmcKm": 9.3,
+      "distanceToCascoUrbanoKm": 0.7
+    },
+    "computedAt": "2026-12-01T22:00:18.039095+00:00",
+    "disclaimer": "Estimacion referencial calculada automaticamente desde 22,499 listings de mercado. NO constituye avaluo certificado. Para avaluos legales (escrituras, garantias, juicios) consultar profesional inscrito en RAA (Ley 1673/2013).",
+    "depreciation": {
+      "applicable": false,
+      "narrativeShort": "No aplica — es lote, no construccion"
+    },
+    "republishedIn": {
+      "count": 0,
+      "domains": [],
+      "matchType": null
+    },
+    "marketActivity": {
+      "newInLast30Days": 28,
+      "saturationLabel": "moderado",
+      "medianListingAgeMonths": 0,
+      "competitorListingsActive": 28
+    },
+    "marketBenchmark": {
+      "level": "L2",
+      "codPct": 15.7,
+      "method": "comparables_jerarquicos_v2",
+      "p25PxM2": 85714,
+      "p75PxM2": 120000,
+      "segment": {
+        "city": "Marinilla",
+        "family": "lote",
+        "areaBand": "3-6k m²",
+        "transaction": "venta",
+        "propertyType": "lote"
+      },
+      "p25Price": 330000000,
+      "p75Price": 400000000,
+      "confidence": "low",
+      "medianPxM2": 112000,
+      "medianPrice": 380000000,
+      "levelCriteria": "misma ciudad + area ±50%",
+      "comparablesRaw": 25,
+      "comparablesCount": 25,
+      "medianRecencyMonths": 0
+    },
+    "comparablesPublic": [
+      {
+        "pxM2": 77379,
+        "zone": "Campo Alegre",
+        "price": 300000000,
+        "title": "Venta lote Parcelación Campo Alegre",
+        "areaM2": 3877,
+        "distanceKm": null
+      },
+      {
+        "pxM2": 76089,
+        "zone": "VEREDA CASCAJO",
+        "price": 295000000,
+        "title": "LOTE EN PARCELACION CAMPO ALEGRE, A 4.5 KILOMETROS DE MARINILLA",
+        "areaM2": 3877,
+        "distanceKm": null
+      },
+      {
+        "pxM2": 121621,
+        "zone": "Las Mercedes",
+        "price": 450000000,
+        "title": "455 - LOTE EN PARCELACION CERRO AZUL, LAS MERCEDES",
+        "areaM2": 3700,
+        "distanceKm": null
+      },
+      {
+        "pxM2": 100000,
+        "zone": "Vereda Las Mercedes",
+        "price": 366500000,
+        "title": "Se vende lote de 3075m2 en la vereda Las Mercedes",
+        "areaM2": 3665,
+        "distanceKm": null
+      },
+      {
+        "pxM2": 78328,
+        "zone": "PARCELACIÓN SAN JOSE DE LA PRADERA",
+        "price": 283000000,
+        "title": "LOTE EN VENTA PARCELACIÓN SAN JOSE DE LA PRADERA MARINILLA",
+        "areaM2": 3613,
+        "distanceKm": null
+      }
+    ],
+    "competitivePosition": {
+      "status": "ALTO",
+      "confidence": "low",
+      "pxM2Market": 112000,
+      "pxM2Property": 144736,
+      "narrativeLong": "Esta propiedad esta 29.2% sobre la mediana del segmento (lote 3-6k m² Marinilla, 25 comparables). Posicion: ALTO.",
+      "narrativeShort": "29.2% sobre mediana de Marinilla",
+      "diffVsMedianCop": 124399999,
+      "diffVsMedianPct": 29.2
+    }
+  },
+  "lastSyncedAt": "2026-06-26T18:00:33.000Z",
+  "createdAt": "2026-04-30T21:04:03.957Z",
+  "updatedAt": "2026-12-01T22:00:18.214Z",
+  "publishedAt": "2026-12-01T22:00:18.248Z",
+  "locale": "es-CO",
+  "coverUrl": "https://hayexperiencia.com/media/propiedades/7109901/00.jpg",
+  "galleryUrls": [
+    "https://hayexperiencia.com/media/propiedades/7109901/00.jpg",
+    "https://hayexperiencia.com/media/propiedades/7109901/01.jpg",
+    "https://hayexperiencia.com/media/propiedades/7109901/02.jpg"
+  ],
+  "wasiUrl": null,
+  "address": {
+    "id": 57025,
+    "country": "Colombia",
+    "department": "Antioquia",
+    "city": "Marinilla",
+    "neighborhood": "Alto Bonito",
+    "lat": 6.18,
+    "lng": -75.34
+  },
+  "specs": {
+    "id": 57013,
+    "areaConstruida": null,
+    "areaLote": 3800,
+    "rooms": 0,
+    "bathrooms": 0,
+    "parking": 0,
+    "floors": null,
+    "yearBuilt": null,
+    "estrato": null
+  },
+  "features": null,
+  "financial": {
+    "id": 57013,
+    "price": "550000000",
+    "currency": "COP",
+    "administracion": null,
+    "predial": null,
+    "valorMetroCuadrado": null
+  },
+  "cover": null,
+  "gallery": [],
+  "zone": null,
+  "project": null,
+  "seo": null,
+  "localizations": []
+}

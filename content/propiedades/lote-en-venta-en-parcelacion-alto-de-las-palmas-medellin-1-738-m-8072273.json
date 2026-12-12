@@ -1,0 +1,114 @@
+{
+  "id": 28968,
+  "documentId": "iz2nph2huhivb1sadx6n5pbv",
+  "title": "Lote en venta en parcelación Alto de las Palmas, Medellín – 1.738 m²",
+  "slug": "lote-en-venta-en-parcelacion-alto-de-las-palmas-medellin-1-738-m-8072273",
+  "wasiId": "8072273",
+  "type": "otro",
+  "transaction": "venta",
+  "status": "activo",
+  "description": "<p>Lote de 1.738,5 m² en venta en una parcelación campestre en Alto de las Palmas, cerca de Medellín, con portería, zona común y salón social. Entorno natural con acceso rápido a comercio, colegios y universidades. Precio: $1.660.000.000 (aprox. $950.000 por m², negociable).</p><p><strong>Características</strong></p><ul><li>Área del lote: 1.738,5 m²</li><li>Parcelación de 48 lotes</li><li>Portería · zona común · salón social</li><li>Diseños de casa disponibles para construir</li><li>Estrato 5 | 2 parqueaderos</li></ul><p><strong>Ubicación y cercanías</strong></p><p>Alto de las Palmas, cerca de Medellín. A pocos minutos de VIVA Las Palmas, Mall Le Mont, Carulla Las Palmas, la Escuela de Ingeniería de Antioquia (EIA) y el Aeropuerto Internacional José María Córdova.</p><p><strong>Agenda una visita</strong></p><p>Escríbenos por WhatsApp o solicita más información. Hay Experiencia, inmobiliaria del Oriente Antioqueño.</p>",
+  "shortDescription": null,
+  "video": null,
+  "tour360Url": null,
+  "enrichedData": {
+    "version": 2,
+    "proximity": {
+      "narrativeShort": "Sin coordenadas — no calculable"
+    },
+    "computedAt": "2026-12-01T22:00:31.617786+00:00",
+    "disclaimer": "Estimacion referencial calculada automaticamente desde 22,499 listings de mercado. NO constituye avaluo certificado. Para avaluos legales (escrituras, garantias, juicios) consultar profesional inscrito en RAA (Ley 1673/2013).",
+    "depreciation": {
+      "applicable": false,
+      "narrativeShort": "No aplica — es lote, no construccion"
+    },
+    "republishedIn": {
+      "count": 0,
+      "domains": [],
+      "matchType": null
+    },
+    "marketActivity": {
+      "saturationLabel": "sin_data"
+    },
+    "marketBenchmark": {
+      "level": "L4",
+      "method": "comparables_jerarquicos_v2",
+      "segment": {
+        "city": "Medellín",
+        "family": "lote",
+        "areaBand": "sin-banda",
+        "transaction": "venta",
+        "propertyType": "lote_campestre"
+      },
+      "confidence": "insufficient",
+      "comparablesCount": 0
+    },
+    "comparablesPublic": [],
+    "competitivePosition": {
+      "status": "SIN_BENCHMARK",
+      "confidence": "insufficient",
+      "narrativeLong": "Segmento muy especifico o con muestras dispersas. Mejor comparar con segmento adyacente o pricing manual con dueno.",
+      "narrativeShort": "Solo 0 comparables — sin confianza estadistica"
+    }
+  },
+  "lastSyncedAt": "2026-08-14T12:00:26.018Z",
+  "createdAt": "2026-04-30T21:04:03.405Z",
+  "updatedAt": "2026-12-01T22:00:31.947Z",
+  "publishedAt": "2026-12-01T22:00:31.976Z",
+  "locale": "es-CO",
+  "coverUrl": "https://hayexperiencia.com/media/propiedades/8072273/00.jpg",
+  "galleryUrls": [
+    "https://hayexperiencia.com/media/propiedades/8072273/00.jpg",
+    "https://hayexperiencia.com/media/propiedades/8072273/01.jpg",
+    "https://hayexperiencia.com/media/propiedades/8072273/02.jpg",
+    "https://hayexperiencia.com/media/propiedades/8072273/03.jpg",
+    "https://hayexperiencia.com/media/propiedades/8072273/04.jpg",
+    "https://hayexperiencia.com/media/propiedades/8072273/05.jpg",
+    "https://hayexperiencia.com/media/propiedades/8072273/06.jpg",
+    "https://hayexperiencia.com/media/propiedades/8072273/07.jpg",
+    "https://hayexperiencia.com/media/propiedades/8072273/08.jpg",
+    "https://hayexperiencia.com/media/propiedades/8072273/09.jpg",
+    "https://hayexperiencia.com/media/propiedades/8072273/10.jpg",
+    "https://hayexperiencia.com/media/propiedades/8072273/11.jpg",
+    "https://hayexperiencia.com/media/propiedades/8072273/12.jpg",
+    "https://hayexperiencia.com/media/propiedades/8072273/13.jpg",
+    "https://hayexperiencia.com/media/propiedades/8072273/14.jpg",
+    "https://hayexperiencia.com/media/propiedades/8072273/15.jpg"
+  ],
+  "wasiUrl": null,
+  "address": {
+    "id": 57048,
+    "country": "Colombia",
+    "department": "Antioquia",
+    "city": "Medellín",
+    "neighborhood": "Palmas",
+    "lat": null,
+    "lng": null
+  },
+  "specs": {
+    "id": 57036,
+    "areaConstruida": null,
+    "areaLote": null,
+    "rooms": 0,
+    "bathrooms": 0,
+    "parking": 2,
+    "floors": null,
+    "yearBuilt": null,
+    "estrato": 5
+  },
+  "features": null,
+  "financial": {
+    "id": 57036,
+    "price": "1660000000",
+    "currency": "COP",
+    "administracion": null,
+    "predial": null,
+    "valorMetroCuadrado": null
+  },
+  "cover": null,
+  "gallery": [],
+  "zone": null,
+  "project": null,
+  "seo": null,
+  "localizations": []
+}

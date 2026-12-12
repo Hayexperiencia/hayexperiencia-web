@@ -1,0 +1,184 @@
+{
+  "id": 28997,
+  "documentId": "cj4hqmmm6zs20lfmxlg9jjti",
+  "title": "Apartamento en venta en Bariloche, Marinilla – 63 m², 3 hab, 2 baños",
+  "slug": "apartamento-en-venta-en-bariloche-marinilla-63-m-3-hab-2-banos-9219215",
+  "wasiId": "9219215",
+  "type": "apartamento",
+  "transaction": "venta",
+  "status": "activo",
+  "description": "<p>Apartamento de 63 m² en venta en el Conjunto Residencial Bariloche, Marinilla (Oriente Antioqueño). Tiene 3 habitaciones, 2 baños enchapados y acabados modernos, en un segundo piso de fácil acceso. Inmueble terminado y desocupado, listo para entrega inmediata. Estrato 3. Precio: $320.000.000.</p><p><strong>Características</strong></p><ul><li>Área: 63 m² construidos</li><li>3 habitaciones | 2 baños completamente enchapados</li><li>Piso 2 (fácil acceso)</li><li>Acabados modernos</li><li>Estrato 3</li><li>Entrega inmediata (inmueble terminado y desocupado)</li><li>Conjunto Residencial Bariloche, ambiente residencial</li></ul><p><strong>Precio frente al mercado</strong></p><p>El precio está en línea con la mediana de apartamentos comparables en Marinilla, sustentable con datos de mercado. Estimación referencial de mercado a junio de 2026, calculada con inmuebles comparables del Oriente Antioqueño; no constituye avalúo certificado (Ley 1673/2013).</p><p><strong>Agenda una visita</strong></p><p>Escríbenos por WhatsApp o solicita más información. Hay Experiencia, inmobiliaria del Oriente Antioqueño.</p>",
+  "shortDescription": null,
+  "video": null,
+  "tour360Url": null,
+  "enrichedData": {
+    "version": 2,
+    "proximity": {
+      "narrativeShort": "Sin coordenadas — no calculable"
+    },
+    "computedAt": "2026-12-01T22:00:49.665685+00:00",
+    "disclaimer": "Estimacion referencial calculada automaticamente desde 22,499 listings de mercado. NO constituye avaluo certificado. Para avaluos legales (escrituras, garantias, juicios) consultar profesional inscrito en RAA (Ley 1673/2013).",
+    "depreciation": {
+      "yearBuilt": null,
+      "confidence": "insufficient",
+      "narrativeLong": "Wasi no tiene building_date para esta propiedad. Verificar con dueno antes de mostrar al cliente.",
+      "narrativeShort": "Sin dato de ano de construccion"
+    },
+    "republishedIn": {
+      "count": 1,
+      "domains": [
+        "casainmobiliariajuridica.com"
+      ],
+      "matchType": "shared_listing"
+    },
+    "marketActivity": {
+      "newInLast30Days": 117,
+      "saturationLabel": "saturado",
+      "medianListingAgeMonths": 0,
+      "competitorListingsActive": 124
+    },
+    "marketBenchmark": {
+      "level": "L2",
+      "codPct": 8.7,
+      "method": "comparables_jerarquicos_v2",
+      "p25PxM2": 4604378,
+      "p75PxM2": 5320060,
+      "segment": {
+        "city": "Marinilla",
+        "family": "apto",
+        "areaBand": "50-80m²",
+        "transaction": "venta",
+        "propertyType": "apartamento"
+      },
+      "p25Price": 291250000,
+      "p75Price": 337500000,
+      "confidence": "low",
+      "medianPxM2": 4992187,
+      "medianPrice": 315500000,
+      "levelCriteria": "misma ciudad + area ±50%",
+      "comparablesRaw": 25,
+      "comparablesCount": 22,
+      "medianRecencyMonths": 0
+    },
+    "comparablesPublic": [
+      {
+        "pxM2": 4761904,
+        "zone": "Urbanización Bambuco",
+        "price": 300000000,
+        "title": "Arriendo y venta apartamento bambuco",
+        "areaM2": 63,
+        "distanceKm": null
+      },
+      {
+        "pxM2": 5000000,
+        "zone": "Bambuco",
+        "price": 315000000,
+        "title": "Apartamento con hermosa vista",
+        "areaM2": 63,
+        "distanceKm": null
+      },
+      {
+        "pxM2": 7777777,
+        "zone": "Marinilla",
+        "price": 490000000,
+        "title": "Apartamento en Marinilla — MARINILLA",
+        "areaM2": 63,
+        "distanceKm": null
+      },
+      {
+        "pxM2": 4302788,
+        "zone": "Torres de Bariloche",
+        "price": 270000000,
+        "title": "Hermoso apartamento en venta",
+        "areaM2": 62.75,
+        "distanceKm": null
+      },
+      {
+        "pxM2": 4302788,
+        "zone": "Torres de Bariloche",
+        "price": 270000000,
+        "title": "Apto en Torres de Bariloche",
+        "areaM2": 62.75,
+        "distanceKm": null
+      }
+    ],
+    "competitivePosition": {
+      "status": "EN_RANGO",
+      "confidence": "low",
+      "pxM2Market": 4992187,
+      "pxM2Property": 5079365,
+      "narrativeLong": "Esta propiedad esta 1.7% sobre la mediana del segmento (apartamento 50-80m² Marinilla, 22 comparables). Posicion: EN_RANGO.",
+      "narrativeShort": "1.7% sobre mediana de Marinilla",
+      "diffVsMedianCop": 5492218,
+      "diffVsMedianPct": 1.7
+    }
+  },
+  "lastSyncedAt": "2026-08-14T12:00:20.453Z",
+  "createdAt": "2026-04-30T21:04:02.467Z",
+  "updatedAt": "2026-12-01T22:00:50.062Z",
+  "publishedAt": "2026-12-01T22:00:50.095Z",
+  "locale": "es-CO",
+  "coverUrl": "https://hayexperiencia.com/media/propiedades/9219215/00.jpg",
+  "galleryUrls": [
+    "https://hayexperiencia.com/media/propiedades/9219215/00.jpg",
+    "https://hayexperiencia.com/media/propiedades/9219215/01.jpg",
+    "https://hayexperiencia.com/media/propiedades/9219215/02.jpg",
+    "https://hayexperiencia.com/media/propiedades/9219215/03.jpg",
+    "https://hayexperiencia.com/media/propiedades/9219215/04.jpg",
+    "https://hayexperiencia.com/media/propiedades/9219215/05.jpg",
+    "https://hayexperiencia.com/media/propiedades/9219215/06.jpg",
+    "https://hayexperiencia.com/media/propiedades/9219215/07.jpg",
+    "https://hayexperiencia.com/media/propiedades/9219215/08.jpg",
+    "https://hayexperiencia.com/media/propiedades/9219215/09.jpg",
+    "https://hayexperiencia.com/media/propiedades/9219215/10.jpg",
+    "https://hayexperiencia.com/media/propiedades/9219215/11.jpg",
+    "https://hayexperiencia.com/media/propiedades/9219215/12.jpg",
+    "https://hayexperiencia.com/media/propiedades/9219215/13.jpg",
+    "https://hayexperiencia.com/media/propiedades/9219215/14.jpg",
+    "https://hayexperiencia.com/media/propiedades/9219215/15.jpg",
+    "https://hayexperiencia.com/media/propiedades/9219215/16.jpg",
+    "https://hayexperiencia.com/media/propiedades/9219215/17.jpg",
+    "https://hayexperiencia.com/media/propiedades/9219215/18.jpg",
+    "https://hayexperiencia.com/media/propiedades/9219215/19.jpg",
+    "https://hayexperiencia.com/media/propiedades/9219215/20.jpg",
+    "https://hayexperiencia.com/media/propiedades/9219215/21.jpg",
+    "https://hayexperiencia.com/media/propiedades/9219215/22.jpg",
+    "https://hayexperiencia.com/media/propiedades/9219215/23.jpg"
+  ],
+  "wasiUrl": null,
+  "address": {
+    "id": 57077,
+    "country": "Colombia",
+    "department": "Antioquia",
+    "city": "Marinilla",
+    "neighborhood": "Bariloche",
+    "lat": null,
+    "lng": null
+  },
+  "specs": {
+    "id": 57065,
+    "areaConstruida": null,
+    "areaLote": 63,
+    "rooms": 3,
+    "bathrooms": 2,
+    "parking": 0,
+    "floors": null,
+    "yearBuilt": null,
+    "estrato": 3
+  },
+  "features": null,
+  "financial": {
+    "id": 57065,
+    "price": "320000000",
+    "currency": "COP",
+    "administracion": null,
+    "predial": null,
+    "valorMetroCuadrado": null
+  },
+  "cover": null,
+  "gallery": [],
+  "zone": null,
+  "project": null,
+  "seo": null,
+  "localizations": []
+}

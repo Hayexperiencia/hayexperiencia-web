@@ -1,0 +1,172 @@
+{
+  "id": 28977,
+  "documentId": "pfb84bzudsvcivracr8kw82w",
+  "title": "Finca en venta en Piedras Blancas, Guarne – 10.120 m² (1,0 ha)",
+  "slug": "finca-en-venta-en-piedras-blancas-guarne-10-120-m-1-0-ha-8271505",
+  "wasiId": "8271505",
+  "type": "finca",
+  "transaction": "venta",
+  "status": "activo",
+  "description": "<p>Finca de 10.120 m² (1 hectárea) en venta en la vereda Piedras Blancas, Guarne (Oriente Antioqueño), con casa de 3 habitaciones e infraestructura ecuestre. Incluye pesebreras, bañaderos y pista para caballos, además de agua de acueducto y de nacimiento. Precio: $950.000.000.</p><p><strong>Características</strong></p><ul><li>Terreno: 10.120 m² (1,0 ha)</li><li>Casa con 3 habitaciones con baño y vestier</li><li>Habitación y baño externos</li><li>Tablilla nueva en el techo</li><li>4 pesebreras de 3,2 x 3,5 m con tejas termoacústicas y estructura en hierro</li><li>Bañaderos para caballos y pista técnica</li><li>Agua potable de acueducto y entrada de agua de nacimiento</li><li>Internet y TV (Tigo)</li><li>Acceso por 900 m de vía destapada</li><li>Cerca de supermercados, restaurantes, mall y tienda agropecuaria</li><li>Área en cuerpo cierto: 10.120 m² (en escritura figura 6.000 m²)</li></ul><p><strong>Ubicación y cercanías</strong></p><p>A 1,9 km del casco urbano de Guarne, a 1,9 km de la autopista Medellín–Bogotá, a 13,4 km del Aeropuerto José María Córdova (Rionegro). Con conexión directa hacia Medellín por la autopista.</p><p><strong>Precio frente al mercado</strong></p><p>El precio está en línea con la mediana de fincas comparables en Guarne, sustentable con datos de mercado. Estimación referencial de mercado a junio de 2026, calculada con inmuebles comparables del Oriente Antioqueño; no constituye avalúo certificado (Ley 1673/2013).</p><p><strong>Agenda una visita</strong></p><p>Escríbenos por WhatsApp o solicita más información. Hay Experiencia, inmobiliaria del Oriente Antioqueño.</p>",
+  "shortDescription": null,
+  "video": null,
+  "tour360Url": null,
+  "enrichedData": {
+    "version": 2,
+    "proximity": {
+      "narrativeShort": "1.9km de autopista, 1.9km del casco urbano, 13.4km del aeropuerto JMC",
+      "distanceToMedellinKm": 14,
+      "distanceToAutopistaKm": 1.9,
+      "distanceToAirportJmcKm": 13.4,
+      "distanceToCascoUrbanoKm": 1.9
+    },
+    "computedAt": "2026-12-01T22:00:37.629154+00:00",
+    "disclaimer": "Estimacion referencial calculada automaticamente desde 22,499 listings de mercado. NO constituye avaluo certificado. Para avaluos legales (escrituras, garantias, juicios) consultar profesional inscrito en RAA (Ley 1673/2013).",
+    "depreciation": {
+      "yearBuilt": null,
+      "confidence": "insufficient",
+      "narrativeLong": "Wasi no tiene building_date para esta propiedad. Verificar con dueno antes de mostrar al cliente.",
+      "narrativeShort": "Sin dato de ano de construccion"
+    },
+    "republishedIn": {
+      "count": 1,
+      "domains": [
+        "inmodeloriente.com"
+      ],
+      "matchType": "shared_listing"
+    },
+    "marketActivity": {
+      "newInLast30Days": 23,
+      "saturationLabel": "moderado",
+      "medianListingAgeMonths": 0,
+      "competitorListingsActive": 23
+    },
+    "marketBenchmark": {
+      "level": "L2",
+      "codPct": 34.1,
+      "method": "comparables_jerarquicos_v2",
+      "p25PxM2": 88888,
+      "p75PxM2": 136718,
+      "segment": {
+        "city": "Guarne",
+        "family": "campestre",
+        "areaBand": "6-12k m²",
+        "transaction": "venta",
+        "propertyType": "finca"
+      },
+      "p25Price": 750000000,
+      "p75Price": 1500000000,
+      "confidence": "low",
+      "medianPxM2": 100000,
+      "medianPrice": 920000000,
+      "levelCriteria": "misma ciudad + area ±50%",
+      "comparablesRaw": 20,
+      "comparablesCount": 17,
+      "medianRecencyMonths": 0
+    },
+    "comparablesPublic": [
+      {
+        "pxM2": 70000,
+        "zone": "Vereda Guapante",
+        "price": 700000000,
+        "title": "FINCA EN VENTA VEREDA GUAPANTE",
+        "areaM2": 10000,
+        "distanceKm": null
+      },
+      {
+        "pxM2": 90000,
+        "zone": "Vereda El Zango",
+        "price": 900000000,
+        "title": "FINCA EN LA VEREDA EL ZANGO",
+        "areaM2": 10000,
+        "distanceKm": null
+      },
+      {
+        "pxM2": 55000,
+        "zone": "Vereda Bellavista",
+        "price": 550000000,
+        "title": "FINCA EN VENTA VEREDA BELLAVISTA",
+        "areaM2": 10000,
+        "distanceKm": null
+      },
+      {
+        "pxM2": 95000,
+        "zone": "  VEREDA PIEDRAS BLANCAS",
+        "price": 950000000,
+        "title": "FINCA EN VENTA VEREDA PIEDRAS BLANCAS",
+        "areaM2": 10000,
+        "distanceKm": null
+      },
+      {
+        "pxM2": 93877,
+        "zone": "Vereda El Salado",
+        "price": 920000000,
+        "title": "FINCA EN VENTA VEREDA EL SALADO",
+        "areaM2": 9800,
+        "distanceKm": null
+      }
+    ],
+    "competitivePosition": {
+      "status": "EN_RANGO",
+      "confidence": "low",
+      "pxM2Market": 100000,
+      "pxM2Property": 93873,
+      "narrativeLong": "Esta propiedad esta 6.1% por debajo de la mediana del segmento (finca 6-12k m² Guarne, 17 comparables). Posicion: EN_RANGO.",
+      "narrativeShort": "6.1% por debajo de mediana de Guarne",
+      "diffVsMedianCop": -62000000,
+      "diffVsMedianPct": -6.1
+    }
+  },
+  "lastSyncedAt": "2026-08-14T12:00:24.651Z",
+  "createdAt": "2026-04-30T21:04:03.124Z",
+  "updatedAt": "2026-12-01T22:00:37.946Z",
+  "publishedAt": "2026-12-01T22:00:37.984Z",
+  "locale": "es-CO",
+  "coverUrl": "https://hayexperiencia.com/media/propiedades/8271505/00.jpg",
+  "galleryUrls": [
+    "https://hayexperiencia.com/media/propiedades/8271505/00.jpg",
+    "https://hayexperiencia.com/media/propiedades/8271505/01.jpg",
+    "https://hayexperiencia.com/media/propiedades/8271505/02.jpg",
+    "https://hayexperiencia.com/media/propiedades/8271505/03.jpg",
+    "https://hayexperiencia.com/media/propiedades/8271505/04.jpg",
+    "https://hayexperiencia.com/media/propiedades/8271505/05.jpg",
+    "https://hayexperiencia.com/media/propiedades/8271505/06.jpg",
+    "https://hayexperiencia.com/media/propiedades/8271505/07.jpg"
+  ],
+  "wasiUrl": null,
+  "address": {
+    "id": 57057,
+    "country": "Colombia",
+    "department": "Antioquia",
+    "city": "Guarne",
+    "neighborhood": "Piedras Blancas",
+    "lat": 6.28,
+    "lng": -75.46
+  },
+  "specs": {
+    "id": 57045,
+    "areaConstruida": null,
+    "areaLote": 10120,
+    "rooms": 0,
+    "bathrooms": 0,
+    "parking": 0,
+    "floors": null,
+    "yearBuilt": null,
+    "estrato": null
+  },
+  "features": null,
+  "financial": {
+    "id": 57045,
+    "price": "950000000",
+    "currency": "COP",
+    "administracion": null,
+    "predial": null,
+    "valorMetroCuadrado": null
+  },
+  "cover": null,
+  "gallery": [],
+  "zone": null,
+  "project": null,
+  "seo": null,
+  "localizations": []
+}

@@ -1,0 +1,174 @@
+{
+  "id": 28952,
+  "documentId": "x12udh8305y0rdkfkep9pczf",
+  "title": "🌿Lote en Venta 3,330 m² | Vered La Milagrosa | Zona Azul 🔵 | $340M",
+  "slug": "lote-en-venta-3-330-m-vered-la-milagrosa-zona-azul-340m-7608877",
+  "wasiId": "7608877",
+  "type": "lote",
+  "transaction": "venta",
+  "status": "retirado",
+  "description": "<p>:zona azul</p>\n\n<p>🌟 <strong>Lote en Venta en El Pe&ntilde;ol</strong> 🌟</p>\n\n<p>Descubre este excelente lote ubicado en la zona azul del plano, ideal para tus proyectos. &iexcl;No dejes pasar esta oportunidad!</p>\n\n<p>📐 <strong>Tama&ntilde;o:</strong> 3,330 metros cuadrados<br />\n📍 <strong>Ubicaci&oacute;n:</strong> El Pe&ntilde;ol, Zona Azul 🔵<br />\n📜 <strong>Escritura:</strong> P&uacute;blica<br />\n💡 <strong>Servicios:</strong> Luz y agua disponibles<br />\n💰 <strong>Valor:</strong> $340.000.000</p>\n\n<p>Este terreno es perfecto para desarrollar tus sue&ntilde;os en un entorno natural y tranquilo. Cont&aacute;ctanos hoy mismo para m&aacute;s informaci&oacute;n y no pierdas esta oportunidad &uacute;nica.</p>\n\n<p>&nbsp;</p>\n\n<p>&nbsp;</p>\n\n<p>&nbsp;</p>\n\n<p>&nbsp;</p>\n",
+  "shortDescription": null,
+  "video": null,
+  "tour360Url": null,
+  "enrichedData": {
+    "version": 2,
+    "proximity": {
+      "narrativeShort": "7.5km de autopista, 4.1km del casco urbano, 16.6km del aeropuerto JMC",
+      "distanceToMedellinKm": 33.5,
+      "distanceToAutopistaKm": 7.5,
+      "distanceToAirportJmcKm": 16.6,
+      "distanceToCascoUrbanoKm": 4.1
+    },
+    "computedAt": "2026-12-01T22:00:22.397535+00:00",
+    "disclaimer": "Estimacion referencial calculada automaticamente desde 22,499 listings de mercado. NO constituye avaluo certificado. Para avaluos legales (escrituras, garantias, juicios) consultar profesional inscrito en RAA (Ley 1673/2013).",
+    "depreciation": {
+      "applicable": false,
+      "narrativeShort": "No aplica — es lote, no construccion"
+    },
+    "republishedIn": {
+      "count": 0,
+      "domains": [],
+      "matchType": null
+    },
+    "marketActivity": {
+      "newInLast30Days": 7,
+      "saturationLabel": "escaso",
+      "medianListingAgeMonths": 0,
+      "competitorListingsActive": 7
+    },
+    "marketBenchmark": {
+      "level": "L1",
+      "codPct": 23,
+      "method": "comparables_jerarquicos_v2",
+      "p25PxM2": 80625,
+      "p75PxM2": 136274,
+      "segment": {
+        "city": "El Peñol",
+        "family": "lote",
+        "areaBand": "3-6k m²",
+        "transaction": "venta",
+        "propertyType": "lote"
+      },
+      "p25Price": 300637500,
+      "p75Price": 432500000,
+      "confidence": "medium",
+      "medianPxM2": 113255,
+      "medianPrice": 371275000,
+      "levelCriteria": "radio 8km + area ±40%",
+      "comparablesRaw": 7,
+      "comparablesCount": 6,
+      "medianRecencyMonths": 0
+    },
+    "comparablesPublic": [
+      {
+        "pxM2": 68595,
+        "zone": "el marial",
+        "price": 230000000,
+        "title": "Se venden lotes con acceso a la represa",
+        "areaM2": 3353,
+        "distanceKm": 3.6
+      },
+      {
+        "pxM2": 112500,
+        "zone": "Chiquinquira",
+        "price": 450000000,
+        "title": "Se venden lotes en El Peñol",
+        "areaM2": 4000,
+        "distanceKm": 3.6
+      },
+      {
+        "pxM2": 70000,
+        "zone": "el marial",
+        "price": 280000000,
+        "title": "Lote en el Peñol",
+        "areaM2": 4000,
+        "distanceKm": 3.6
+      },
+      {
+        "pxM2": 143695,
+        "zone": null,
+        "price": 490000000,
+        "title": "LOTE KM 4 VIA A GUATAPE",
+        "areaM2": 3410,
+        "distanceKm": 4.7
+      },
+      {
+        "pxM2": 300120,
+        "zone": "VEREDA EL SALTO",
+        "price": 750000000,
+        "title": "VENTA LOTE VEREDA EL SALTO CON VISTA PANORAMICA, EL PEÑOL",
+        "areaM2": 2499,
+        "distanceKm": 3.6
+      }
+    ],
+    "competitivePosition": {
+      "status": "EN_RANGO",
+      "confidence": "medium",
+      "pxM2Market": 113255,
+      "pxM2Property": 102102,
+      "narrativeLong": "Esta propiedad esta 9.8% por debajo de la mediana del segmento (lote 3-6k m² El Peñol, 6 comparables). Posicion: EN_RANGO.",
+      "narrativeShort": "9.8% por debajo de mediana de El Peñol",
+      "diffVsMedianCop": -37139150,
+      "diffVsMedianPct": -9.8
+    }
+  },
+  "lastSyncedAt": "2026-06-26T18:00:31.898Z",
+  "createdAt": "2026-04-30T21:04:03.795Z",
+  "updatedAt": "2026-12-01T22:00:22.592Z",
+  "publishedAt": "2026-12-01T22:00:22.615Z",
+  "locale": "es-CO",
+  "coverUrl": "https://hayexperiencia.com/media/propiedades/7608877/00.jpg",
+  "galleryUrls": [
+    "https://hayexperiencia.com/media/propiedades/7608877/00.jpg",
+    "https://hayexperiencia.com/media/propiedades/7608877/01.jpg",
+    "https://hayexperiencia.com/media/propiedades/7608877/02.jpg",
+    "https://hayexperiencia.com/media/propiedades/7608877/03.jpg",
+    "https://hayexperiencia.com/media/propiedades/7608877/04.jpg",
+    "https://hayexperiencia.com/media/propiedades/7608877/05.jpg",
+    "https://hayexperiencia.com/media/propiedades/7608877/06.jpg",
+    "https://hayexperiencia.com/media/propiedades/7608877/07.jpg",
+    "https://hayexperiencia.com/media/propiedades/7608877/08.jpg",
+    "https://hayexperiencia.com/media/propiedades/7608877/09.jpg",
+    "https://hayexperiencia.com/media/propiedades/7608877/10.jpg",
+    "https://hayexperiencia.com/media/propiedades/7608877/11.jpg",
+    "https://hayexperiencia.com/media/propiedades/7608877/12.jpg",
+    "https://hayexperiencia.com/media/propiedades/7608877/13.jpg"
+  ],
+  "wasiUrl": null,
+  "address": {
+    "id": 57032,
+    "country": "Colombia",
+    "department": "Antioquia",
+    "city": "El Peñol",
+    "neighborhood": "La Milagrosa",
+    "lat": 6.21,
+    "lng": -75.28
+  },
+  "specs": {
+    "id": 57020,
+    "areaConstruida": null,
+    "areaLote": 3330,
+    "rooms": 0,
+    "bathrooms": 0,
+    "parking": 0,
+    "floors": null,
+    "yearBuilt": null,
+    "estrato": null
+  },
+  "features": null,
+  "financial": {
+    "id": 57020,
+    "price": "340000000",
+    "currency": "COP",
+    "administracion": null,
+    "predial": null,
+    "valorMetroCuadrado": null
+  },
+  "cover": null,
+  "gallery": [],
+  "zone": null,
+  "project": null,
+  "seo": null,
+  "localizations": []
+}

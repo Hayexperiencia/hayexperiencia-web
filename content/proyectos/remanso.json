@@ -1,0 +1,76 @@
+{
+  "id": 8,
+  "documentId": "y4sxo9kije7i7cwdf1b41of9",
+  "name": "Remanso de Oriente",
+  "slug": "remanso",
+  "tagline": "Tranquilidad en el corazon del Oriente Antioqueno",
+  "status": "construccion",
+  "partner": null,
+  "description": "**Remanso de Oriente** es un proyecto residencial de 66 unidades ubicado en el Oriente Antioqueno, disenado para quienes buscan tranquilidad sin alejarse de la ciudad. Con **60 unidades ya vendidas**, el proyecto demuestra la confianza del mercado en esta zona de alto crecimiento.\n\nHay Experiencia participa como comercializador de este proyecto. Si te interesa alguna de las unidades disponibles, contactanos para conocer opciones y precios actualizados.",
+  "video": null,
+  "totalUnits": 66,
+  "availableUnits": 6,
+  "priceFrom": null,
+  "areaFrom": null,
+  "currency": "COP",
+  "amenities": null,
+  "createdAt": "2026-04-30T02:54:52.381Z",
+  "updatedAt": "2026-04-30T02:54:52.381Z",
+  "publishedAt": "2026-04-30T02:54:52.411Z",
+  "locale": "es-CO",
+  "logo": null,
+  "cover": null,
+  "gallery": [],
+  "address": {
+    "id": 9,
+    "country": "Colombia",
+    "department": "Antioquia",
+    "city": "Marinilla",
+    "neighborhood": null,
+    "street": null,
+    "lat": 6.18,
+    "lng": -75.35
+  },
+  "unitTypes": [],
+  "timeline": [
+    {
+      "id": 24,
+      "phase": "construccion",
+      "date": null,
+      "description": "Terminando la 1ra etapa",
+      "completed": false
+    }
+  ],
+  "documents": [],
+  "zone": {
+    "id": 10,
+    "documentId": "rau3fdcrjf702bnhckinqysg",
+    "name": "Marinilla",
+    "slug": "marinilla",
+    "type": "municipio",
+    "description": null,
+    "summary": "Capital municipal del Oriente Antioqueno, sede principal de Hay Experiencia. Ciudad con identidad cultural fuerte y crecimiento inmobiliario sostenido.",
+    "highlights": [
+      "Sede HE",
+      "Centro historico",
+      "Sendero del Rio"
+    ],
+    "createdAt": "2026-04-30T02:39:22.917Z",
+    "updatedAt": "2026-04-30T02:49:40.379Z",
+    "publishedAt": "2026-04-30T02:49:40.460Z",
+    "locale": "es-CO"
+  },
+  "properties": [],
+  "testimonials": [],
+  "marketReports": [],
+  "seo": {
+    "id": 9,
+    "metaTitle": "Remanso de Oriente — Ultimas unidades",
+    "metaDescription": "Proyecto residencial Remanso de Oriente. 60 de 66 unidades vendidas. Tranquilidad en el corazon del Oriente Antioqueno.",
+    "canonicalUrl": null,
+    "keywords": null,
+    "schemaType": "RealEstateListing",
+    "noindex": false
+  },
+  "localizations": []
+}

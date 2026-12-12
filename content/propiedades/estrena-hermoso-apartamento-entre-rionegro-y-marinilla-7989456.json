@@ -1,0 +1,189 @@
+{
+  "id": 28962,
+  "documentId": "b7zovb2zsmirvvyt0d41c52f",
+  "title": "ESTRENA HERMOSO APARTAMENTO  ENTRE RIONEGRO Y MARINILLA",
+  "slug": "estrena-hermoso-apartamento-entre-rionegro-y-marinilla-7989456",
+  "wasiId": "7989456",
+  "type": "apartamento",
+  "transaction": "venta",
+  "status": "activo",
+  "description": "<p>ESTRENA HERMOSO APARTAMENTO ENTRE RIONEGRO Y MARINILLA, &nbsp;&aacute;rea 69.8 metros2, 3 alcobas, 2 ba&ntilde;os incluido el social, &nbsp;sala, &nbsp;comedor, &nbsp;cocina integral abierta con barra, zona lavander&iacute;a, &nbsp;balc&oacute;n, &nbsp;tipo de piso cer&aacute;mica, nuevo, estrato 3, unidad cerrada, &nbsp;a&ntilde;o construcci&oacute;n 2024, red de gas, &nbsp;ascensor, &nbsp;circuito cerrado tv, 1 parqueadero, &nbsp;parqueadero visitantes, 1 cuarto &uacute;til, &nbsp;transporte p&uacute;blico, &nbsp;acceso pavimentado, &nbsp;vigilancia, &nbsp;porter&iacute;a recepci&oacute;n.</p>\n\n<p>Este proyecto es una unidad cerrada en un lote de 21.649 metros2 de los cuales mas de 7.000 metros corresponden a una reserva natural con apartamentos desde 45.2 metros2 hasta 69.8 metros2 y desde 393.240 millones hasta 579.340 millones. piscina cubierta climatizada, juegos infantiles, zona de lectura, gimnasio, cancha multiple, salon social.</p>\n\n<p>Vive cerca a club la Macarena Colegio los Corazonistas y todo lo necesario para vivr comodamente en el oriente antioque&ntilde;o.</p>\n\n<p>Entrega inmediata&nbsp;</p>\n\n<p>C&oacute;digo D4077082024</p>\n",
+  "shortDescription": null,
+  "video": null,
+  "tour360Url": null,
+  "enrichedData": {
+    "version": 2,
+    "proximity": {
+      "narrativeShort": "1.5km de autopista, 1.5km del casco urbano, 8.1km del aeropuerto JMC",
+      "distanceToMedellinKm": 26.8,
+      "distanceToAutopistaKm": 1.5,
+      "distanceToAirportJmcKm": 8.1,
+      "distanceToCascoUrbanoKm": 1.5
+    },
+    "computedAt": "2026-12-01T22:00:28.197876+00:00",
+    "disclaimer": "Estimacion referencial calculada automaticamente desde 22,499 listings de mercado. NO constituye avaluo certificado. Para avaluos legales (escrituras, garantias, juicios) consultar profesional inscrito en RAA (Ley 1673/2013).",
+    "depreciation": {
+      "yearBuilt": null,
+      "confidence": "insufficient",
+      "narrativeLong": "Wasi no tiene building_date para esta propiedad. Verificar con dueno antes de mostrar al cliente.",
+      "narrativeShort": "Sin dato de ano de construccion"
+    },
+    "republishedIn": {
+      "count": 0,
+      "domains": [],
+      "matchType": null
+    },
+    "marketActivity": {
+      "newInLast30Days": 117,
+      "saturationLabel": "saturado",
+      "medianListingAgeMonths": 0,
+      "competitorListingsActive": 124
+    },
+    "marketBenchmark": {
+      "level": "L0",
+      "codPct": 9.1,
+      "method": "comparables_jerarquicos_v2",
+      "p25PxM2": 5522791,
+      "p75PxM2": 6396021,
+      "segment": {
+        "city": "Marinilla",
+        "family": "apto",
+        "areaBand": "50-80m²",
+        "transaction": "venta",
+        "propertyType": "apartamento"
+      },
+      "p25Price": 327500000,
+      "p75Price": 397666000,
+      "confidence": "high",
+      "medianPxM2": 5785803,
+      "medianPrice": 356500000,
+      "levelCriteria": "radio 3km + area ±25%",
+      "comparablesRaw": 25,
+      "comparablesCount": 24,
+      "medianRecencyMonths": 0
+    },
+    "comparablesPublic": [
+      {
+        "pxM2": 5072463,
+        "zone": "alcaravanes",
+        "price": 350000000,
+        "title": "Unidad Residencial Aires de Alcaravanes",
+        "areaM2": 69,
+        "distanceKm": 0.5
+      },
+      {
+        "pxM2": 7000000,
+        "zone": "Planté",
+        "price": 420000000,
+        "title": "Venta apartamento Planté",
+        "areaM2": 60,
+        "distanceKm": 0.1
+      },
+      {
+        "pxM2": 6666666,
+        "zone": "alcaravanes",
+        "price": 500000000,
+        "title": "Apartamento en Pomarrosa",
+        "areaM2": 75,
+        "distanceKm": 0.6
+      },
+      {
+        "pxM2": 6250000,
+        "zone": "Bellavista",
+        "price": 400000000,
+        "title": "APARTAMENTO MONTE VERDE",
+        "areaM2": 64,
+        "distanceKm": 1
+      },
+      {
+        "pxM2": 6900000,
+        "zone": "La Dalia",
+        "price": 396888000,
+        "title": "PROYECTO LAURUM",
+        "areaM2": 57.52,
+        "distanceKm": 0.5
+      }
+    ],
+    "competitivePosition": {
+      "status": "ALTO",
+      "confidence": "high",
+      "pxM2Market": 5785803,
+      "pxM2Property": 8014825,
+      "narrativeLong": "Esta propiedad esta 38.5% sobre la mediana del segmento (apartamento 50-80m² Marinilla, 24 comparables). Posicion: ALTO.",
+      "narrativeShort": "38.5% sobre mediana de Marinilla",
+      "diffVsMedianCop": 153356753,
+      "diffVsMedianPct": 38.5
+    }
+  },
+  "lastSyncedAt": "2026-08-14T12:00:26.878Z",
+  "createdAt": "2026-04-30T21:04:03.542Z",
+  "updatedAt": "2026-12-01T22:00:28.569Z",
+  "publishedAt": "2026-12-01T22:00:28.597Z",
+  "locale": "es-CO",
+  "coverUrl": "https://hayexperiencia.com/media/propiedades/7989456/00.jpg",
+  "galleryUrls": [
+    "https://hayexperiencia.com/media/propiedades/7989456/00.jpg",
+    "https://hayexperiencia.com/media/propiedades/7989456/01.jpg",
+    "https://hayexperiencia.com/media/propiedades/7989456/02.jpg",
+    "https://hayexperiencia.com/media/propiedades/7989456/03.jpg",
+    "https://hayexperiencia.com/media/propiedades/7989456/04.jpg",
+    "https://hayexperiencia.com/media/propiedades/7989456/05.jpg",
+    "https://hayexperiencia.com/media/propiedades/7989456/06.jpg",
+    "https://hayexperiencia.com/media/propiedades/7989456/07.jpg",
+    "https://hayexperiencia.com/media/propiedades/7989456/08.jpg",
+    "https://hayexperiencia.com/media/propiedades/7989456/09.jpg",
+    "https://hayexperiencia.com/media/propiedades/7989456/10.jpg",
+    "https://hayexperiencia.com/media/propiedades/7989456/11.jpg",
+    "https://hayexperiencia.com/media/propiedades/7989456/12.jpg",
+    "https://hayexperiencia.com/media/propiedades/7989456/13.jpg",
+    "https://hayexperiencia.com/media/propiedades/7989456/14.jpg",
+    "https://hayexperiencia.com/media/propiedades/7989456/15.jpg",
+    "https://hayexperiencia.com/media/propiedades/7989456/16.jpg",
+    "https://hayexperiencia.com/media/propiedades/7989456/17.jpg",
+    "https://hayexperiencia.com/media/propiedades/7989456/18.jpg",
+    "https://hayexperiencia.com/media/propiedades/7989456/19.jpg",
+    "https://hayexperiencia.com/media/propiedades/7989456/20.jpg",
+    "https://hayexperiencia.com/media/propiedades/7989456/21.jpg",
+    "https://hayexperiencia.com/media/propiedades/7989456/22.jpg",
+    "https://hayexperiencia.com/media/propiedades/7989456/23.jpg",
+    "https://hayexperiencia.com/media/propiedades/7989456/24.jpg",
+    "https://hayexperiencia.com/media/propiedades/7989456/25.jpg",
+    "https://hayexperiencia.com/media/propiedades/7989456/26.jpg"
+  ],
+  "wasiUrl": null,
+  "address": {
+    "id": 57042,
+    "country": "Colombia",
+    "department": "Antioquia",
+    "city": "Marinilla",
+    "neighborhood": "Vereda Altos De Belen",
+    "lat": 6.17,
+    "lng": -75.35
+  },
+  "specs": {
+    "id": 57030,
+    "areaConstruida": 68.8,
+    "areaLote": null,
+    "rooms": 3,
+    "bathrooms": 2,
+    "parking": 1,
+    "floors": null,
+    "yearBuilt": null,
+    "estrato": 3
+  },
+  "features": null,
+  "financial": {
+    "id": 57030,
+    "price": "551420000",
+    "currency": "COP",
+    "administracion": null,
+    "predial": null,
+    "valorMetroCuadrado": null
+  },
+  "cover": null,
+  "gallery": [],
+  "zone": null,
+  "project": null,
+  "seo": null,
+  "localizations": []
+}

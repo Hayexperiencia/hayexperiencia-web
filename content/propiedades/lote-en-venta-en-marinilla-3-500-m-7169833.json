@@ -1,0 +1,164 @@
+{
+  "id": 28946,
+  "documentId": "seeh3x68os6rhz8e46ckks4a",
+  "title": "Lote en venta en Marinilla – 3.500 m²",
+  "slug": "lote-en-venta-en-marinilla-3-500-m-7169833",
+  "wasiId": "7169833",
+  "type": "lote",
+  "transaction": "venta",
+  "status": "activo",
+  "description": "<p>Lote de 3.500 m² en venta en el sector La Primavera, Marinilla (Oriente Antioqueño), con vista panorámica y una fuente hídrica que recorre el predio. Acceso pavimentado hasta el lote, ideal para construir vivienda campestre. Precio: $350.000.000.</p><p><strong>Características</strong></p><ul><li>Área del lote: 3.500 m²</li><li>Vista panorámica</li><li>Acceso pavimentado hasta cada lote</li><li>Fuente hídrica que recorre el lugar</li><li>Sector La Primavera | Uso: vivienda campestre</li></ul><p><strong>Ubicación y cercanías</strong></p><p>A 4,3 km del casco urbano de Marinilla, a 4,3 km de la autopista Medellín–Bogotá, a 9,5 km del Aeropuerto José María Córdova (Rionegro). Con conexión directa hacia Medellín por la autopista.</p><p><strong>Precio frente al mercado</strong></p><p>El precio está en línea con la mediana de lotes comparables en Marinilla, sustentable con datos de mercado. Estimación referencial de mercado a junio de 2026, calculada con inmuebles comparables del Oriente Antioqueño; no constituye avalúo certificado (Ley 1673/2013).</p><p><strong>Agenda una visita</strong></p><p>Escríbenos por WhatsApp o solicita más información. Hay Experiencia, inmobiliaria del Oriente Antioqueño.</p>",
+  "shortDescription": null,
+  "video": null,
+  "tour360Url": null,
+  "enrichedData": {
+    "version": 2,
+    "proximity": {
+      "narrativeShort": "4.3km de autopista, 4.3km del casco urbano, 9.5km del aeropuerto JMC",
+      "distanceToMedellinKm": 25.8,
+      "distanceToAutopistaKm": 4.3,
+      "distanceToAirportJmcKm": 9.5,
+      "distanceToCascoUrbanoKm": 4.3
+    },
+    "computedAt": "2026-12-01T22:00:18.509436+00:00",
+    "disclaimer": "Estimacion referencial calculada automaticamente desde 22,499 listings de mercado. NO constituye avaluo certificado. Para avaluos legales (escrituras, garantias, juicios) consultar profesional inscrito en RAA (Ley 1673/2013).",
+    "depreciation": {
+      "applicable": false,
+      "narrativeShort": "No aplica — es lote, no construccion"
+    },
+    "republishedIn": {
+      "count": 0,
+      "domains": [],
+      "matchType": null
+    },
+    "marketActivity": {
+      "newInLast30Days": 28,
+      "saturationLabel": "moderado",
+      "medianListingAgeMonths": 0,
+      "competitorListingsActive": 28
+    },
+    "marketBenchmark": {
+      "level": "L1",
+      "codPct": 22.6,
+      "method": "comparables_jerarquicos_v2",
+      "p25PxM2": 91638,
+      "p75PxM2": 121432,
+      "segment": {
+        "city": "Marinilla",
+        "family": "lote",
+        "areaBand": "3-6k m²",
+        "transaction": "venta",
+        "propertyType": "lote"
+      },
+      "p25Price": 307500000,
+      "p75Price": 402500000,
+      "confidence": "medium",
+      "medianPxM2": 96268,
+      "medianPrice": 350000000,
+      "levelCriteria": "radio 8km + area ±40%",
+      "comparablesRaw": 8,
+      "comparablesCount": 8,
+      "medianRecencyMonths": 0
+    },
+    "comparablesPublic": [
+      {
+        "pxM2": 89338,
+        "zone": "La porquera",
+        "price": 300000000,
+        "title": "Venta Lote San Vicente",
+        "areaM2": 3358,
+        "distanceKm": 3.3
+      },
+      {
+        "pxM2": 114011,
+        "zone": "VEREDA EL SOCORRO",
+        "price": 380000000,
+        "title": "LOTES PROYECTO EL ROBLE",
+        "areaM2": 3333,
+        "distanceKm": 4.2
+      },
+      {
+        "pxM2": 143695,
+        "zone": null,
+        "price": 490000000,
+        "title": "LOTE KM 4 VIA A GUATAPE",
+        "areaM2": 3410,
+        "distanceKm": 6
+      },
+      {
+        "pxM2": 164000,
+        "zone": "Vereda Campo Alegre",
+        "price": 410000000,
+        "title": "476 - LOTE ALUNA CAMPESTRE",
+        "areaM2": 2500,
+        "distanceKm": 5.3
+      },
+      {
+        "pxM2": 100000,
+        "zone": "VEREDA CHAPARRAL",
+        "price": 400000000,
+        "title": "LOTE EN VENTA VEREDA CHAPARRAL",
+        "areaM2": 4000,
+        "distanceKm": 6.8
+      }
+    ],
+    "competitivePosition": {
+      "status": "EN_RANGO",
+      "confidence": "medium",
+      "pxM2Market": 96268,
+      "pxM2Property": 100000,
+      "narrativeLong": "Esta propiedad esta 3.9% sobre la mediana del segmento (lote 3-6k m² Marinilla, 8 comparables). Posicion: EN_RANGO.",
+      "narrativeShort": "3.9% sobre mediana de Marinilla",
+      "diffVsMedianCop": 13062000,
+      "diffVsMedianPct": 3.9
+    }
+  },
+  "lastSyncedAt": "2026-08-14T12:00:29.737Z",
+  "createdAt": "2026-04-30T21:04:03.924Z",
+  "updatedAt": "2026-12-01T22:00:18.719Z",
+  "publishedAt": "2026-12-01T22:00:18.749Z",
+  "locale": "es-CO",
+  "coverUrl": "https://hayexperiencia.com/media/propiedades/7169833/00.jpg",
+  "galleryUrls": [
+    "https://hayexperiencia.com/media/propiedades/7169833/00.jpg",
+    "https://hayexperiencia.com/media/propiedades/7169833/01.jpg",
+    "https://hayexperiencia.com/media/propiedades/7169833/02.jpg",
+    "https://hayexperiencia.com/media/propiedades/7169833/03.jpg"
+  ],
+  "wasiUrl": null,
+  "address": {
+    "id": 57026,
+    "country": "Colombia",
+    "department": "Antioquia",
+    "city": "Marinilla",
+    "neighborhood": null,
+    "lat": 6.21,
+    "lng": -75.35
+  },
+  "specs": {
+    "id": 57014,
+    "areaConstruida": 3500,
+    "areaLote": 3500,
+    "rooms": 0,
+    "bathrooms": 0,
+    "parking": 0,
+    "floors": null,
+    "yearBuilt": null,
+    "estrato": null
+  },
+  "features": null,
+  "financial": {
+    "id": 57014,
+    "price": "350000000",
+    "currency": "COP",
+    "administracion": null,
+    "predial": null,
+    "valorMetroCuadrado": null
+  },
+  "cover": null,
+  "gallery": [],
+  "zone": null,
+  "project": null,
+  "seo": null,
+  "localizations": []
+}

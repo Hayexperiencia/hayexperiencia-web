@@ -1,0 +1,166 @@
+{
+  "id": 28940,
+  "documentId": "g6skcnrdyhewbn6t3se19nwb",
+  "title": "Finca en venta en San Vicente – 6.921 m² de lote y casa de 170 m²",
+  "slug": "finca-en-venta-en-san-vicente-6-921-m-de-lote-y-casa-de-170-m-6572473",
+  "wasiId": "6572473",
+  "type": "finca",
+  "transaction": "venta",
+  "status": "activo",
+  "description": "<p>Finca en venta en San Vicente (Oriente Antioqueño), con lote de 6.921 m² y 170 m² construidos. El predio incluye una vivienda principal, una segunda vivienda independiente en la parte trasera y dos habitaciones adicionales independientes, además de 5 parqueaderos y amplias zonas verdes. Estrato 3. Precio: $1.350.000.000.</p><p><strong>Características</strong></p><ul><li>Terreno: lote 6.921 m² · 170 m² construidos</li><li>5 parqueaderos</li><li>Estrato 3</li><li>Vivienda principal: cocina con fogón ecosostenible, habitación amplia, sala espaciosa, baño y corredores amplios</li><li>Segunda vivienda independiente en la parte trasera: cocina, baño y 2 habitaciones</li><li>Dos habitaciones adicionales totalmente independientes</li><li>Áreas aprovechables para desarrollar más vivienda y zonas verdes</li><li>Acceso sobre carretera con vista al campo</li></ul><p><strong>Ubicación y cercanías</strong></p><p>A 8,2 km del casco urbano de San Vicente, a 8,2 km de la autopista Medellín–Bogotá, a 8,1 km del Aeropuerto José María Córdova (Rionegro). Con conexión directa hacia Medellín por la autopista.</p><p><strong>Agenda una visita</strong></p><p>Escríbenos por WhatsApp o solicita más información. Hay Experiencia, inmobiliaria del Oriente Antioqueño.</p>",
+  "shortDescription": null,
+  "video": null,
+  "tour360Url": null,
+  "enrichedData": {
+    "version": 2,
+    "proximity": {
+      "narrativeShort": "8.2km de autopista, 8.2km del casco urbano, 8.1km del aeropuerto JMC",
+      "distanceToMedellinKm": 21.2,
+      "distanceToAutopistaKm": 8.2,
+      "distanceToAirportJmcKm": 8.1,
+      "distanceToCascoUrbanoKm": 8.2
+    },
+    "computedAt": "2026-12-01T22:00:14.480678+00:00",
+    "disclaimer": "Estimacion referencial calculada automaticamente desde 22,499 listings de mercado. NO constituye avaluo certificado. Para avaluos legales (escrituras, garantias, juicios) consultar profesional inscrito en RAA (Ley 1673/2013).",
+    "depreciation": {
+      "yearBuilt": null,
+      "confidence": "insufficient",
+      "narrativeLong": "Wasi no tiene building_date para esta propiedad. Verificar con dueno antes de mostrar al cliente.",
+      "narrativeShort": "Sin dato de ano de construccion"
+    },
+    "republishedIn": {
+      "count": 1,
+      "domains": [
+        "inmodeloriente.com"
+      ],
+      "matchType": "shared_listing"
+    },
+    "marketActivity": {
+      "saturationLabel": "sin_data"
+    },
+    "marketBenchmark": {
+      "level": "L3",
+      "codPct": 59.3,
+      "method": "comparables_jerarquicos_v2",
+      "p25PxM2": 95611,
+      "p75PxM2": 214805,
+      "segment": {
+        "city": "San Vicente Ferrer",
+        "family": "campestre",
+        "areaBand": "6-12k m²",
+        "transaction": "venta",
+        "propertyType": "finca"
+      },
+      "p25Price": 850000000,
+      "p75Price": 1700000000,
+      "confidence": "insufficient",
+      "medianPxM2": 126923,
+      "medianPrice": 950000000,
+      "levelCriteria": "misma ciudad, solo familia",
+      "comparablesRaw": 11,
+      "comparablesCount": 9,
+      "medianRecencyMonths": 0
+    },
+    "comparablesPublic": [
+      {
+        "pxM2": 320000,
+        "zone": "autopista",
+        "price": 1600000000,
+        "title": "Casa Club La Peña",
+        "areaM2": 5000,
+        "distanceKm": null
+      },
+      {
+        "pxM2": 214805,
+        "zone": "VEREDA OVEJAS",
+        "price": 885000000,
+        "title": "FINCA EN VENTA VEREDA LA ENEA",
+        "areaM2": 4120,
+        "distanceKm": null
+      },
+      {
+        "pxM2": 146878,
+        "zone": "VEREDA LA ENEA",
+        "price": 600000000,
+        "title": "EN VENTA FINCA SAN VICENTE DE FERRER",
+        "areaM2": 4085,
+        "distanceKm": null
+      },
+      {
+        "pxM2": 271428,
+        "zone": "VEREDA CHAPARRAL",
+        "price": 950000000,
+        "title": "FINCA EN VENTA VEREDA CHAPARRAL SAN VICENTE DE FERRER",
+        "areaM2": 3500,
+        "distanceKm": null
+      },
+      {
+        "pxM2": 126923,
+        "zone": "VEREDA MONTEGRANDE",
+        "price": 330000000,
+        "title": "FINCA EN VENTA VEREDA MONTE GRANDE",
+        "areaM2": 2600,
+        "distanceKm": null
+      }
+    ],
+    "competitivePosition": {
+      "status": "SIN_BENCHMARK",
+      "confidence": "insufficient",
+      "narrativeLong": "Segmento muy especifico o con muestras dispersas. Mejor comparar con segmento adyacente o pricing manual con dueno.",
+      "narrativeShort": "COD alto o data antigua — sin confianza estadistica"
+    }
+  },
+  "lastSyncedAt": "2026-08-14T12:00:30.325Z",
+  "createdAt": "2026-04-30T21:04:04.085Z",
+  "updatedAt": "2026-12-01T22:00:14.933Z",
+  "publishedAt": "2026-12-01T22:00:14.963Z",
+  "locale": "es-CO",
+  "coverUrl": "https://hayexperiencia.com/media/propiedades/6572473/00.jpg",
+  "galleryUrls": [
+    "https://hayexperiencia.com/media/propiedades/6572473/00.jpg",
+    "https://hayexperiencia.com/media/propiedades/6572473/01.jpg",
+    "https://hayexperiencia.com/media/propiedades/6572473/02.jpg",
+    "https://hayexperiencia.com/media/propiedades/6572473/03.jpg",
+    "https://hayexperiencia.com/media/propiedades/6572473/04.jpg",
+    "https://hayexperiencia.com/media/propiedades/6572473/05.jpg",
+    "https://hayexperiencia.com/media/propiedades/6572473/06.jpg",
+    "https://hayexperiencia.com/media/propiedades/6572473/07.jpg",
+    "https://hayexperiencia.com/media/propiedades/6572473/08.jpg"
+  ],
+  "wasiUrl": null,
+  "address": {
+    "id": 57020,
+    "country": "Colombia",
+    "department": "Antioquia",
+    "city": "San Vicente",
+    "neighborhood": null,
+    "lat": 6.23,
+    "lng": -75.39
+  },
+  "specs": {
+    "id": 57008,
+    "areaConstruida": 170,
+    "areaLote": 6921,
+    "rooms": 2,
+    "bathrooms": 2,
+    "parking": 5,
+    "floors": null,
+    "yearBuilt": null,
+    "estrato": 3
+  },
+  "features": null,
+  "financial": {
+    "id": 57008,
+    "price": "1350000000",
+    "currency": "COP",
+    "administracion": null,
+    "predial": null,
+    "valorMetroCuadrado": null
+  },
+  "cover": null,
+  "gallery": [],
+  "zone": null,
+  "project": null,
+  "seo": null,
+  "localizations": []
+}
