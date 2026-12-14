@@ -11,6 +11,7 @@
     "test:watch": "vitest",
     "typecheck": "tsc --noEmit",
     "catalogo:exportar": "node scripts/exportar-catalogo.mjs",
+    "catalogo:cifras": "node scripts/cifras-cotizador.mjs",
     "catalogo:comparar": "vitest run --config scripts/vitest.comparar.config.ts"
   },
   "dependencies": {

@@ -24,6 +24,19 @@
       "enrichedData.lastFeedbackApplied"
     ]
   },
+  "proyectosDelCotizador": [
+    "availableUnits",
+    "priceFrom"
+  ],
+  "proyectosTextosPropios": {
+    "aluna": [
+      "description"
+    ],
+    "remanso": [
+      "description",
+      "seo.metaDescription"
+    ]
+  },
   "propiedades": [
     {
       "slug": "apartamento-en-venta-en-caribe-marinilla-83-m-3-hab-10007795",

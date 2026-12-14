@@ -3,15 +3,17 @@
  *
  * Para TODAS las propiedades y proyectos (y el resto de lo que el sitio lee) pide lo
  * mismo a las dos capas y compara campo por campo. Solo lectura. Las únicas diferencias
- * aceptadas son los campos de EXCLUIDOS de scripts/exportar-catalogo.mjs; cualquier
- * otra hace fallar la comparación.
+ * aceptadas son los campos de EXCLUIDOS de scripts/exportar-catalogo.mjs y, en los
+ * proyectos, las cifras que salen del cotizador (DEL_COTIZADOR) y los textos corregidos
+ * a mano (TEXTOS_PROPIOS); cualquier otra hace fallar la comparación.
  *
  * Uso:
  *   source /root/assistant/scripts/hei_env.sh strapi
  *   npm run catalogo:comparar
  */
 import { expect, test } from "vitest";
-import { EXCLUIDOS } from "./exportar-catalogo.mjs";
+import { EXCLUIDOS, TEXTOS_PROPIOS } from "./exportar-catalogo.mjs";
+import { DEL_COTIZADOR } from "./cifras-cotizador.mjs";
 
 // strapi.ts lee estas variables al cargarse; se toman del entorno sin escribirlas en disco.
 process.env.STRAPI_URL ??= process.env.STRAPI_BASE_URL;
@@ -49,6 +51,24 @@ test("capa strapi y capa archivos devuelven lo mismo", async () => {
   const inesperadas: Dif[] = [];
   const porExclusion: Record<string, number> = {};
   let comparaciones = 0;
+
+  const propiasDeProyecto: string[] = [];
+  const textosPropios = TEXTOS_PROPIOS.proyecto as Record<string, string[]>;
+
+  /** En proyectos: cifras del cotizador y textos corregidos a mano son diferencias esperadas. */
+  function compararProyecto(donde: string, s: unknown, a: unknown) {
+    comparaciones++;
+    const slug = (a as { slug?: string } | null)?.slug ?? "";
+    const lista: { ruta: string; a: unknown; b: unknown }[] = [];
+    diferencias(s, a, "", lista);
+    for (const d of lista) {
+      if (DEL_COTIZADOR.includes(d.ruta) || (textosPropios[slug] ?? []).includes(d.ruta)) {
+        propiasDeProyecto.push(`${donde} · ${d.ruta}: strapi=${JSON.stringify(d.a)?.slice(0, 70)} archivos=${JSON.stringify(d.b)?.slice(0, 70)}`);
+      } else {
+        inesperadas.push({ donde, ruta: d.ruta, strapi: d.a, archivos: d.b });
+      }
+    }
+  }
 
   function comparar(donde: string, s: unknown, a: unknown, propiedad = false) {
     comparaciones++;
@@ -120,10 +140,12 @@ test("capa strapi y capa archivos devuelven lo mismo", async () => {
 
   // --- Proyectos ---
   const [ps, pa] = await Promise.all([strapi.getProjects(), archivos.getProjects()]);
-  comparar("proyectos (lista)", ps, pa);
+  expect(pa?.map((p) => p.slug), "la lista de proyectos no coincide en orden o contenido").toEqual(ps?.map((p) => p.slug));
   for (const slug of indice.proyectos) {
-    comparar(`proyecto ${slug}`, await strapi.getProject(slug), await archivos.getProject(slug));
+    compararProyecto(`proyecto ${slug}`, await strapi.getProject(slug), await archivos.getProject(slug));
   }
+  // La lista entrega los mismos objetos que la consulta por slug.
+  for (const p of pa ?? []) expect(await archivos.getProject(p.slug)).toBe(p);
   comparar("proyecto inexistente", await strapi.getProject("no-existe"), await archivos.getProject("no-existe"));
 
   // --- Resto de lo que el sitio lee ---
@@ -145,6 +167,8 @@ test("capa strapi y capa archivos devuelven lo mismo", async () => {
       `listados con filtros comparados: ${filtros.length}`,
       `comparaciones en total: ${comparaciones}`,
       `campos excluidos a propósito (ausentes en archivos): ${JSON.stringify(porExclusion)}`,
+      `diferencias esperadas en proyectos (cotizador y textos corregidos): ${propiasDeProyecto.length}`,
+      ...propiasDeProyecto.map((l) => `  · ${l}`),
       `DIFERENCIAS INESPERADAS: ${inesperadas.length}`,
       ...inesperadas.slice(0, 60).map((d) => `  - ${d.donde} · ${d.ruta}: strapi=${JSON.stringify(d.strapi)?.slice(0, 120)} archivos=${JSON.stringify(d.archivos)?.slice(0, 120)}`),
       "",

@@ -12,6 +12,11 @@
  * Cada archivo conserva la forma exacta que devuelve Strapi con `populate=*`,
  * menos los campos de EXCLUIDOS (privados o internos que el sitio no muestra).
  *
+ * Dos excepciones en los proyectos, para que el archivo diga lo mismo que el cotizador:
+ *   - `availableUnits` y `priceFrom` se toman del cotizador si hay DATABASE_URL
+ *     (ver scripts/cifras-cotizador.mjs); sin ella se conserva lo que ya tenía el archivo.
+ *   - los textos de TEXTOS_PROPIOS se corrigieron a mano en `content/` y no se pisan.
+ *
  * Uso (el token nunca se escribe en disco):
  *   source /root/assistant/scripts/hei_env.sh strapi
  *   node scripts/exportar-catalogo.mjs            # escribe content/
@@ -19,9 +24,10 @@
  *
  * Variables: STRAPI_BASE_URL o STRAPI_URL; STRAPI_API_TOKEN_CLAUDE o STRAPI_API_TOKEN.
  */
-import { mkdir, readdir, rm, writeFile } from "node:fs/promises";
+import { mkdir, readFile, readdir, rm, writeFile } from "node:fs/promises";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
+import { DEL_COTIZADOR, aplicarCifras, leerCifrasCotizador } from "./cifras-cotizador.mjs";
 
 const BASE = process.env.STRAPI_BASE_URL ?? process.env.STRAPI_URL ?? "https://studio.hayexperiencia.com";
 const TOKEN = process.env.STRAPI_API_TOKEN_CLAUDE ?? process.env.STRAPI_API_TOKEN ?? "";
@@ -46,6 +52,60 @@ export const EXCLUIDOS = {
     "enrichedData.lastFeedbackApplied", // bitácora interna del análisis de mercado
   ],
 };
+
+/**
+ * Textos de proyecto que citan cifras del inventario y se corrigieron a mano en `content/`
+ * para que digan lo mismo que el cotizador. La exportación conserva el texto del archivo;
+ * la comparación los cuenta como diferencias esperadas frente a Strapi.
+ */
+export const TEXTOS_PROPIOS = {
+  proyecto: {
+    aluna: ["description"],
+    remanso: ["description", "seo.metaDescription"],
+  },
+};
+
+function leerRuta(obj, ruta) {
+  let nodo = obj;
+  for (const p of ruta.split(".")) {
+    if (nodo === null || typeof nodo !== "object") return undefined;
+    nodo = nodo[p];
+  }
+  return nodo;
+}
+
+function ponerRuta(obj, ruta, valor) {
+  const partes = ruta.split(".");
+  let nodo = obj;
+  for (const p of partes.slice(0, -1)) {
+    if (nodo === null || typeof nodo !== "object") return;
+    nodo = nodo[p];
+  }
+  if (nodo !== null && typeof nodo === "object") nodo[partes.at(-1)] = valor;
+}
+
+async function proyectoActual(slug) {
+  try {
+    return JSON.parse(await readFile(path.join(RAIZ, "proyectos", `${slug}.json`), "utf8"));
+  } catch {
+    return null;
+  }
+}
+
+/** Aplica al proyecto de Strapi los textos propios del archivo y las cifras del cotizador. */
+export function ajustarProyecto(deStrapi, actual, cifras) {
+  let p = structuredClone(deStrapi);
+  if (actual) {
+    for (const ruta of TEXTOS_PROPIOS.proyecto[p.slug] ?? []) {
+      const valor = leerRuta(actual, ruta);
+      if (typeof valor === "string" && valor.trim() !== "") ponerRuta(p, ruta, valor);
+    }
+    // Sin cotizador a la mano no se retrocede a las cifras de Strapi.
+    if (!cifras) for (const k of DEL_COTIZADOR) if (k in actual) p[k] = actual[k];
+  }
+  if (cifras) p = aplicarCifras(p, cifras.get(p.slug));
+  return p;
+}
 
 function quitar(obj, ruta) {
   const partes = ruta.split(".");
@@ -135,8 +195,13 @@ async function main() {
 
   const propiedadesLimpias = propiedades.map(limpiarPropiedad);
 
+  const cifras = await leerCifrasCotizador();
+  if (!cifras) console.warn("[exportar] sin DATABASE_URL: la disponibilidad y el precio de los proyectos quedan como estaban en content/");
+  const proyectosAjustados = [];
+  for (const p of proyectos) proyectosAjustados.push(ajustarProyecto(p, await proyectoActual(p.slug), cifras));
+
   await escribirCarpeta("propiedades", propiedadesLimpias);
-  await escribirCarpeta("proyectos", proyectos);
+  await escribirCarpeta("proyectos", proyectosAjustados);
   await escribirCarpeta("zonas", zonas);
   await escribirCarpeta("equipo", equipo);
   await escribirCarpeta("paginas", paginas);
@@ -159,6 +224,8 @@ async function main() {
       paginas: paginas.length,
     },
     excluidos: EXCLUIDOS,
+    proyectosDelCotizador: DEL_COTIZADOR,
+    proyectosTextosPropios: TEXTOS_PROPIOS.proyecto,
     propiedades: propiedades.map((p) => ({ slug: p.slug, wasiId: p.wasiId, status: p.status ?? null })),
     proyectos: proyectos.map((p) => p.slug),
     zonas: zonas.map((z) => z.slug),
@@ -170,6 +237,9 @@ async function main() {
   console.log(`[exportar] ${DRY ? "(simulación) " : ""}propiedades=${propiedades.length} ${JSON.stringify(porEstado)}`);
   console.log(`[exportar] proyectos=${proyectos.length} zonas=${zonas.length} equipo=${equipo.length} paginas=${paginas.length}`);
   console.log(`[exportar] sitio: homepage=${homepage ? "sí" : "no"} navegacion=${navegacion ? "sí" : "no"} ajustes=${ajustes ? "sí" : "no"}`);
+  for (const p of proyectosAjustados) {
+    console.log(`[exportar] proyecto ${p.slug}: disponibles=${p.availableUnits} precioDesde=${p.priceFrom}${cifras?.has(p.slug) ? " (cotizador)" : ""}`);
+  }
   if (!DRY) console.log(`[exportar] escrito en ${RAIZ}`);
 }
 
