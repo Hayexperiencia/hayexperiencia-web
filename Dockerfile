@@ -11,6 +11,10 @@ ARG NEXT_PUBLIC_SITE_URL
 ARG NEXT_PUBLIC_WHATSAPP
 ARG NEXT_PUBLIC_CONTACT_EMAIL
 ARG NEXT_PUBLIC_PHONE
+# Fuente del catálogo también durante el build (vacío = strapi, el valor por defecto).
+# Así las páginas que se generan al construir ya salen de la misma fuente que en ejecución.
+ARG CATALOGO_FUENTE
+ENV CATALOGO_FUENTE=${CATALOGO_FUENTE}
 COPY --from=deps /app/node_modules ./node_modules
 COPY . .
 RUN npm run build

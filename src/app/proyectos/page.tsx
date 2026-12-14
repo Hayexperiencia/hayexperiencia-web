@@ -1,6 +1,10 @@
 import Link from "next/link";
 import Image from "next/image";
 import type { Metadata } from "next";
+import { fuenteCatalogo, getProjects } from "@/lib/catalogo";
+import { conCifrasDelCatalogo } from "@/lib/proyectos-tarjetas";
+
+export const revalidate = 3600;
 
 export const metadata: Metadata = {
   title: "Proyectos",
@@ -46,7 +50,9 @@ const PROYECTOS = [
   },
 ];
 
-export default function ProyectosPage() {
+export default async function ProyectosPage() {
+  // Con Strapi (por defecto) quedan los textos fijos de siempre; con archivos, las cifras del catálogo.
+  const proyectos = fuenteCatalogo() === "archivos" ? conCifrasDelCatalogo(PROYECTOS, await getProjects()) : PROYECTOS;
   return (
     <div>
       <section className="bg-[var(--color-primary)] py-20">
@@ -58,7 +64,7 @@ export default function ProyectosPage() {
 
       <section className="py-16">
         <div className="mx-auto max-w-5xl px-4 sm:px-6 lg:px-8 space-y-6">
-          {PROYECTOS.map((p) => (
+          {proyectos.map((p) => (
             <Link
               key={p.name}
               href={p.href}
