@@ -1,12 +1,7 @@
 import { NextRequest, NextResponse } from 'next/server';
 
-// Gate admin. Autenticación por dos vías:
-//  (1) Intranet SSO: Authelia inyecta el header Remote-Email tras su forward-auth
-//      (solo en tráfico que pasa por el proxy Traefik). Si está presente, el usuario
-//      ya está logueado en la intranet → auto-setea la cookie hei_admin y NO se pide
-//      la contraseña del admin.
-//  (2) Clásica: key por header x-admin-key (scripts/Harry), cookie hei_admin (login
-//      con contraseña) o query ?key= (compat).
+// Gate admin: key por header x-admin-key (scripts/Harry), cookie hei_admin (login con
+// contraseña) o query ?key= (compat).
 // Sin ADMIN_API_KEY configurada falla cerrado: nunca volver al fallback público.
 export function proxy(req: NextRequest) {
   const { pathname } = req.nextUrl;
@@ -26,17 +21,9 @@ export function proxy(req: NextRequest) {
 
   const adminKey = process.env.ADMIN_API_KEY;
 
-  // (1) Usuario autenticado por la intranet (Authelia). Auto-login sin contraseña.
-  const remoteEmail = req.headers.get('remote-email');
-  if (remoteEmail && adminKey && (pathname.startsWith('/admin') || pathname.startsWith('/api/admin'))) {
-    const res = NextResponse.next();
-    if (req.cookies.get('hei_admin')?.value !== adminKey) {
-      res.cookies.set('hei_admin', adminKey, {
-        httpOnly: true, secure: true, sameSite: 'lax', path: '/', maxAge: 60 * 60 * 24 * 30,
-      });
-    }
-    return res;
-  }
+  // La vía «Remote-Email» (inicio automático desde la intranet con Authelia) se retiró el
+  // 2026-12-14: la intranet ya no existe y cualquiera podía enviar esa cabecera y recibir la
+  // cookie de administrador. Solo vale la clave (x-admin-key, cookie hei_admin o ?key=).
 
   // (2) Gate clásico de las APIs admin.
   if (!pathname.startsWith('/api/admin') || pathname === '/api/admin/login') {
