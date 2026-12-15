@@ -43,8 +43,6 @@ export async function POST(request: Request) {
       quotation_code: result.quotation_code,
       quotation_id: result.quotation_id,
       ghl_contact_id: result.ghl_contact_id,
-      pdf_url: result.pdf_url,
-      pdf_status: result.pdf_status,
       share_url: result.share_url,
       valid_until: plan.valid_until_iso,
       project: { slug: result.calc.project.slug, name: result.calc.project.name },

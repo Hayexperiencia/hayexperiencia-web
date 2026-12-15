@@ -234,12 +234,6 @@ export default async function SharedQuotationPage({ params }: PageProps) {
               className="flex-1 text-center px-6 py-3 rounded-xl bg-[#25D366] text-white font-semibold hover:bg-[#20BD5A] transition-colors">
               Hablar con {q.advisor_name?.split(' ')[0] ?? 'un asesor'}
             </a>
-            {q.pdf_url && !expired && (
-              <a href={q.pdf_url} target="_blank" rel="noopener noreferrer"
-                className="flex-1 text-center px-6 py-3 rounded-xl bg-[var(--color-primary)] text-white font-semibold hover:bg-[var(--color-primary)]/90 transition-colors">
-                Descargar PDF
-              </a>
-            )}
             <Link href={`/cotizador?proyecto=${q.project_slug}`}
               className="flex-1 text-center px-6 py-3 rounded-xl border-2 border-[var(--color-primary)] text-[var(--color-primary)] font-semibold hover:bg-gray-50 transition-colors">
               Crear mi cotización

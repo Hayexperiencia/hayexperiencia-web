@@ -7,8 +7,6 @@ import type { PlanOverrides } from '@/lib/quotation-engine';
 
 interface SaveResponse {
   quotation_code?: string;
-  pdf_url?: string | null;
-  pdf_status?: string;
   share_url?: string;
   valid_until?: string;
   error?: string;
@@ -101,7 +99,7 @@ export default function LeadGate({ project, unit, overrides, channel, onClose }:
               <button onClick={onClose} aria-label="Cerrar" className="text-gray-400 hover:text-gray-600 text-2xl leading-none">×</button>
             </div>
             <p className="text-sm text-[var(--color-text-light)] mb-5">
-              {unit.unit_code} · {project.name}. Te enviamos el PDF y un asesor te acompaña sin compromiso.
+              {unit.unit_code} · {project.name}. Un asesor te acompaña sin compromiso.
             </p>
 
             <form onSubmit={handleSubmit} className="space-y-4" noValidate>
@@ -147,13 +145,6 @@ export default function LeadGate({ project, unit, overrides, channel, onClose }:
             </div>
 
             <div className="space-y-3">
-              {result.pdf_url && result.pdf_status !== 'missing' && (
-                <a href={result.pdf_url} target="_blank" rel="noopener noreferrer"
-                  onClick={() => sendTrack('pdf_downloaded', { project_slug: project.slug, quotation_code: result.quotation_code })}
-                  className="block w-full text-center px-6 py-3 rounded-xl bg-[var(--color-primary)] text-white font-semibold hover:bg-[var(--color-primary)]/90 transition-colors">
-                  Descargar PDF
-                </a>
-              )}
               <a href={`https://wa.me/${wa}?text=${waText}`} target="_blank" rel="noopener noreferrer"
                 onClick={() => sendTrack('whatsapp_clicked', { project_slug: project.slug, unit_id: unit.id, quotation_code: result.quotation_code })}
                 className="block w-full text-center px-6 py-3 rounded-xl bg-[#25D366] text-white font-semibold hover:bg-[#20BD5A] transition-colors">

@@ -1,91 +1,13 @@
-import { writeFile, mkdir, stat } from 'fs/promises'
-import path from 'path'
 import crypto from 'node:crypto'
 import { generatePaymentPlan, type PlanOverrides, type PaymentPlan } from '@/lib/quotation-engine'
 import type { PoolClient } from 'pg'
 
-const PDF_SERVICE_URL = process.env.PDF_SERVICE_URL || 'http://host.docker.internal:3001'
 export const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL || 'https://hayexperiencia.com'
 const GHL_SERVICE_URL = process.env.GHL_SERVICE_URL || 'http://host.docker.internal:3002'
 const GHL_SERVICE_API_KEY = process.env.GHL_SERVICE_API_KEY || ''
 
 // CF "Proyecto de interes" se llena en el ghl-service (PROJECT_SLUG_TO_CF_OPTION
 // en routers/cotizador.py). El sitio web no necesita conocer el ID.
-
-export type PdfStatus = 'verified' | 'missing' | 'unverified'
-
-export async function verifyPdfUrl(absoluteUrl: string, timeoutMs = 5000): Promise<PdfStatus> {
-  try {
-    const res = await fetch(absoluteUrl, {
-      method: 'HEAD',
-      signal: AbortSignal.timeout(timeoutMs),
-    })
-    return res.ok ? 'verified' : 'missing'
-  } catch {
-    return 'unverified'
-  }
-}
-
-export async function generateAndSavePdf(args: {
-  unit: Record<string, unknown>
-  project: Record<string, unknown>
-  paymentPlan: Record<string, unknown>
-  quotationCode: string
-  clientName?: string
-  clientPhone?: string
-  clientEmail?: string
-}): Promise<{ relativeUrl: string | null; absoluteUrl: string | null; status: PdfStatus }> {
-  try {
-    const res = await fetch(`${PDF_SERVICE_URL}/pdf/cotizacion`, {
-      method: 'POST',
-      headers: { 'Content-Type': 'application/json' },
-      body: JSON.stringify({
-        unit: args.unit,
-        project: args.project,
-        payment_plan: args.paymentPlan,
-        quotation_code: args.quotationCode,
-        client_name: args.clientName,
-        client_phone: args.clientPhone,
-        client_email: args.clientEmail,
-      }),
-      signal: AbortSignal.timeout(30000),
-    })
-    if (!res.ok) {
-      console.error(`pdf-service ${res.status}`)
-      return { relativeUrl: null, absoluteUrl: null, status: 'missing' }
-    }
-
-    const pdf = Buffer.from(await res.arrayBuffer())
-    if (pdf.length < 1024) {
-      console.error(`pdf-service returned tiny buffer (${pdf.length} bytes)`)
-      return { relativeUrl: null, absoluteUrl: null, status: 'missing' }
-    }
-
-    const safeCode = args.quotationCode.replace(/[^a-zA-Z0-9-]/g, '')
-    const unitCode = String(args.unit.unit_code || 'unidad').replace(/\s+/g, '')
-    const filename = `${safeCode}-${unitCode}.pdf`
-
-    const pdfDir = path.join(process.cwd(), 'public', 'pdfs')
-    await mkdir(pdfDir, { recursive: true })
-    const fullPath = path.join(pdfDir, filename)
-    await writeFile(fullPath, pdf)
-
-    // Local sanity check: file exists and matches buffer size
-    const stats = await stat(fullPath).catch(() => null)
-    if (!stats || stats.size !== pdf.length) {
-      console.error(`pdf write verification failed: stats=${stats?.size} buf=${pdf.length}`)
-      return { relativeUrl: null, absoluteUrl: null, status: 'missing' }
-    }
-
-    const relativeUrl = `/pdfs/${filename}`
-    const absoluteUrl = `${SITE_URL}${relativeUrl}`
-    const status = await verifyPdfUrl(absoluteUrl)
-    return { relativeUrl, absoluteUrl, status }
-  } catch (e) {
-    console.error('PDF generation error:', e)
-    return { relativeUrl: null, absoluteUrl: null, status: 'missing' }
-  }
-}
 
 export async function upsertCotizadorContact(args: {
   name: string
@@ -314,14 +236,12 @@ export interface SaveResult {
   share_token: string
   share_url: string
   ghl_contact_id: string | null
-  pdf_url: string | null
-  pdf_status: PdfStatus
   calc: CalcResult
 }
 
 /**
  * Flujo completo de guardado (v2): SIEMPRE recalcula server-side desde la BD
- * (el cliente solo aporta overrides acotados, nunca montos), genera PDF,
+ * (el cliente solo aporta overrides acotados, nunca montos),
  * upsertea contacto en GHL y persiste con share token.
  * Usado por /api/quotation/save y /api/quotation/quick-save.
  */
@@ -339,16 +259,6 @@ export async function saveQuotationFull(
 
   const quotation_code = await nextQuotationCode(client)
 
-  const pdfResult = await generateAndSavePdf({
-    unit: calc.unit,
-    project: calc.project,
-    paymentPlan: calc.payment_plan as unknown as Record<string, unknown>,
-    quotationCode: quotation_code,
-    clientName: args.clientData?.name,
-    clientPhone: args.clientData?.phone ?? undefined,
-    clientEmail: args.clientData?.email ?? undefined,
-  })
-
   let ghl_contact_id: string | null = null
   if (args.clientData?.name) {
     ghl_contact_id = await upsertCotizadorContact({
@@ -357,7 +267,7 @@ export async function saveQuotationFull(
       email: args.clientData.email,
       projectSlug: calc.project.slug,
       quotationCode: quotation_code,
-      pdfUrl: pdfResult.absoluteUrl,
+      pdfUrl: null,
       channel: args.channel,
       codigoInmueble: calc.unit.unit_code,
     })
@@ -371,7 +281,7 @@ export async function saveQuotationFull(
     clientData: args.clientData,
     ghlContactId: ghl_contact_id,
     channel: args.channel,
-    pdfUrl: pdfResult.relativeUrl,
+    pdfUrl: null,
   })
 
   return {
@@ -380,8 +290,6 @@ export async function saveQuotationFull(
     share_token: inserted.share_token,
     share_url: `${SITE_URL}/cotizacion/${inserted.share_token}`,
     ghl_contact_id,
-    pdf_url: pdfResult.absoluteUrl,
-    pdf_status: pdfResult.status,
     calc,
   }
 }
