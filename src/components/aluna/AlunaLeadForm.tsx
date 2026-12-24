@@ -1,10 +1,9 @@
 "use client";
 import { useState } from "react";
 import { getAttribution, newEventId, ALUNA_PIXEL_ID } from "@/lib/attribution";
+import { alunaWa } from "@/lib/aluna-lots";
 
-const WA =
-  "https://wa.me/573137939382?text=" +
-  encodeURIComponent("Hola, quiero información de ALUNA y agendar una visita.");
+const WA = alunaWa("Hola, quiero información de ALUNA y agendar una visita.");
 
 const INTERES = [
   { v: "vivir", l: "Vivir / construir" },
@@ -77,9 +76,9 @@ export default function AlunaLeadForm() {
   if (state === "ok") {
     return (
       <div className="rounded-3xl bg-crema p-8 text-center shadow-sm ring-1 ring-verde-100">
-        <h3 className="al-display text-3xl text-verde">¡Listo! Te contactamos hoy.</h3>
+        <h3 className="al-display text-3xl text-verde">¡Listo! Te contactamos pronto.</h3>
         <p className="mt-3 text-gris">
-          Un asesor de ALUNA se comunica contigo para agendar tu visita. Si quieres, adelántate por WhatsApp.
+          Hay Experiencia se comunica contigo para agendar tu visita. Si quieres, adelántate por WhatsApp.
         </p>
         <a
           href={WA}
@@ -122,7 +121,8 @@ export default function AlunaLeadForm() {
         {state === "sending" ? "Enviando…" : "Quiero que me contacten"}
       </button>
       <p className="mt-3 text-center text-xs text-gris">
-        O escríbenos directo por{" "}
+        Al enviar aceptas nuestra{" "}
+        <a href="/privacidad" className="underline">política de datos</a>. O escríbenos directo por{" "}
         <a href={WA} className="font-semibold text-verde underline">WhatsApp</a>.
       </p>
     </form>

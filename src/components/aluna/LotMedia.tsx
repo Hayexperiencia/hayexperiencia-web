@@ -13,14 +13,10 @@ export default function LotMedia({
   images,
   video,
   alt,
-  fallbackHref,
-  onFallback,
 }: {
   images: string[];
   video?: string;
   alt: string;
-  fallbackHref: string;
-  onFallback?: () => void;
 }) {
   const [i, setI] = useState(0);
   const [showVideo, setShowVideo] = useState(false);
@@ -97,21 +93,13 @@ export default function LotMedia({
         </>
       )}
 
-      {video ? (
+      {video && (
         <button
           onClick={() => setShowVideo(true)}
           className="absolute bottom-3 right-3 inline-flex items-center gap-2 rounded-full bg-verde/90 px-4 py-2 text-sm font-semibold text-crema backdrop-blur transition hover:bg-verde"
         >
           ▶ Recorrido aéreo
         </button>
-      ) : (
-        <a
-          href={fallbackHref}
-          onClick={onFallback}
-          className="absolute bottom-3 right-3 inline-flex items-center gap-2 rounded-full bg-verde/90 px-4 py-2 text-sm font-semibold text-crema backdrop-blur transition hover:bg-verde"
-        >
-          ▶ Recorrido aéreo
-        </a>
       )}
     </div>
   );

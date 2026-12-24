@@ -7,6 +7,11 @@ const nextConfig: NextConfig = {
   outputFileTracingIncludes: {
     "/*": ["content/**/*.json"],
   },
+  // Una sola página de ALUNA: /aluna. La ficha vieja tenía plan de pagos, 11 lotes y otro
+  // WhatsApp. Temporal (307) para poder deshacerlo sin que quede en la caché del navegador.
+  async redirects() {
+    return [{ source: "/proyectos/aluna", destination: "/aluna", permanent: false }];
+  },
   images: {
     remotePatterns: [
       { protocol: "https", hostname: "hayexperiencia.com" },

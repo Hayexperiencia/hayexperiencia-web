@@ -5,7 +5,7 @@ import CotizadorApp from "@/components/cotizador/CotizadorApp";
 export const metadata: Metadata = {
   title: "Calcula tu plan de pagos | ALUNA Campestre",
   description: "Arma tu plan de pagos de ALUNA Campestre al instante: aparta con $10.000.000 y financia hasta 12 meses.",
-  alternates: { canonical: "https://alunacampestre.com/aluna/cotizador" },
+  alternates: { canonical: "https://hayexperiencia.com/aluna/cotizador" },
 };
 
 // El cotizador está 100% basado en var(--color-*). Aquí las redefinimos con la

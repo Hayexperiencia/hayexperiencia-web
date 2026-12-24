@@ -14,6 +14,54 @@ export type Lot = {
   mapY?: number;
 };
 
+// WhatsApp que atiende Hay Experiencia para ALUNA (Gabriel, 2026-12-24).
+export const ALUNA_WHATSAPP = "573104414632";
+export const ALUNA_WHATSAPP_LABEL = "310 441 4632";
+export const alunaWa = (text: string) =>
+  `https://wa.me/${ALUNA_WHATSAPP}?text=${encodeURIComponent(text)}`;
+
+// Lotes que ofrece Hay Experiencia (Gabriel, 2026-12-24), con área y precio de
+// alunacampestre.com/lotes ese día. Manda sobre el inventario del cotizador, que tiene
+// estados y precios distintos. Al vender un lote o cambiar un precio, se edita AQUÍ.
+export const ALUNA_OFERTA: Record<string, { element: Element; area: number; price: number }> = {
+  "4":  { element: "LUZ", area: 2500, price: 524851921 },
+  "14": { element: "LUZ", area: 2504.97, price: 525851591 },
+  "15": { element: "AIRE", area: 2502.02, price: 525276001 },
+  "16": { element: "LUZ", area: 2542.74, price: 534492598 },
+  "19": { element: "BOSQUE", area: 2620.35, price: 443734432 },
+  "20": { element: "BOSQUE", area: 2627.3, price: 506419046 },
+  "21": { element: "BOSQUE", area: 2507.99, price: 526459036 },
+  "29": { element: "BOSQUE", area: 2500.33, price: 524918298 },
+  "30": { element: "AGUA", area: 2511.44, price: 485056890 },
+  "39": { element: "AIRE", area: 2500, price: 670755168 },
+};
+// Sin confirmar: no se muestran ni como disponibles ni como vendidos.
+export const ALUNA_SIN_PUBLICAR = ["7", "34", "36"];
+const TOTAL_LOTES = 39;
+
+// Arma los lotes de la página a partir de la oferta. `images` trae las fotos por número
+// de lote (del cotizador); si no hay base de datos, la página sigue mostrando la oferta.
+export function buildAlunaLots(images: Record<string, string[]> = {}): Lot[] {
+  const lots: Lot[] = [];
+  for (let n = 1; n <= TOTAL_LOTES; n++) {
+    const num = String(n);
+    if (ALUNA_SIN_PUBLICAR.includes(num)) continue;
+    const oferta = ALUNA_OFERTA[num];
+    const media = LOT_MEDIA[num] || {};
+    lots.push({
+      code: `Lote ${num}`,
+      element: oferta?.element ?? "—",
+      area: oferta?.area ?? 0,
+      price: oferta?.price ?? 0,
+      status: oferta ? "disponible" : "vendido",
+      images: media.images?.length ? media.images : images[num] ?? [],
+      video: media.video,
+      ...(LOT_COORDS[num] || {}),
+    });
+  }
+  return lots;
+}
+
 // Galería + recorrido aéreo POR LOTE. Se llena cuando Yesica entrega el material
 // (2026-07-23): images = URLs de fotos (varias = carrusel); video = YouTube o .mp4.
 // Si un lote NO está aquí, cae a la foto única del cotizador (1 imagen, sin recorrido).
