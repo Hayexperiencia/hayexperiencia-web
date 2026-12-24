@@ -197,7 +197,7 @@ export default async function AlunaLanding() {
       <footer className="bg-verde px-6 py-10 text-center text-sm text-crema-200 md:px-12">
         <p>
           Te atiende <Link href="/" className="font-semibold text-crema underline">Hay Experiencia</Link> · WhatsApp{" "}
-          <a href={alunaWa("Hola, quiero información de ALUNA.")} className="font-semibold text-crema underline">{ALUNA_WHATSAPP_LABEL}</a>
+          <a href={alunaWa("Hola, quiero información de ALUNA.")} className="whitespace-nowrap font-semibold text-crema underline">{ALUNA_WHATSAPP_LABEL}</a>
         </p>
         <p className="mt-2">
           Precios sujetos a disponibilidad. <a href="/privacidad" className="underline">Política de datos</a>
