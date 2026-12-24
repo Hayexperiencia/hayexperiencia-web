@@ -1,4 +1,4 @@
-// Client-safe: tipo, helpers y coordenadas del mapa. SIN acceso a BD (lo usa el
+// Client-safe: tipo y helpers. SIN acceso a BD (lo usa el
 // componente cliente LotSelector). La data en vivo la inyecta la página server
 // (src/lib/aluna-inventory.ts -> getAlunaLots()).
 export type Element = "LUZ" | "BOSQUE" | "AGUA" | "AIRE" | "—";
@@ -8,11 +8,12 @@ export type Lot = {
   area: number;
   price: number;
   status: "disponible" | "vendido";
-  images?: string[]; // galería (sirve desde /media o Drive)
-  video?: string;    // recorrido aéreo (YouTube URL/ID o .mp4)
-  mapX?: number;
-  mapY?: number;
+  num: string;
+  images?: string[]; // foto del cotizador; solo se usa si el lote no tiene video
+  video?: LotVideo;
 };
+// Toma de dron del lote con su lindero dibujado: `ficha` para la tarjeta, `grande` para la hoja.
+export type LotVideo = { ficha: string; grande: string; poster: string };
 
 // WhatsApp que atiende Hay Experiencia para ALUNA (Gabriel, 2026-12-24).
 export const ALUNA_WHATSAPP = "573104414632";
@@ -47,27 +48,28 @@ export function buildAlunaLots(images: Record<string, string[]> = {}): Lot[] {
     const num = String(n);
     if (ALUNA_SIN_PUBLICAR.includes(num)) continue;
     const oferta = ALUNA_OFERTA[num];
-    const media = LOT_MEDIA[num] || {};
     lots.push({
       code: `Lote ${num}`,
+      num,
       element: oferta?.element ?? "—",
       area: oferta?.area ?? 0,
       price: oferta?.price ?? 0,
       status: oferta ? "disponible" : "vendido",
-      images: media.images?.length ? media.images : images[num] ?? [],
-      video: media.video,
-      ...(LOT_COORDS[num] || {}),
+      images: images[num] ?? [],
+      video: LOTES_CON_VIDEO.includes(num) ? lotVideo(num) : undefined,
     });
   }
   return lots;
 }
 
-// Galería + recorrido aéreo POR LOTE. Se llena cuando Yesica entrega el material
-// (2026-07-23): images = URLs de fotos (varias = carrusel); video = YouTube o .mp4.
-// Si un lote NO está aquí, cae a la foto única del cotizador (1 imagen, sin recorrido).
-// Ej: "16": { images: ["https://hayexperiencia.com/media/aluna/16/a.jpg", ".../b.jpg"], video: "https://youtu.be/XXXXXXXXXXX" },
-export const LOT_MEDIA: Record<string, { images?: string[]; video?: string }> = {
-};
+// Lotes con toma de dron propia (public/videos/aluna-lotes y public/images/aluna-lotes).
+// Si se ofrece un lote que no está aquí, su ficha usa la foto del cotizador.
+const LOTES_CON_VIDEO = ["4", "14", "15", "16", "19", "20", "21", "29", "30", "39"];
+const lotVideo = (num: string): LotVideo => ({
+  ficha: `/videos/aluna-lotes/lote-${num}-ficha.mp4`,
+  grande: `/videos/aluna-lotes/lote-${num}.mp4`,
+  poster: `/images/aluna-lotes/lote-${num}.jpg`,
+});
 
 export const cop = (n: number) => (n > 0 ? "$" + n.toLocaleString("es-CO") : "—");
 
@@ -75,46 +77,11 @@ export const elementLabel: Record<Element, string> = {
   LUZ: "Luz", BOSQUE: "Bosque", AGUA: "Agua", AIRE: "Aire", "—": "—",
 };
 
-// Posición del centro de cada lote sobre el plano ambientado (public/images/aluna-plano.jpg),
-// en % del ancho/alto. Leído del plano oficial (LOTE 40/43/44 = protección ambiental, no vendibles).
-export const LOT_COORDS: Record<string, { mapX: number; mapY: number }> = {
-  "1":  { mapX: 27.0, mapY: 20.2 },
-  "2":  { mapX: 19.0, mapY: 15.0 },
-  "3":  { mapX: 14.5, mapY: 22.0 },
-  "4":  { mapX: 14.5, mapY: 34.5 },
-  "5":  { mapX: 14.5, mapY: 45.0 },
-  "6":  { mapX: 14.5, mapY: 55.0 },
-  "7":  { mapX: 21.0, mapY: 59.0 },
-  "8":  { mapX: 28.0, mapY: 60.0 },
-  "9":  { mapX: 38.0, mapY: 57.0 },
-  "10": { mapX: 26.0, mapY: 47.0 },
-  "11": { mapX: 26.0, mapY: 39.0 },
-  "12": { mapX: 25.0, mapY: 30.5 },
-  "13": { mapX: 35.5, mapY: 32.0 },
-  "14": { mapX: 36.0, mapY: 45.0 },
-  "15": { mapX: 44.0, mapY: 37.0 },
-  "16": { mapX: 44.0, mapY: 48.0 },
-  "17": { mapX: 48.0, mapY: 63.0 },
-  "18": { mapX: 54.0, mapY: 60.5 },
-  "19": { mapX: 60.5, mapY: 62.0 },
-  "20": { mapX: 66.5, mapY: 60.0 },
-  "21": { mapX: 69.0, mapY: 47.5 },
-  "22": { mapX: 57.5, mapY: 47.0 },
-  "23": { mapX: 56.5, mapY: 37.5 },
-  "24": { mapX: 53.0, mapY: 29.5 },
-  "25": { mapX: 69.5, mapY: 38.5 },
-  "26": { mapX: 74.5, mapY: 31.0 },
-  "27": { mapX: 79.0, mapY: 39.0 },
-  "28": { mapX: 75.5, mapY: 48.0 },
-  "29": { mapX: 73.5, mapY: 59.5 },
-  "30": { mapX: 80.5, mapY: 77.0 },
-  "31": { mapX: 84.0, mapY: 67.5 },
-  "32": { mapX: 86.0, mapY: 57.0 },
-  "33": { mapX: 89.0, mapY: 45.0 },
-  "34": { mapX: 86.5, mapY: 29.5 },
-  "35": { mapX: 89.0, mapY: 17.0 },
-  "36": { mapX: 81.5, mapY: 18.0 },
-  "37": { mapX: 66.5, mapY: 18.0 },
-  "38": { mapX: 50.0, mapY: 17.0 },
-  "39": { mapX: 40.0, mapY: 20.5 },
+// Imagen de respaldo si un lote no tiene ni toma propia ni foto.
+export const LOTE_SIN_FOTO = "/images/aluna-hero-poster.jpg";
+
+export const elementLine: Record<Element, string> = {
+  LUZ: "Energía y sol", BOSQUE: "Árboles nativos", AGUA: "Cerca de la quebrada", AIRE: "Brisa y vistas", "—": "",
 };
+
+export const areaM2 = (n: number) => `${n.toLocaleString("es-CO")} m²`;

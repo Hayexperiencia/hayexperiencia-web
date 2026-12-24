@@ -63,14 +63,14 @@ export async function upsertPropertyLead(args: {
   }
 }
 
-// Aviso al grupo Ventas HEI. Fire-and-forget: nunca rompe el flujo del lead.
-export async function notifyVentasTelegram(htmlText: string): Promise<void> {
+// Aviso al grupo Ventas HEI. Nunca lanza; devuelve si el mensaje quedó entregado.
+export async function notifyVentasTelegram(htmlText: string): Promise<boolean> {
   if (!TELEGRAM_BOT_TOKEN || !TELEGRAM_VENTAS_CHAT_ID) {
     console.warn("Telegram no configurado; aviso omitido");
-    return;
+    return false;
   }
   try {
-    await fetch(`https://api.telegram.org/bot${TELEGRAM_BOT_TOKEN}/sendMessage`, {
+    const res = await fetch(`https://api.telegram.org/bot${TELEGRAM_BOT_TOKEN}/sendMessage`, {
       method: "POST",
       headers: { "Content-Type": "application/json" },
       body: JSON.stringify({
@@ -81,7 +81,10 @@ export async function notifyVentasTelegram(htmlText: string): Promise<void> {
       }),
       signal: AbortSignal.timeout(8000),
     });
+    if (!res.ok) console.error(`telegram notify ${res.status}: ${await res.text()}`);
+    return res.ok;
   } catch (e) {
     console.error("telegram notify error:", e);
+    return false;
   }
 }
