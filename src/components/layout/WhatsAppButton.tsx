@@ -5,7 +5,7 @@ export type WhatsAppButtonProps = {
   message?: string;
 };
 
-const FALLBACK_PHONE = "573022343659";
+const FALLBACK_PHONE = "573104414632";
 const FALLBACK_MESSAGE =
   "Hola, me interesa conocer las propiedades disponibles en el Oriente Antioqueno.";
 

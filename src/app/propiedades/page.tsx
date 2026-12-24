@@ -203,7 +203,7 @@ export default function PropiedadesPage({
             Tenemos acceso a propiedades exclusivas que no están en el sitio. Déjanos tus datos y te ayudamos.
           </p>
           <a
-            href="https://wa.me/573022343659?text=Hola%2C%20busco%20una%20propiedad%20especifica"
+            href="https://wa.me/573104414632?text=Hola%2C%20busco%20una%20propiedad%20especifica"
             target="_blank"
             rel="noopener noreferrer"
             className="mt-6 inline-flex items-center gap-2 px-6 py-3 rounded-lg bg-[#25D366] text-white font-semibold hover:bg-[#20BD5A] transition-colors"

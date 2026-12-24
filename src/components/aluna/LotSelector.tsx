@@ -4,11 +4,10 @@ import { createPortal } from "react-dom";
 import Image from "next/image";
 import Reveal from "@/components/aluna/Reveal";
 import LotMedia from "@/components/aluna/LotMedia";
-import { cop, elementLabel, type Lot } from "@/lib/aluna-lots";
+import { alunaWa, cop, elementLabel, type Lot } from "@/lib/aluna-lots";
 
 const WA = (code: string) =>
-  "https://wa.me/573137939382?text=" +
-  encodeURIComponent(`Hola, me interesa el ${code} de ALUNA. ¿Me compartes el plano y agendamos una visita?`);
+  alunaWa(`Hola, me interesa el ${code} de ALUNA. ¿Me compartes el plano y agendamos una visita?`);
 
 const elementColor: Record<Lot["element"], string> = {
   LUZ: "bg-tierra text-verde",
@@ -33,8 +32,8 @@ export default function LotSelector({ lots }: { lots: Lot[] }) {
             {disponibles.length} lotes disponibles. Cada uno, un elemento.
           </h2>
           <p className="mt-4 max-w-2xl text-lg text-gris">
-            Explora el plano de la parcelación. Toca un lote para ver su hoja de vida: fotos, recorrido,
-            plano y ficha técnica — antes de cotizar.
+            Explora el plano de la parcelación. Toca un lote para ver su hoja de vida: foto, área,
+            elemento y precio.
           </p>
         </Reveal>
 
@@ -121,8 +120,6 @@ export default function LotSelector({ lots }: { lots: Lot[] }) {
                 images={sel.images ?? []}
                 video={sel.video}
                 alt={`Vista del ${sel.code} en ALUNA`}
-                fallbackHref="#video-aluna"
-                onFallback={() => setSel(null)}
               />
             </div>
 
@@ -146,8 +143,7 @@ export default function LotSelector({ lots }: { lots: Lot[] }) {
             </div>
 
             <div className="mt-7 flex flex-wrap gap-3">
-              <a href="/aluna/cotizador" className="rounded-full bg-tierra px-7 py-3 font-semibold text-verde transition hover:bg-tierra-400">Cotizar este lote</a>
-              <a href={WA(sel.code)} className="rounded-full border-2 border-verde px-7 py-3 font-semibold text-verde transition hover:bg-verde/5">Pide el plano y agenda</a>
+              <a href={WA(sel.code)} className="rounded-full bg-tierra px-7 py-3 font-semibold text-verde transition hover:bg-tierra-400">Pide el plano y agenda</a>
             </div>
           </div>
         </div>,

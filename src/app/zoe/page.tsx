@@ -179,7 +179,7 @@ export default function ZoePage() {
                 Gabriel Ramírez · CEO, Hay Experiencia
               </p>
               <p className="mt-1 text-sm font-medium text-[var(--color-text-light)]">
-                302 234 3659 · gerencia@hayexperiencia.com · Marinilla, Antioquia
+                310 441 4632 · gerencia@hayexperiencia.com · Marinilla, Antioquia
               </p>
             </div>
             <div className="lg:col-span-4 lg:justify-self-end">

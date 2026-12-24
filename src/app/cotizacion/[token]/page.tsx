@@ -4,6 +4,7 @@ import crypto from 'node:crypto'
 import { getPool } from '@/lib/pg'
 import { trackCotizadorEvent } from '@/lib/quotation-pipeline'
 import { formatCOP } from '@/lib/format'
+import { conNumeroVigente, HE_WHATSAPP } from '@/lib/contacto'
 import type { Metadata } from 'next'
 import type { PaymentPlan } from '@/lib/quotation-engine'
 
@@ -102,7 +103,7 @@ export default async function SharedQuotationPage({ params }: PageProps) {
   const plan = q.plan_snapshot
   const firstName = q.client_name?.split(' ')[0] ?? null
   const expired = q.valid_until ? new Date(q.valid_until) < new Date() : false
-  const wa = q.contact_whatsapp?.replace(/\D/g, '') || '573022343659'
+  const wa = conNumeroVigente(q.contact_whatsapp)?.replace(/\D/g, '') || HE_WHATSAPP
   const waText = encodeURIComponent(
     `Hola, tengo la cotización ${q.quotation_code} de ${q.unit_code ?? ''} en ${q.project_name} y quiero más información.`
   )

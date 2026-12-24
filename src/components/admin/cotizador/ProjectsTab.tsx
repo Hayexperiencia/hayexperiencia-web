@@ -42,7 +42,7 @@ function ProjectForm({ project, onSave, onCancel }: {
     { key: 'cash_discount_pct', label: 'Descuento contado (%)', type: 'number', hint: '0 = sin escenario de contado' },
     { key: 'appreciation_rate_annual', label: 'Valorización anual (%)', type: 'number', hint: '0 = sin proyección' },
     { key: 'quote_validity_days', label: 'Vigencia cotización (días)', type: 'number' },
-    { key: 'contact_whatsapp', label: 'WhatsApp del proyecto', type: 'text', hint: 'Ej: 573022343659' },
+    { key: 'contact_whatsapp', label: 'WhatsApp del proyecto', type: 'text', hint: 'Ej: 573104414632' },
     { key: 'advisor_name', label: 'Asesor comercial', type: 'text' },
     { key: 'sort_order', label: 'Orden', type: 'number' },
   ];

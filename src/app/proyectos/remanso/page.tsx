@@ -33,7 +33,7 @@ export default async function RemansoPage() {
   const lng = project.address?.lng ?? -75.3529425;
   const cityLabel = project.address?.city ?? "Marinilla";
 
-  const waLink = `https://wa.me/573022343659?text=${encodeURIComponent(`Hola, me interesa ${project.name}`)}`;
+  const waLink = `https://wa.me/573104414632?text=${encodeURIComponent(`Hola, me interesa ${project.name}`)}`;
 
   return (
     <div>

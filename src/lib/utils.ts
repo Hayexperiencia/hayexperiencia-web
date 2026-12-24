@@ -1,3 +1,4 @@
+import { conNumeroVigente, HE_WHATSAPP } from "./contacto";
 import { PROPERTY_TYPES, WasiProperty, WasiImage, WasiGalleryImage } from "./types";
 
 export function formatPrice(price: string | number): string {
@@ -28,7 +29,7 @@ export function getPricePerM2(price: string | number, area: string | number): st
 }
 
 export function getWhatsAppLink(message: string): string {
-  const phone = process.env.NEXT_PUBLIC_WHATSAPP || "573022343659";
+  const phone = conNumeroVigente(process.env.NEXT_PUBLIC_WHATSAPP) || HE_WHATSAPP;
   return `https://wa.me/${phone}?text=${encodeURIComponent(message)}`;
 }
 

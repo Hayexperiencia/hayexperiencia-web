@@ -66,7 +66,7 @@ export default async function Home() {
             </p>
             <div className="mt-6 flex items-center gap-4">
               <a
-                href="https://wa.me/573022343659?text=Hola%2C%20quiero%20información%20sobre%20propiedades"
+                href="https://wa.me/573104414632?text=Hola%2C%20quiero%20información%20sobre%20propiedades"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="inline-flex items-center gap-2 px-6 py-3 rounded-lg bg-[#25D366] text-white font-semibold hover:bg-[#20BD5A] transition-colors"

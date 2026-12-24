@@ -4,7 +4,7 @@ import type { Attribution } from "@/lib/attribution";
 const GHL_SERVICE_URL = process.env.GHL_SERVICE_URL || "http://host.docker.internal:3002";
 const GHL_SERVICE_API_KEY = process.env.GHL_SERVICE_API_KEY || "";
 // Dominio de marca de la landing (para el event_source_url de CAPI).
-const LANDING_URL = process.env.ALUNA_LANDING_URL || "https://alunacampestre.com";
+const LANDING_URL = process.env.ALUNA_LANDING_URL || "https://hayexperiencia.com";
 
 // CAPI (Conversions API). Se activa cuando META_CAPI_ACCESS_TOKEN esté en el env
 // de Coolify; si no, se omite sin romper (el pixel de navegador sigue midiendo).

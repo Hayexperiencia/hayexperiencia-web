@@ -264,7 +264,7 @@ export default function EstudioForm() {
         </button>
         {message && <p className={`text-sm ${status === 'error' ? 'text-red-600' : 'text-[var(--color-text-light)]'}`}>{message}</p>}
       </div>
-      <p className="text-xs text-[var(--color-text-light)]">Dudas: gerencia@hayexperiencia.com · 302 234 3659</p>
+      <p className="text-xs text-[var(--color-text-light)]">Dudas: gerencia@hayexperiencia.com · 310 441 4632</p>
     </form>
   )
 }
