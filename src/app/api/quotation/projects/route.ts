@@ -1,5 +1,6 @@
 import { NextResponse } from 'next/server'
 import { getPool } from '@/lib/pg'
+import { conNumeroVigente } from '@/lib/contacto'
 
 export async function GET() {
   const p = await getPool()
@@ -29,7 +30,7 @@ export async function GET() {
       WHERE p.is_active = true
       ORDER BY p.sort_order
     `)
-    return NextResponse.json(rows)
+    return NextResponse.json(conNumeroVigente(rows))
   } finally {
     client.release()
   }

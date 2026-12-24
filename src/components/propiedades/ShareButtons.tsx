@@ -1,6 +1,7 @@
 "use client";
 
 import { useState } from "react";
+import { conNumeroVigente, HE_WHATSAPP } from "@/lib/contacto";
 
 interface ShareButtonsProps {
   title: string;
@@ -11,7 +12,7 @@ export default function ShareButtons({ title, propertyId }: ShareButtonsProps) {
   const [copied, setCopied] = useState(false);
   const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || "https://hayexperiencia.com";
   const url = `${siteUrl}/propiedades/${propertyId}`;
-  const phone = process.env.NEXT_PUBLIC_WHATSAPP || "573022343659";
+  const phone = conNumeroVigente(process.env.NEXT_PUBLIC_WHATSAPP) || HE_WHATSAPP;
   const waMessage = encodeURIComponent(`Mira esta propiedad: ${title} - ${url}`);
   const waLink = `https://wa.me/${phone}?text=${waMessage}`;
 

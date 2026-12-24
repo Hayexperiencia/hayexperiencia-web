@@ -111,7 +111,7 @@ export default async function AlunaPage() {
         "45-50 minutos de Medellín",
       ];
 
-  const waLink = `https://wa.me/573022343659?text=${encodeURIComponent(`Hola, me interesa el proyecto ${project.name}`)}`;
+  const waLink = `https://wa.me/573104414632?text=${encodeURIComponent(`Hola, me interesa el proyecto ${project.name}`)}`;
 
   return (
     <div>

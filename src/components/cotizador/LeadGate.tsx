@@ -81,7 +81,7 @@ export default function LeadGate({ project, unit, overrides, channel, onClose }:
     } catch { /* clipboard no disponible */ }
   }
 
-  const wa = project.contact_whatsapp?.replace(/\D/g, '') || '573022343659';
+  const wa = project.contact_whatsapp?.replace(/\D/g, '') || '573104414632';
   const waText = encodeURIComponent(
     result?.quotation_code
       ? `Hola, acabo de generar la cotización ${result.quotation_code} de ${unit.unit_code} en ${project.name}. Quiero más información.`

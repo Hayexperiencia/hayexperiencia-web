@@ -1,4 +1,5 @@
 import "server-only";
+import { conNumeroVigente } from "@/lib/contacto";
 
 const STRAPI_URL = process.env.STRAPI_URL ?? "https://studio.hayexperiencia.com";
 const STRAPI_TOKEN = process.env.STRAPI_API_TOKEN;
@@ -43,7 +44,7 @@ async function strapiFetch<T>(path: string, opts: FetchOpts = {}): Promise<T | n
       console.error(`[strapi] ${res.status} ${url.pathname}`);
       return null;
     }
-    const json = (await res.json()) as { data: T };
+    const json = conNumeroVigente((await res.json()) as { data: T });
     return json.data;
   } catch (err) {
     console.error(`[strapi] fetch failed ${url.pathname}:`, err);
@@ -377,7 +378,9 @@ export async function getStrapiProperties(
       console.error(`[strapi] properties ${res.status}`);
       return { items: [], total: 0 };
     }
-    const json = (await res.json()) as { data: StrapiProperty[]; meta?: { pagination?: { total?: number } } };
+    const json = conNumeroVigente(
+      (await res.json()) as { data: StrapiProperty[]; meta?: { pagination?: { total?: number } } },
+    );
     return { items: json.data ?? [], total: json.meta?.pagination?.total ?? 0 };
   } catch (err) {
     console.error("[strapi] getStrapiProperties failed:", err);

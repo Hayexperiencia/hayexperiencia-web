@@ -138,11 +138,11 @@ export default function PrivacidadPage() {
         <li>
           WhatsApp:{" "}
           <a
-            href="https://wa.me/573022343659"
+            href="https://wa.me/573104414632"
             target="_blank"
             rel="noopener noreferrer"
           >
-            +57 302 234 3659
+            +57 310 441 4632
           </a>
         </li>
         <li>Dirección: Marinilla, Antioquia, Colombia.</li>
@@ -168,11 +168,11 @@ export default function PrivacidadPage() {
         <a href="mailto:gerencia@hayexperiencia.com">gerencia@hayexperiencia.com</a>
         <br />
         <a
-          href="https://wa.me/573022343659"
+          href="https://wa.me/573104414632"
           target="_blank"
           rel="noopener noreferrer"
         >
-          +57 302 234 3659
+          +57 310 441 4632
         </a>
       </p>
 

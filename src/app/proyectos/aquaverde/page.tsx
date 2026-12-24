@@ -54,7 +54,7 @@ export default async function AquaverdePage() {
         "Cercanía a Marinilla y Medellín",
       ];
 
-  const waLink = `https://wa.me/573022343659?text=${encodeURIComponent(`Hola, me interesa el proyecto ${project.name} en ${cityLabel}`)}`;
+  const waLink = `https://wa.me/573104414632?text=${encodeURIComponent(`Hola, me interesa el proyecto ${project.name} en ${cityLabel}`)}`;
 
   return (
     <div>

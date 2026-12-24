@@ -16,8 +16,8 @@ const FALLBACK_GROUPS: FooterGroup[] = [
     title: "Contacto",
     items: [
       { url: "#", label: "Marinilla, Antioquia" },
-      { url: "tel:+573022343659", label: "302 234 3659" },
-      { url: "https://wa.me/573022343659", label: "WhatsApp: 302 234 3659" },
+      { url: "tel:+573104414632", label: "310 441 4632" },
+      { url: "https://wa.me/573104414632", label: "WhatsApp: 310 441 4632" },
       { url: "mailto:gerencia@hayexperiencia.com", label: "gerencia@hayexperiencia.com" },
     ],
   },

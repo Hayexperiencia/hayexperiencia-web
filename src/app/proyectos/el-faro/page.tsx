@@ -105,7 +105,7 @@ export default async function ElFaroPage() {
     ? project.unitTypes
     : Object.keys(UNIT_DESCRIPTIONS).map((name) => ({ name, kind: null, total: null }));
 
-  const waLink = `https://wa.me/573022343659?text=${encodeURIComponent(`Hola, me interesa el proyecto ${project.name} en ${cityLabel}`)}`;
+  const waLink = `https://wa.me/573104414632?text=${encodeURIComponent(`Hola, me interesa el proyecto ${project.name} en ${cityLabel}`)}`;
 
   return (
     <div>

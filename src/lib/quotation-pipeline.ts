@@ -1,5 +1,6 @@
 import crypto from 'node:crypto'
 import { generatePaymentPlan, type PlanOverrides, type PaymentPlan } from '@/lib/quotation-engine'
+import { conNumeroVigente } from '@/lib/contacto'
 import type { PoolClient } from 'pg'
 
 export const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL || 'https://hayexperiencia.com'
@@ -223,7 +224,7 @@ export async function calculatePlanForUnit(
       description: u.project_description,
       cover_image_url: u.project_cover_image_url,
       location: u.project_location,
-      contact_whatsapp: u.contact_whatsapp,
+      contact_whatsapp: conNumeroVigente(u.contact_whatsapp),
       advisor_name: u.advisor_name,
     },
     payment_plan: plan,

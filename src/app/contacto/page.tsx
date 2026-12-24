@@ -23,9 +23,9 @@ function formatPhone(raw: string | null | undefined): string {
 
 export default async function ContactoPage() {
   const settings = await getSiteSettings();
-  const phone = settings?.contactPhone ?? "+573022343659";
+  const phone = settings?.contactPhone ?? "+573104414632";
   const phoneDisplay = formatPhone(phone);
-  const whatsapp = settings?.whatsapp ?? "573022343659";
+  const whatsapp = settings?.whatsapp ?? "573104414632";
   const whatsappDisplay = formatPhone(whatsapp);
   const email = settings?.contactEmail ?? "gerencia@hayexperiencia.com";
   const cityLabel = settings?.address?.city
