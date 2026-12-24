@@ -5,17 +5,20 @@ import Reveal from "@/components/aluna/Reveal";
 import AlunaLeadForm from "@/components/aluna/AlunaLeadForm";
 import AlunaGallery from "@/components/aluna/AlunaGallery";
 import AlunaCTA from "@/components/aluna/AlunaCTA";
+import AlunaLeadPopup from "@/components/aluna/AlunaLeadPopup";
+import AlunaWhatsApp from "@/components/aluna/AlunaWhatsApp";
 import SmoothScroll from "@/components/aluna/SmoothScroll";
 import { getAlunaLots } from "@/lib/aluna-inventory";
 import { ALUNA_WHATSAPP_LABEL, alunaWa } from "@/lib/aluna-lots";
 
 // Inventario en vivo del cotizador: SSR en cada request (la BD no es alcanzable
-// en build, y el mapa debe reflejar disponibilidad real siempre).
+// en build, y las fotos salen de ahí).
 export const dynamic = "force-dynamic";
 
 export default async function AlunaLanding() {
   const lots = await getAlunaLots();
   return (
+    <>
     <SmoothScroll>
     <div style={{ background: "var(--color-crema)" }}>
       <div className="al-grain" aria-hidden />
@@ -205,5 +208,8 @@ export default async function AlunaLanding() {
       </footer>
     </div>
     </SmoothScroll>
+    <AlunaWhatsApp />
+    <AlunaLeadPopup />
+    </>
   );
 }

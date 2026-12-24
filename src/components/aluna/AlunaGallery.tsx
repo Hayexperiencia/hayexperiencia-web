@@ -2,6 +2,7 @@
 import { useState, useCallback, useEffect, useRef } from "react";
 import { createPortal } from "react-dom";
 import Image from "next/image";
+import { alunaFontStyle, alunaFontVars } from "@/lib/aluna-fonts";
 
 type Photo = { src: string; caption: string };
 
@@ -88,7 +89,10 @@ export default function AlunaGallery() {
       {/* LIGHTBOX (en portal a document.body para escapar del transform de Lenis) */}
       {open !== null && typeof document !== "undefined" && createPortal(
         <div
-          className={`al-lb fixed inset-0 z-[120] flex h-[100dvh] flex-col bg-verde/95 backdrop-blur-sm ${show ? "opacity-100" : "opacity-0"}`}
+          data-al-modal
+          data-lenis-prevent
+          style={alunaFontStyle}
+          className={`al-lb ${alunaFontVars} fixed inset-0 z-[120] flex h-[100dvh] flex-col bg-verde/95 backdrop-blur-sm ${show ? "opacity-100" : "opacity-0"}`}
           onClick={close}
         >
           <div className="flex items-center justify-between px-5 py-4 text-crema" onClick={(e) => e.stopPropagation()}>

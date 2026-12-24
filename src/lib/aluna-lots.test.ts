@@ -1,5 +1,7 @@
 import { describe, expect, it } from "vitest";
+import { existsSync } from "node:fs";
 import { ALUNA_SIN_PUBLICAR, alunaWa, buildAlunaLots } from "./aluna-lots";
+import { PLANO_LOTES } from "./aluna-plano";
 
 describe("lotes de la página de ALUNA", () => {
   const lots = buildAlunaLots({ "4": ["https://x/4.jpg"] });
@@ -10,7 +12,7 @@ describe("lotes de la página de ALUNA", () => {
     for (const l of lots.filter((x) => x.status === "disponible")) {
       expect(l.price).toBeGreaterThan(400_000_000);
       expect(l.area).toBeGreaterThanOrEqual(2500);
-      expect(l.mapX).toBeDefined();
+      expect(PLANO_LOTES[l.num]).toBeDefined();
     }
   });
 
@@ -23,6 +25,12 @@ describe("lotes de la página de ALUNA", () => {
   it("usa las fotos del cotizador cuando existen", () => {
     expect(lots.find((l) => l.code === "Lote 4")?.images).toEqual(["https://x/4.jpg"]);
     expect(lots.find((l) => l.code === "Lote 14")?.images).toEqual([]);
+  });
+
+  it("cada lote en oferta tiene su video y su foto publicados", () => {
+    for (const l of lots.filter((x) => x.status === "disponible")) {
+      for (const f of Object.values(l.video!)) expect(existsSync(`public${f}`), f).toBe(true);
+    }
   });
 
   it("escribe al WhatsApp de Hay Experiencia", () => {

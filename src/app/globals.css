@@ -152,3 +152,17 @@ body {
 @media (prefers-reduced-motion: reduce) {
   .zoe-in, .zoe-hl::before { animation: none !important; opacity: 1 !important; transform: none !important; }
 }
+
+/* ALUNA: subrayado en tierra bajo la palabra en itálica (sistema gráfico v2) */
+.al-underline { text-decoration: underline; text-decoration-color: var(--color-tierra); text-decoration-thickness: .06em; text-underline-offset: .12em; }
+.al-noscroll { scrollbar-width: none; }
+.al-noscroll::-webkit-scrollbar { display: none; }
+.al-plan-lot:focus-visible path { stroke: var(--color-crema); stroke-width: 3; }
+
+/* ALUNA: ventanas modales y botón de WhatsApp */
+.al-modal { animation: al-fade .25s ease-out both; }
+.al-modal-panel { animation: al-rise .4s cubic-bezier(.16,1,.3,1) both; }
+@keyframes al-fade { from { opacity: 0; } }
+@keyframes al-rise { from { opacity: 0; transform: translateY(28px); } }
+@media (prefers-reduced-motion: reduce) { .al-modal, .al-modal-panel { animation: none; } }
+body:has([data-al-modal]) .al-wa { opacity: 0; pointer-events: none; }

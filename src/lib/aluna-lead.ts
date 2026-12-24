@@ -30,8 +30,19 @@ function tagFrag(v: string): string {
     .slice(0, 40);
 }
 
-export function buildLeadTags(interes: string, a: Attribution): string[] {
+// Desde qué formulario de la página llegó el lead.
+export const ORIGEN_LABEL: Record<string, string> = {
+  seccion: "Formulario de la página",
+  popup: "Ventana emergente",
+  ficha: "Hoja del lote",
+};
+
+export type LeadExtra = { lote?: string | null; origen?: string | null };
+
+export function buildLeadTags(interes: string, a: Attribution, extra: LeadExtra = {}): string[] {
   const tags = ["aluna", "pauta-web", "lead-aluna-web"];
+  if (extra.lote) tags.push(`lote-${tagFrag(extra.lote)}`);
+  if (extra.origen && Object.hasOwn(ORIGEN_LABEL, extra.origen)) tags.push(`origen-${extra.origen}`);
   if (interes && INTERES_LABEL[interes]) tags.push(`interes-${tagFrag(interes)}`);
   if (a.utm_source) tags.push(`fuente-${tagFrag(a.utm_source)}`);
   if (a.utm_medium) tags.push(`medio-${tagFrag(a.utm_medium)}`);
@@ -40,18 +51,29 @@ export function buildLeadTags(interes: string, a: Attribution): string[] {
   return tags;
 }
 
+export type AlunaUpsert = {
+  contactId: string | null;
+  // El correo ya era de otro contacto del CRM: el lead quedó guardado solo con el celular.
+  correoEnOtroContacto: boolean;
+};
+
 // Upsert del lead a la location HE via ghl-service (dedup phone→email, CF por
 // proyecto, multi-cuenta). Reusa el mismo endpoint del cotizador.
-export async function upsertAlunaLead(args: {
-  name: string;
-  phone: string;
-  email: string | null;
-  interes: string;
-  attribution: Attribution;
-}): Promise<string | null> {
+//
+// El CRM no admite duplicados: si el celular es de un contacto y el correo de otro,
+// rechaza el envío completo. En ese caso se repite solo con el celular.
+export async function upsertAlunaLead(
+  args: {
+    name: string;
+    phone: string;
+    email: string | null;
+    interes: string;
+    attribution: Attribution;
+  } & LeadExtra,
+): Promise<AlunaUpsert> {
   if (!GHL_SERVICE_API_KEY) {
     console.warn("GHL_SERVICE_API_KEY no configurado; lead ALUNA no enviado a GHL");
-    return null;
+    return { contactId: null, correoEnOtroContacto: false };
   }
   const body = {
     name: args.name,
@@ -62,8 +84,19 @@ export async function upsertAlunaLead(args: {
     pdf_url: null,
     channel: "web-aluna",
     codigo_inmueble: null,
-    extra_tags: buildLeadTags(args.interes, args.attribution),
+    extra_tags: buildLeadTags(args.interes, args.attribution, args),
   };
+  const first = await postUpsert(body);
+  if (first !== "rechazado") return { contactId: first, correoEnOtroContacto: false };
+  if (!args.email) return { contactId: null, correoEnOtroContacto: false };
+
+  const second = await postUpsert({ ...body, email: null });
+  const contactId = second === "rechazado" ? null : second;
+  return { contactId, correoEnOtroContacto: contactId !== null };
+}
+
+// id del contacto; "rechazado" si el servicio respondió sin guardar; null si no respondió.
+async function postUpsert(body: Record<string, unknown>): Promise<string | "rechazado" | null> {
   try {
     const res = await fetch(`${GHL_SERVICE_URL}/cotizador/upsert-contact`, {
       method: "POST",
@@ -76,10 +109,10 @@ export async function upsertAlunaLead(args: {
     });
     if (!res.ok) {
       console.error(`ghl aluna lead upsert ${res.status}: ${await res.text()}`);
-      return null;
+      return "rechazado";
     }
     const data = await res.json();
-    return data.contact_id || null;
+    return data.contact_id || "rechazado";
   } catch (e) {
     console.error("ghl aluna lead upsert error:", e);
     return null;
